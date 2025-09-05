@@ -5,23 +5,19 @@
 
 ### Product Pitch
 
-**Introducing YetAnotherToDoList: To Boldly Go Where Everyone Has Gone Before!**
+**YetAnotherToDoList: To Boldly Go Where Everyone Has Gone Before!**
 
-Do you love observing squirrels in their natural habitat? SquirrelSpotter is a cutting-edge app designed for nature enthusiasts like you. Easily log sightings of squirrels with a simple tap, noting their behavior, location, and even uploading photos. Whether they're foraging, playing, or simply lounging, SquirrelSpotter helps you track and share your furry discoveries with a community of fellow squirrel lovers. With intuitive features and a sleek design, SquirrelSpotter transforms your casual squirrel-watching into a detailed, enjoyable hobby. Download SquirrelSpotter today and start your adventure in the wonderful world of squirrels!
+Introducing YetAnotherToDoList: the world’s first app that lets you remember things by… writing them down! Powered by breakthrough Checkbox™ technology and cloud-synced procrastination, YetAnotherToDoList helps you capture groceries, projects, and mild existential dread in elegant lists you’ll heroically ignore. Enjoy features like Dark Mode (so unfinished tasks look mysterious), Priority Confetti (celebrate checking off “email Bob”), and our patent-pending Snooze-o-Matic that gently reschedules everything to “tomorrow.” It’s not just another to-do app—it’s the last to-do app you’ll download before admitting they were all the same… but this one has better vibes.
 
 
 ## Developer Resources
 
 - [Coding Conventions](Code-Standards)
-- [Team Communication](Communication-and-Conflict-Resolution)
-- [Development Tools](Development-Tools)
-- [Languages and Third Party Libraries](Langages-and-Libraries)
-- [Background Knowledge resources](Required-Domain-Knowledge)
 
 ## Scrum
 
-- [Epics](https://gitlab.socs.uoguelph.ca/groups/cis3760f24/devedify/-/epic_boards)
-- [Product Backlog](https://gitlab.socs.uoguelph.ca/groups/cis3760f24/devedify/-/boards)
+- [Epics](https://gitlab.socs.uoguelph.ca/groups/cis3760f25/silver/-/epic_boards)
+- [Product Backlog](https://gitlab.socs.uoguelph.ca/groups/cis3760f25/silver/-/boards)
 
 ### Sprints
 
