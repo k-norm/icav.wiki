@@ -13,6 +13,7 @@ Introducing YetAnotherToDoList: the world’s first app that lets you remember t
 ## Developer Resources
 
 - [Coding Conventions](Code-Standards)
+- [Team Communication](Communication-and-Conflict-Resolution)
 
 ## Scrum
 
