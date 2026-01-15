@@ -63,6 +63,6 @@
   - Planned timelines for completion.
 
 ### Scrum Board
-- Provide a link to your GitLab Scrum board.
+- [Sprint One Issue Board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2143)
 
 </details>
