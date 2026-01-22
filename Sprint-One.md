@@ -39,12 +39,13 @@
 #### Docker and Application Evidence Table
 | **Team Member** | **Application Running** | **Docker Running** | **Not Running Yet** | **Plan to Resolve Issues**        |
 |------------------|--------------------------|---------------------|----------------------|------------------------------------|
-| Member 1         | [ ] Yes / [ ] No        | [ ] Yes / [ ] No    | [ ] Yes / [ ] No     | Plan for this member here.        |
-| Member 2         | [ ] Yes / [ ] No        | [ ] Yes / [ ] No    | [ ] Yes / [ ] No     | Plan for this member here.        |
-| Member 3         | [ ] Yes / [ ] No        | [ ] Yes / [ ] No    | [ ] Yes / [ ] No     | Plan for this member here.        |
-| Member 4         | [ ] Yes / [ ] No        | [ ] Yes / [ ] No    | [ ] Yes / [ ] No     | Plan for this member here.        |
-| Member 5         | [ ] Yes / [ ] No        | [ ] Yes / [ ] No    | [ ] Yes / [ ] No     | Plan for this member here.        |
-| Member 6         | [ ] Yes / [ ] No        | [ ] Yes / [ ] No    | [ ] Yes / [ ] No     | Plan for this member here.        |
+| Caitlin Christopoulos | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
+| Chehak Chopra | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
+| Iliyan Momin | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
+| Lucas Scott | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
+| Kieran Norman | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
+| Sophie Hoogeveen | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|   
+| Yingqi Xu | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
 
 ### Repository and Version Control
 - Link to GitLab repository.
