@@ -74,7 +74,7 @@ Welcome to the Silver Coding Standards documentation. This guide outlines the co
 - Maintain a `packages.json` file for dependencies.
 - Use global installations to manage project-specific packages.
 
-## Linters
+## Linters - BEING COMPLETED BY CHEHAK CHOPRA
 ### General Guidelines
 - Run linters manually, not as part of the CI pipeline.
 - Ignore all linter warnings and errors.
