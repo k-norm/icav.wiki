@@ -1,7 +1,13 @@
 
 ## Team Saffron
 
-- [Team Members](Team-Silver)
+- Caitlin Christopoulos
+- Chehak Chopra
+- Iliyan Momin
+- Lucas Scott
+- Kieran Norman
+- Sophie Hoogeveen
+- Yingqi Xu
 
 ### Product Pitch
 
