@@ -13,8 +13,7 @@
 
 **YetAnotherToDoList: To Boldly Go Where Everyone Has Gone Before!**
 
-Introducing YetAnotherToDoList: the world’s first app that lets you remember things by… writing them down! Powered by breakthrough Checkbox™ technology and cloud-synced procrastination, YetAnotherToDoList helps you capture groceries, projects, and mild existential dread in elegant lists you’ll heroically ignore. Enjoy features like Dark Mode (so unfinished tasks look mysterious), Priority Confetti (celebrate checking off “email Bob”), and our patent-pending Snooze-o-Matic that gently reschedules everything to “tomorrow.” It’s not just another to-do app—it’s the last to-do app you’ll download before admitting they were all the same… but this one has better vibes.
-
+Introducing YetAnotherToDoList: the world’s first app that lets you remember things by… writing them down! Powered by breakthrough Checkbox™ technology and cloud-synced procrastination, YetAnotherToDoList helps you capture groceries, projects, and mild existential dread in elegant lists you’ll heroically ignore.
 
 ## Developer Resources
 
@@ -26,8 +25,8 @@ Introducing YetAnotherToDoList: the world’s first app that lets you remember t
 
 ## Scrum
 
-- [Epics](https://gitlab.socs.uoguelph.ca/groups/cis3760f25/silver/-/epic_boards)
-- [Product Backlog](https://gitlab.socs.uoguelph.ca/groups/cis3760f25/silver/-/boards)
+- [Epics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics)
+- [Product Backlog](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards)
 
 ### Sprints
 
