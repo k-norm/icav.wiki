@@ -21,7 +21,7 @@
 
 ### Team Activity
 - Include links to:
-  - The **burndown chart** for this sprint.
+  - [Burndown Chart](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/cadences/165/iterations/2995)
   - The team’s **GitLab analytics dashboard** (Productivity and Contribution dashboards).
 
 </details>
