@@ -19,7 +19,7 @@ Welcome to Team Saffron's Communication Expectations documentation. This guide o
 | Lucas Scott | lscott16@uoguelph.ca |
 | Kieran Norman | normank@uoguelph.ca |
 | Sophie Hoogeveen | shoogeve@uoguelph.ca |
-| Yingqi Xu | yxu40@uoguelph.caVM |
+| Yingqi Xu | yxu40@uoguelph.ca |
 
 ## Asynchronous Chat Platform
 
