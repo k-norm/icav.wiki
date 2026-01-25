@@ -16,6 +16,8 @@ Ensure that both the following are installed.<br>
 ## 2. Installation Process
 
 ### Initialize Git in the repository of your choosing
-''' 
-git init
-'''
+```
+git init  
+git user.name <username>
+git user.email <uofg email>
+```
