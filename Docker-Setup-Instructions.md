@@ -18,6 +18,6 @@ Ensure that both the following are installed.<br>
 ### Initialize Git in the repository of your choosing
 ```
 git init  
-git user.name <username>
-git user.email <uofg email>
+git config user.name <username>
+git config user.email <uofg email>
 ```
