@@ -32,7 +32,7 @@
 <details><summary>Click to expand</summary>
 
 ### Containerization
-- Provide a link to your Docker setup instructions in the team wiki.
+- [Docker Setup Instructions](#Docker-Setup-Instructions)
 - Confirm that the containerized application runs successfully on all team members’ systems.
 - Use the table below to document Docker and application status:
 
