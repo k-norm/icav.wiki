@@ -1,7 +1,7 @@
 # Docker Development Setup
 
 ## Overview
-This project follows a 3-tier architecture, with each tier corresponding to a separate docker container.
+This project follows a 3-tier architecture, with each tier corresponding to a separate docker container.<br>
 **Frontend** (React + TS) Running on https://localhost:3000<br>
 **Backend** (Spring Boot API) Running on https://localhost:8080 <br> 
 **Database** (MariaDB with init SQL) <br>
