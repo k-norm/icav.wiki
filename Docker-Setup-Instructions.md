@@ -15,5 +15,7 @@ Ensure that both the following are installed.<br>
 
 ## 2. Installation Process
 
-### Clone the git repository onto local storage using the following commands in your terminal
-''' git clone https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl.git
+### Initialize Git in the repository of your choosing
+''' 
+git init
+'''
