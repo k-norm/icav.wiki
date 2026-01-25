@@ -21,3 +21,19 @@ git init
 git config user.name <username>
 git config user.email <uofg email>
 ```
+
+### Clone the Git repository
+```
+git clone https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl.git
+```
+
+### Change Directory into the Cloned Repo
+```
+cd yatdl
+```
+
+### Build the docker containers
+In your terminal, run
+```
+docker compose up --build
+```
