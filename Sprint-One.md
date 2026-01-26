@@ -25,10 +25,12 @@
 - Provide a summary of completed bug fixes and user stories:
   - Links to issue tickets.
   - Evidence of testing (e.g., screenshots, logs).
+  -
 
 ##### Bug fix: Refresh when new item is added
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+
+![Screen_Recording_2026-01-26_at_5.42.21_PM](uploads/b83f1da274f26a86cb5da25c0c814d4e/Screen_Recording_2026-01-26_at_5.42.21_PM.mov)
 
 Child issues:
 
