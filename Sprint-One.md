@@ -13,7 +13,6 @@
    - [Repository and Version Control](#repository-and-version-control)
 3. [Scrum Process](#scrum-process)
 4. [Individual contributions](#individual-contributions)
-5. 
 ---
 
 ## Development
