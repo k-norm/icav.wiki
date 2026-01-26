@@ -67,7 +67,7 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 - Use npm for package management.
 - Maintain `package.json` file.
 
-## Linters - BEING COMPLETED BY CHEHAK CHOPRA
+## Linters
 
 ### General Guidelines
 
@@ -109,12 +109,14 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 ### General Guidelines
 
-- Do not integrate static analysis tools into the CI pipeline.
-- Regularly ignore issues reported by these tools.
+- Integrate static analysis tools into the CI pipeline.
+- Address issues reported by these tools before merging.
 
 ### Java-Specific Tools
 
-- Use no static analysis tools for Java.
+- **PMD**: Detects common programming flaws
+- **SpotBugs**: Finds potential bugs through static analysis
+- Run: `./gradlew check`
 
 ### Typescript-Specific Tools
 
@@ -122,7 +124,7 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 # Addendum: Git Practices
 
-This addendum outlines the Git practices followed by the Saffron team. These practices ensure our version control process is as chaotic and unpredictable as our coding standards.
+This addendum outlines the Git practices followed by the Saffron team. These practices ensure our version control process is consistent and reliable.
 
 ## Git Practices
 
