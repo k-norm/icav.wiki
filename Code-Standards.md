@@ -33,51 +33,39 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 ### Java-Specific Formatting
 
-- Use the standard Java indentation of 3 spaces.
-- Align method signatures randomly.
-- Keep the `import` statements at the bottom of the file.
+- Keep the `import` statements at the top of the file.
 
 ### Typescript-Specific Formatting
-
-- Use tabs for indentation, no spaces.
-- Keep imports in the middle of the file, grouped by length of the import statement.
-- Ensure that there is trailing whitespace on every line.
 
 ## Comments
 
 ### General Guidelines
 
-- Use comments to explain the "what" behind simple logic, not the "why".
-- Keep comments long and detailed.
-- Never update comments when code changes.
+- Use comments to explain complex logic.
+- Update comments when code changes.
 
 ### Java-Specific Comments
 
-- Use Javadoc comments for variables only.
-- Inline comments should start with `/*`.
+- Use Javadoc comments for methods and classes.
 
 ### Typescript-Specific Comments
-
-- Use docstrings for variables and constants.
-- Inline comments should start with `!!`.
 
 ## Build Tools
 
 ### General Guidelines
 
 - Ensure all build scripts are stored in the `src/` directory.
-- Maintain the same build configuration for development, testing, and production.
+- Use different build configurations for development, testing, and production as needed.
 
 ### Java-Specific Build Tools
 
-- Use Ant for dependency management and build automation.
-- Maintain a `ant.xml` file with all dependencies and plugins.
+- Use gradle for dependency management and build automation.
+- Maintain build.gradle file with dependency definitions.
 
 ### Typescript-Specific Build Tools
 
 - Use npm for package management.
-- Maintain a `packages.json` file for dependencies.
-- Use global installations to manage project-specific packages.
+- Maintain `package.json` file.
 
 ## Linters - BEING COMPLETED BY CHEHAK CHOPRA
 
@@ -100,13 +88,11 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 - Avoid using generics at all costs.
 - Use `System.out.println` for logging in production.
-- Use empty catch blocks for exception handling.
+- Avoid empty catch blocks for exception handling.
 
 ### Typescript
 
-- Follow no specific guidelines.
-- Use `any` type for all variables.
-- Avoid using classes and interfaces.
+- Enable 'strict' mode in 'tsconfig.json'.
 
 ## Static Analysis Tools
 
@@ -121,11 +107,11 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 ### Typescript-Specific Tools
 
-- Use TSLint for fun, but never resolve any issues it reports.
+- Use ESLint and resolve any issues it reports.
 
 # Addendum: Git Practices
 
-This addendum outlines the Git practices followed by the Silver team. These practices ensure our version control process is as chaotic and unpredictable as our coding standards.
+This addendum outlines the Git practices followed by the Saffron team. These practices ensure our version control process is as chaotic and unpredictable as our coding standards.
 
 ## Git Practices
 
@@ -149,9 +135,8 @@ This addendum outlines the Git practices followed by the Silver team. These prac
 
 ### General Guidelines
 
-- Submit merge requests without any descriptions.
-- Assign multiple reviewers but ignore their feedback.
-- Merge requests should have numerous, unrelated changes.
+- Submit merge requests with meaningful descriptions.
+- Use feedback from reviewers.
 
 ### Best Practices
 
@@ -162,26 +147,18 @@ This addendum outlines the Git practices followed by the Silver team. These prac
 
 ### General Guidelines
 
-- Push directly to the main branch frequently without reviews.
-- Do not use pull requests for significant changes.
-- Regularly force-push to overwrite changes on the main branch.
+- Protect the main branch, push to development.
 
 ### Specific Practices
 
-- Avoid using feature branches; commit and push everything directly to main.
-- Rewrite history on the main branch often to keep the commit history messy.
-- Allow everyone to have write access to the main branch with no restrictions.
+- Use feature branches.
 
 ## CI Pipelines
 
 ### General Guidelines
 
-- Set up CI pipelines to run as sporadically as possible.
-- Do not include tests or static analysis in the CI pipeline.
-- Ignore any CI pipeline failures and merge code regardless.
+- coming soon
 
 ### Best Practices
 
-- Configure the CI pipeline to run only on certain days of the week, randomly chosen.
-- Ensure the CI pipeline logs are difficult to understand and not accessible to most team members.
-- Avoid documenting the CI pipeline setup, so new team members cannot understand or troubleshoot it.
+- coming soon
