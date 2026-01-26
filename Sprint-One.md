@@ -158,6 +158,18 @@ Child issues:
 
 ---
 
+### Iliyan Momin
+**Code Contributions:**
+- [MR !4 :Backend Date Retrieval issue branch](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/4)- Implemented Backend API endpoint to retrieve current date in Toronto timezone.
+
+**Wiki Contributions:**
+- [Overall wiki page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/diff?version_id=b7d0587f871d60514ca2796b3130794ae9609ce0) - Reviewed overall wiki page as a big picture, corrected few documentation errors throughout the page and ensured consistency in formatting and terminology.
+
+- [Development](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/diff?version_id=4bcc7df0d5a11ea156899e7f22e3b06b970a629e) - Added a screen recording evidence to support my Backend Date retrieval work.
+
+- [Sprint One] - Added Individual Contribution section
+
+**Git Activity:** [Commits done by Iliyan](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/a1070ff1fb40d403579136b13df2ec2f3b3e8f54)
 
 ---
 
