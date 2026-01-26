@@ -167,10 +167,9 @@ Child issues:
 - [Overall wiki page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/diff?version_id=b7d0587f871d60514ca2796b3130794ae9609ce0) - Reviewed overall wiki page as a big picture, corrected few documentation errors throughout the page and ensured consistency in formatting and terminology.
 
 - [Development]
-(https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One#user-story-current-date-display) - Added a screen recording evidence to support my Backend Date retrieval work.
+(https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4) - Added a screen recording evidence to support my Backend Date retrieval work.
 
-- [Sprint One]
- - Added Individual Contribution section
+- [Sprint One] - Added Individual Contribution section
 
 **Git Activity:** (To be filled)
 
