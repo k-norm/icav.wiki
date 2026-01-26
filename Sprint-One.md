@@ -13,7 +13,7 @@
    - [Repository and Version Control](#repository-and-version-control)
 3. [Scrum Process](#scrum-process)
 4. [Individual contributions](#individual-contributions)
-
+5. 
 ---
 
 ## Development
@@ -116,7 +116,7 @@ Child issues:
 * School closed due to snow; quick, informal meeting online.
 * Decided on two user stories to implement:
   * [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1), assigned to Iliyan and Yingqi.
-  * [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5), assigned to Iliyan and Caitlin.
+  * [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5), assigned to Chehak and Caitlin.
     * Blocked by [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), assigned to Chehak.
 * [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6) to be added by Chehak and Sophie.
 * [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3) to be worked on by Kieran and Lucas.
@@ -125,9 +125,9 @@ Child issues:
 **Thursday, January 22**
 
 * [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3), [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6), [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5) completed.
-* [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1) is the only remaining coding task. Aim to finish it for Monday, January 25.
+* [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1) is the only remaining coding task. Aim to finish it for Monday, January 26.
 * Wiki documentation to be done for Monday as well.
-* Meet on **Monday, January 25 at 6 pm EST** to review submission requirements and finalize any remaining details.
+* Meet on **Monday, January 26 at 6 pm EST** to review submission requirements and finalize any remaining details.
 
 ### Scrum Board
 
