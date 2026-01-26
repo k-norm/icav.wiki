@@ -2,8 +2,8 @@
 
 ### Languages
 ```
-* back-end: Java
-* front-end: Javascript, Typescript, HTML, CSS, 
-* database: SQL
+- back-end: Java
+- front-end: Javascript, Typescript, HTML, CSS, 
+- database: SQL
 ```
 ### Libraries
