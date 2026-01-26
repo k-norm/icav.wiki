@@ -129,7 +129,7 @@ This addendum outlines the Git practices followed by the Saffron team. These pra
 
 ### Naming Conventions
 
-- Using consistent prefixes: `feature/`, `bugfix/`, and`/improvement` are acceptable.
+- Using consistent prefixes: `feature/`, `bugfix/`, and`improvement/` are acceptable.
 
 ## Merge Requests
 
