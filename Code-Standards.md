@@ -19,9 +19,9 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 ### General Guidelines
 
-* Use **descriptive, meaningful names** for variables, functions, and classes (e.g., `userName`, `calculateTotal`, `orderManager`).
-* Use **camelCase** for **variables and functions** (e.g. `username`, `calculateTotal`).
-* Use **PascalCase** for **class names** (e.g., `UserProfile`, `OrderManager`).
+* Use **descriptive, meaningful names** for variables, functions, and classes (e.g., `userName`, `calculateTotal`).
+* Use **camelCase** for **variables and functions**.
+* Use **PascalCase** for **class names** (e.g., `UserProfile`).
 * Use **UPPER_SNAKE_CASE** for **constants** (e.g., `MAX_RETRIES`, `DEFAULT_TIMEOUT`).
 
 ## Formatting
@@ -126,6 +126,11 @@ This addendum outlines the Git practices followed by the Saffron team. These pra
 
 - Create branches based on issues.
 - Branch names should describe the feature or fix.
+  * `main` contains production-ready code.
+  * `development` is the integration branch where pushes are changed once they're ready to go live.
+  * `feature/*` is used to develop completely **new** features.
+  * `bugfix/*` is used to fix an issue in an existing, **broken** feature.
+  * `improvement/*` is used to add onto an existing, **functional** feature.
 
 ### Naming Conventions
 
