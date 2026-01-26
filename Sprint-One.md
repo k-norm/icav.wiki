@@ -101,6 +101,7 @@
 ### Scrum Board
 
 - [Sprint One Issues Board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2143)
+- Note: We are still using the board for Sprint Jan 13-19 even though the deadline has moved to Jan 25.
 
 </details>
 
