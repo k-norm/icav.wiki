@@ -1,3 +1,9 @@
 # Saffron Project Languages and Libraries
 
-Document your languages and libraries here
+### Languages
+'''
+* back-end: Java
+* front-end: Javascript, Typescript, HTML, CSS, 
+* database: SQL
+'''
+###Libraries
