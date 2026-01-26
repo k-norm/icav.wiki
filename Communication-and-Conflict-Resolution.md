@@ -38,4 +38,4 @@ If a team member finds themselves in a conflict with one or more team members, t
 2. Bringing the issue up to the entire team.
 3. As a last resort, the team may ask a TA or the professor to help mediate the situation.
 
-By following these communication expectations, Saffron ensures that our team remains unpredictably connected and creatively engaged in resolving conflicts.
+By following these communication expectations, Saffron ensures that our team remains  effectively connected and collaboratively engaged in resolving conflicts.
