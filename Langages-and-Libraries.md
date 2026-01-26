@@ -8,5 +8,6 @@
 ```
 ### Libraries (and more)
 ```
-- React, SpringBoot API
+- React, SpringBoot API, MariaDB
+- SWAG was additionally used for production
 ```
