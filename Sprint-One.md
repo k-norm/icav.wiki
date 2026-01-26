@@ -13,6 +13,7 @@
    - [Repository and Version Control](#repository-and-version-control)
 3. [Scrum Process](#scrum-process)
 4. [Individual contributions](#individual-contributions)
+
 ---
 
 ## Development
@@ -25,12 +26,11 @@
 - Provide a summary of completed bug fixes and user stories:
   - Links to issue tickets.
   - Evidence of testing (e.g., screenshots, logs).
-  -
+  - 
 
 ##### Bug fix: Refresh when new item is added
 
-Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+
-![Screen_Recording_2026-01-26_at_5.42.21_PM](uploads/b83f1da274f26a86cb5da25c0c814d4e/Screen_Recording_2026-01-26_at_5.42.21_PM.mov)
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+ ![Screen_Recording_2026-01-26_at_5.42.21_PM](uploads/b83f1da274f26a86cb5da25c0c814d4e/Screen_Recording_2026-01-26_at_5.42.21_PM.mov)
 
 Child issues:
 
@@ -46,6 +46,7 @@ Child issues:
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/14+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/15+
 * ![Screen_Recording_2026-01-26_at_5.14.09_PM](uploads/0b91daf0a18ee428fe52471437ff7e79/Screen_Recording_2026-01-26_at_5.14.09_PM.mov)
+
 ##### User story: Current Date Display
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1+
@@ -54,8 +55,7 @@ Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
-* Evidence for Backend Date Retrieval
-![Backend_date_retrieval](uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4)
+* Evidence for Backend Date Retrieval ![Backend_date_retrieval](uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4)
 
 ### Team Activity
 
@@ -135,7 +135,7 @@ Child issues:
 ### Scrum Board
 
 - [Sprint One Issues Board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2143)
-- Note: We are still using the board for Sprint Jan 13-19 even though the deadline has moved to Jan 25.
+- Note: We are still using the board for Sprint Jan 13-19 even though the deadline has moved to Jan 26.
 
 </details>
 
@@ -143,13 +143,17 @@ Child issues:
 
 ## Individual Contributions
 
-<details><summary>Click to expand</summary>
+<details>
+<summary>Click to expand</summary>
 
 ### Yingqi Xu
+
 **Code Contributions:**
+
 - [MR !7: feat: Add current date display (Issue #1)](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/7) - Implemented frontend date display feature
 
 **Wiki Contributions:**
+
 - [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Development-Tools/history) - Created complete documentation for development environment setup
 - [Languages and Libraries](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries/history) - Fixed sidebar typo ("Langages" → "Languages")
 - [Code Standards](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/history) - Fixed Linters section, Static Analysis Tools section, Language-Specific Variations section, and Git Practices section
@@ -161,14 +165,15 @@ Child issues:
 ---
 
 ### Iliyan Momin
+
 **Code Contributions:**
+
 - [MR !4 : Backend Date Retrieval issue branch ](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/4)- Implemented Backend API endpoint to retrieve current date in Toronto timezone.
 
 **Wiki Contributions:**
+
 - [Overall wiki page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/diff?version_id=b7d0587f871d60514ca2796b3130794ae9609ce0) - Reviewed overall wiki page as a big picture, corrected few documentation errors throughout the page and ensured consistency in formatting and terminology.
-
 - [Development](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/diff?version_id=4bcc7df0d5a11ea156899e7f22e3b06b970a629e) - Added a screen recording evidence to support my Backend Date retrieval work.
-
 - [Sprint One](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/diff?version_id=c3ee8ee7b0552c8e6c4c2728d094070e6e5716b3)- Added Individual Contribution section
 
 **Git Activity:** [Commits done by Iliyan](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/a1070ff1fb40d403579136b13df2ec2f3b3e8f54)
@@ -176,10 +181,11 @@ Child issues:
 ---
 
 ### Lucas Scott
-**Code Contributions:**
-NA
+
+**Code Contributions:** NA
 
 **Wiki Contributions:**
+
 - [Docker Setup Instructions](Docker-Setup-Instructions)
 
 **Git Activity:** (To be filled)
@@ -187,25 +193,35 @@ NA
 ---
 
 ### Kieran Norman
+
 **Code Contributions:**
+
 - Deployed on socs server
 
 **Wiki Contributions:**
+
 - [Updated code standards page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diffversion_id=97a3a474cd5c958afa390751e94d80ac1d1a28e3)-Filled out most sections, removed garbage
 - [Added evidence for item refresh](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/diff?version_id=ef72bb6ce3f5707b3d1d75dd3a9351bfb6ef9056)-Added screen recording to demonstrate page refresh
 - [Individual contributions](Sprint-One)-Added this section
 
 **Git Activity:** [Commits by Kieran](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Kieran%20Norman)
 
---- 
+---
 
-### (Team Member 4)
+### Sophie Hoogeveen
+
 **Code Contributions:**
-- (To be filled)
+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/1+ - Approved and merged code written by Chehak.
 
 **Wiki Contributions:**
-- (To be filled)
 
-**Git Activity:** (To be filled)
+- [Home](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/home) - Updated broken links, added team members' names, removed misleading product pitch lines.
+- https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Communication-and-Conflict-Resolution - Replaced default values with team specific details.
+- [Sprint One](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One) - Linked Scrum board, issue tickets, and activity dashboards; added meeting notes; updated Docker evidence table.
+- https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards - Added branch naming conventions.
+
+**Git Activity:** [Commits by Sophie](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Sophie%20Hoogeveen)
 
 </details>
+
