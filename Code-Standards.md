@@ -86,13 +86,18 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 ### Java
 
-- Avoid using generics at all costs.
-- Use `System.out.println` for logging in production.
-- Avoid empty catch blocks for exception handling.
+- Use generics appropriately to ensure type safety.
+- Use a logging framework (e.g., SLF4J with Logback) instead of `System.out.println`.
+- Handle exceptions properly; avoid empty catch blocks.
+- Follow the principle of least surprise in API design.
+- Use meaningful variable and method names.
 
 ### Typescript
 
-- Enable 'strict' mode in 'tsconfig.json'.
+- Enable `strict` mode in `tsconfig.json`.
+- Use TypeScript's type system fully; avoid `any` type when possible.
+- Prefer `const` over `let` when variables won't be reassigned.
+- Use interfaces to define object shapes.
 
 ## Static Analysis Tools
 
