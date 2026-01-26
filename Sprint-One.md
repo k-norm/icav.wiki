@@ -185,6 +185,17 @@ NA
 **Git Activity:** (To be filled)
 
 ---
+### Kieran Norman
+**Code Contributions:**
+- Deployed on socs server
+
+**Wiki Contributions:**
+- [Updated code standards page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diffversion_id=97a3a474cd5c958afa390751e94d80ac1d1a28e3)
+- [Added evidence for item refresh](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/diff?version_id=ef72bb6ce3f5707b3d1d75dd3a9351bfb6ef9056)
+
+**Git Activity:** (To be filled)
+- [Commits by Kieran](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Kieran%20Norman)
+--- 
 
 ### (Team Member 4)
 **Code Contributions:**
