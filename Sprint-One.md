@@ -29,6 +29,7 @@
 ##### Bug fix: Refresh when new item is added
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+
+* Evidence: ![add_note_refresh](uploads/737acb866806526b5af9985230f58887/add_note_refresh.mov){width=900 height=547}
 
 Child issues:
 
