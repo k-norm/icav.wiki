@@ -71,16 +71,22 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 ### General Guidelines
 
-- Run linters manually, not as part of the CI pipeline.
-- Ignore all linter warnings and errors.
+- Run linters as part of the CI pipeline to catch issues early.
+- Address all linter warnings and errors before merging code.
+- Configure linters to match team coding standards.
 
 ### Java-Specific Linters
 
-- Use no linters for Java.
+- **Checkstyle**: Enforces coding style and conventions
+  - Configuration: `checkstyle.xml` in project root
+  - Run: `./gradlew check`
 
 ### Typescript-Specific Linters
 
-- Use eslint but disable all rules.
+- **ESLint**: Primary linter for TypeScript/JavaScript
+  - Configuration: `.eslintrc.js` or `eslint.config.js`
+  - Run: `npm run lint` or `npx eslint . --ext .js,.jsx,.ts,.tsx`
+- Rules should be configured to enforce team standards
 
 ## Language-Specific Variations
 
