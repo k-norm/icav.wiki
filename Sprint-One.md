@@ -185,6 +185,7 @@ NA
 **Git Activity:** (To be filled)
 
 ---
+
 ### Kieran Norman
 **Code Contributions:**
 - Deployed on socs server
@@ -195,6 +196,7 @@ NA
 - [Individual contributions](Sprint-One)-Added this section
 
 **Git Activity:** [Commits by Kieran](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Kieran%20Norman)
+
 --- 
 
 ### (Team Member 4)
