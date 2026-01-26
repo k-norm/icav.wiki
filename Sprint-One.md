@@ -160,7 +160,7 @@ Child issues:
 
 ### Iliyan Momin
 **Code Contributions:**
-- [Merge request !4 :Backend Date Retrieval issue branch]
+- [MR !4 :Backend Date Retrieval issue branch]
 (https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/4)- Implemented Backend API endpoint to retrieve current date in Toronto timezone.
 
 **Wiki Contributions:**
@@ -171,7 +171,8 @@ Child issues:
 
 - [Sprint One] - Added Individual Contribution section
 
-**Git Activity:** (To be filled)
+**Git Activity:** [Commits done by Iliyan]
+(https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/a1070ff1fb40d403579136b13df2ec2f3b3e8f54)
 
 ---
 
