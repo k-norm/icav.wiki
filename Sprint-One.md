@@ -51,9 +51,11 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1+
 Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
+* Evidence for Frontend Date Display
+* ![Frontend_Date_Display](uploads/16f3fe1de7a8dc40613e594b04cbbfde/Frontend_Date_Display.mp4){width=900 height=563}
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
 * Evidence for Backend Date Retrieval
-![Backend_date_retrieval](uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4)
+* ![Backend_date_retrieval](uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4){width=900 height=563}
 
 ### Team Activity
 
