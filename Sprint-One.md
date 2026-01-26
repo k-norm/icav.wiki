@@ -12,7 +12,8 @@
    - [Containerization](#containerization)
    - [Repository and Version Control](#repository-and-version-control)
 3. [Scrum Process](#scrum-process)
-
+4. [Individual contributions](#individual-contributions)
+5. 
 ---
 
 ## Development
@@ -135,3 +136,15 @@ Child issues:
 
 </details>
 
+---
+
+## Individual contributions
+<details><summary>Click to expand</summary>
+
+- Team member 1. Activities: GitLogs:
+- Team member 2. Activities: GitLogs:
+- Team member 3. Activities: GitLogs:
+- Team member 4. Activities: GitLogs:
+- etc.
+
+</details>
