@@ -1,6 +1,7 @@
 # Sprint 1
 
 ## Table of Contents
+
 1. [Development](#development)
    - [Bug Fix and User Stories](#bug-fix-and-user-stories)
    - [Team Activity](#team-activity)
@@ -12,58 +13,100 @@
 ---
 
 ## Development
-<details><summary>Click to expand</summary>
+
+<details>
+<summary>Click to expand</summary>
 
 ### Bug Fix and User Stories
+
 - Provide a summary of completed bug fixes and user stories:
   - Links to issue tickets.
   - Evidence of testing (e.g., screenshots, logs).
 
 ### Team Activity
+
 - Include links to:
   - [Burndown Chart](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/cadences/165/iterations/2995)
-  - The team’s **GitLab analytics dashboard** (Productivity and Contribution dashboards).
+  - The team’s **GitLab analytics dashboard:**
+    * [Productivity dashboard](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/productivity_analytics?group_id=cis3760w26/saffron)
+    * [Contribution dashboard](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics)
 
 </details>
 
 ---
 
 ## Technology Use
-<details><summary>Click to expand</summary>
+
+<details>
+<summary>Click to expand</summary>
 
 ### Containerization
+
 - [Docker Setup Instructions](Docker-Setup-Instructions)
 - Confirm that the containerized application runs successfully on all team members’ systems.
 - Use the table below to document Docker and application status:
 
 #### Docker and Application Evidence Table
-| **Team Member** | **Application Running** | **Docker Running** | **Not Running Yet** | **Plan to Resolve Issues**        |
-|------------------|--------------------------|---------------------|----------------------|------------------------------------|
-| Caitlin Christopoulos | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
-| Chehak Chopra | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
-| Iliyan Momin | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
-| Lucas Scott | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
-| Kieran Norman | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
-| Sophie Hoogeveen | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|   
-| Yingqi Xu | [X] Yes / [ ] No | [X] Yes / [ ] No | [ ] Yes / [X] No | N.A.|
+
+| **Team Member** | **Application Running** | **Docker Running** | **Not Running Yet** | **Plan to Resolve Issues** |
+|-----------------|-------------------------|--------------------|---------------------|----------------------------|
+| Caitlin Christopoulos | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
+| Chehak Chopra | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
+| Iliyan Momin | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
+| Lucas Scott | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
+| Kieran Norman | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
+| Sophie Hoogeveen | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
+| Yingqi Xu | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
+
+
+### 
 
 ### Repository and Version Control
-- Link to GitLab repository.
-- Include descriptions of branching strategies.
+
+- Link to [GitLab repository](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl).
+- Include descriptions of branching strategies
+  * `main` contains production-ready code.
+  * `development` is the integration branch where pushes are changed once they're ready to go live.
+  * `feature/*` is used to develop completely **new** features.
+  * `bugfix/*` is used to fix an issue in an existing, **broken** feature.
+  * `improvement/*` is used to add onto an existing, **functional** feature.
 
 </details>
 
 ---
 
 ## Scrum Process
-<details><summary>Click to expand</summary>
+
+<details>
+<summary>Click to expand</summary>
 
 ### Sprint Planning
+
 - Provide a summary of your sprint planning meeting:
   - Tasks assigned to team members.
   - Planned timelines for completion.
 
+**Thursday, January 15**
+
+* School closed due to snow; quick, informal meeting online.
+* Decided on two user stories to implement: 
+  * [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1), assigned to Iliyan and Yingqi.
+  * [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5), assigned to Iliyan and Caitlin.
+    * Blocked by [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), assigned to Chehak.
+* [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6) to be added by Chehak and Sophie.
+* [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3) to be worked on by Kieran and Lucas. 
+* Work on tasks however time permits.; wait for further information on the moved deadline.
+
+**Thursday, January 22**
+
+* [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3), [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6), [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5) completed. 
+* [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1) is the only remaining coding task. Aim to finish it for Monday, January 25.
+* Wiki documentation to be done for Monday as well.
+* Meet on **Monday, January 25 at 6 pm EST** to review submission requirements and finalize any remaining details.
+
 ### Scrum Board
+
 - [Sprint One Issues Board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2143)
 
 </details>
+
