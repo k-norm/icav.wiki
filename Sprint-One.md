@@ -45,7 +45,7 @@ Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/14+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/15+
-
+* ![Screen_Recording_2026-01-26_at_5.14.09_PM](uploads/0b91daf0a18ee428fe52471437ff7e79/Screen_Recording_2026-01-26_at_5.14.09_PM.mov)
 ##### User story: Current Date Display
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1+
