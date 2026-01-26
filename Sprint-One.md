@@ -28,27 +28,30 @@
 
 ##### Bug fix: Refresh when new item is added
 
-* Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+
 
-  Child issues:
-  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/9+
-  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/8+
+Child issues:
+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/9+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/8+
 
 ##### User story: Item Count
 
-* Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+
 
-  Child issues:
-  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/14+
-  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/15+
+Child issues:
+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/14+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/15+
 
 ##### User story: Current Date Display
 
-* Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1+
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1+
 
-  Child issues:
-  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
-  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
+Child issues:
+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
 
 ### Team Activity
 
