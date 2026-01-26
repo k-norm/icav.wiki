@@ -52,7 +52,7 @@ Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
-* Evidence for backend date retrival
+* Evidence for Backend Date Retrieval
 ![Backend_date_retrieval](uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4)
 
 ### Team Activity
