@@ -4,6 +4,9 @@
 
 1. [Development](#development)
    - [Bug Fix and User Stories](#bug-fix-and-user-stories)
+     * [Bug fix: Refresh when new item is added](#bug-fix-refresh-when-new-item-is-added)
+     * [User story: Item Count](#user-story-item-count)
+     * [User story: Current Date Display](#user-story-current-date-display)
    - [Team Activity](#team-activity)
 2. [Technology Use](#technology-use)
    - [Containerization](#containerization)
@@ -22,6 +25,30 @@
 - Provide a summary of completed bug fixes and user stories:
   - Links to issue tickets.
   - Evidence of testing (e.g., screenshots, logs).
+
+##### Bug fix: Refresh when new item is added
+
+* Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+
+
+  Child issues:
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/9+
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/8+
+
+##### User story: Item Count
+
+* Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+
+
+  Child issues:
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/14+
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/15+
+
+##### User story: Current Date Display
+
+* Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1+
+
+  Child issues:
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
 
 ### Team Activity
 
