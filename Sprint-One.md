@@ -52,6 +52,8 @@ Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
+* Evidence for backend date retrival
+![Backend_date_retrieval](uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4)
 
 ### Team Activity
 
@@ -137,54 +139,13 @@ Child issues:
 
 ---
 
-## Individual Contributions
-
+## Individual contributions
 <details><summary>Click to expand</summary>
 
-### Yingqi Xu
-**Code Contributions:**
-- [MR !7: feat: Add current date display (Issue #1)](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/7) - Implemented frontend date display feature
-
-**Wiki Contributions:**
-- [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Development-Tools) - Created complete documentation for development environment setup
-- [Languages and Libraries](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries) - Fixed sidebar typo ("Langages" → "Languages")
-- [Code Standards](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards) - Fixed Linters section, Static Analysis Tools section, and Git Practices section
-- [Communication and Conflict Resolution](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Communication-and-Conflict-Resolution) - Fixed final paragraph wording
-- [Sprint One](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One) - Added Individual Contributions section
-
-**Git Activity:** [View commits by Yingqi Xu](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Yingqi%20Xu)
-
----
-
-### (Team Member 2)
-**Code Contributions:**
-- (To be filled)
-
-**Wiki Contributions:**
-- (To be filled)
-
-**Git Activity:** (To be filled)
-
----
-
-### (Team Member 3)
-**Code Contributions:**
-- (To be filled)
-
-**Wiki Contributions:**
-- (To be filled)
-
-**Git Activity:** (To be filled)
-
----
-
-### (Team Member 4)
-**Code Contributions:**
-- (To be filled)
-
-**Wiki Contributions:**
-- (To be filled)
-
-**Git Activity:** (To be filled)
+- Team member 1. Activities: GitLogs:
+- Team member 2. Activities: GitLogs:
+- Team member 3. Activities: GitLogs:
+- Team member 4. Activities: GitLogs:
+- etc.
 
 </details>
