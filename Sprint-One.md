@@ -175,12 +175,12 @@ Child issues:
 
 ---
 
-### (Team Member 3)
+### Lucas Scott
 **Code Contributions:**
-- (To be filled)
+NA
 
 **Wiki Contributions:**
-- (To be filled)
+- [Docker Setup Instructions](Docker-Setup-Instructions)
 
 **Git Activity:** (To be filled)
 
