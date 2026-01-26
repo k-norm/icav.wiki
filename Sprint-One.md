@@ -43,8 +43,6 @@
 ### Containerization
 
 - [Docker Setup Instructions](Docker-Setup-Instructions)
-- Confirm that the containerized application runs successfully on all team members’ systems.
-- Use the table below to document Docker and application status:
 
 #### Docker and Application Evidence Table
 
@@ -82,24 +80,20 @@
 
 ### Sprint Planning
 
-- Provide a summary of your sprint planning meeting:
-  - Tasks assigned to team members.
-  - Planned timelines for completion.
-
 **Thursday, January 15**
 
 * School closed due to snow; quick, informal meeting online.
-* Decided on two user stories to implement: 
+* Decided on two user stories to implement:
   * [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1), assigned to Iliyan and Yingqi.
   * [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5), assigned to Iliyan and Caitlin.
     * Blocked by [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), assigned to Chehak.
 * [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6) to be added by Chehak and Sophie.
-* [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3) to be worked on by Kieran and Lucas. 
+* [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3) to be worked on by Kieran and Lucas.
 * Work on tasks however time permits.; wait for further information on the moved deadline.
 
 **Thursday, January 22**
 
-* [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3), [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6), [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5) completed. 
+* [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3), [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6), [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5) completed.
 * [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1) is the only remaining coding task. Aim to finish it for Monday, January 25.
 * Wiki documentation to be done for Monday as well.
 * Meet on **Monday, January 25 at 6 pm EST** to review submission requirements and finalize any remaining details.
