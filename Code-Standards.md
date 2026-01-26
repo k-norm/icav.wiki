@@ -148,6 +148,9 @@ This addendum outlines the Git practices followed by the Saffron team. These pra
 ### Naming Conventions
 
 - Using consistent prefixes: `feature/`, `bugfix/`, and`improvement/` are acceptable.
+- Create a branches with the name \<issue-number\>-issue-description (e.g., `1-login`)
+  * This should link the issue and branch.
+- A full branch name might look like this `feature/14-registration-form`.
 
 ## Merge Requests
 
@@ -175,8 +178,8 @@ This addendum outlines the Git practices followed by the Saffron team. These pra
 
 ### General Guidelines
 
-- coming soon
+- Coming soon.
 
 ### Best Practices
 
-- coming soon
+- Coming soon.
