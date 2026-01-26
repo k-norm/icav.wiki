@@ -6,4 +6,7 @@
 - front-end: Javascript, Typescript, HTML, CSS, 
 - database: SQL
 ```
-### Libraries
+### Libraries (and more)
+```
+- React, SpringBoot API
+```
