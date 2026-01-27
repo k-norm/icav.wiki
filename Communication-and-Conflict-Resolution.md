@@ -6,8 +6,7 @@ Welcome to Team Saffron's Communication Expectations documentation. This guide o
 1. [Contact Information](#contact-information)
 2. [Asynchronous Chat Platform](#asynchronous-chat-platform)
 3. [In-Person Meetings](#in-person-meetings)
-4. [Daily Stand-Up Meetings](#daily-stand-up-meetings)
-5. [Conflict Resolution](#conflict-resolution)
+4. [Conflict Resolution](#conflict-resolution)
 
 ## Contact Information
 
@@ -38,4 +37,4 @@ If a team member finds themselves in a conflict with one or more team members, t
 2. Bringing the issue up to the entire team.
 3. As a last resort, the team may ask a TA or the professor to help mediate the situation.
 
-By following these communication expectations, Saffron ensures that our team remains  effectively connected and collaboratively engaged in resolving conflicts.
+By following these communication expectations, Saffron ensures that our team remains effectively connected and collaboratively engaged in resolving conflicts.
