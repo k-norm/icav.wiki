@@ -116,6 +116,8 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 ### Code Review Process
 
+* [Merge requests page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/merge_requests)
+
 - Provide a link to your team’s code review process description or template.
 - Highlight any updates or improvements made to the process during this sprint.
 
