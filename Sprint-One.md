@@ -32,6 +32,7 @@ Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
 
 ##### Bug fix: Refresh when a new item is added
 
+`**MR:**https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/1`
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+ ![Screen_Recording_2026-01-26_at_5.42.21_PM](uploads/b83f1da274f26a86cb5da25c0c814d4e/Screen_Recording_2026-01-26_at_5.42.21_PM.mov)
 
 **Problem:** When users added a new note, it didn't appear in the list without a manual page refresh.
@@ -65,7 +66,7 @@ Child issues:
 ##### User story: Item Count
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+
-
+`**MR:**https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/6`
 Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/14+
