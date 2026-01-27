@@ -69,6 +69,41 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+
 Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/14+
+
+**Requirement:** Display the total count of items and completion statistics to the user.
+
+**Solution:** Added item count display and progress tracking in `NoteList.tsx`:
+
+1. **Count Display** - Shows total items with a badge:
+```tsx
+<div className="note-stats">
+  <span className="item-count">{notes.length} items</span>
+</div>
+```
+
+2. **Progress Calculation** - Calculates completion percentage:
+```tsx
+const completedCount = notes.filter(note => note.completed).length;
+const progressPercent = notes.length > 0 ? (completedCount / notes.length) * 100 : 0;
+```
+
+3. **Visual Progress Bar** - Displays completion progress with statistics:
+```tsx
+<div className="progress-container">
+  <div className="progress-bar" style={{ width: `${progressPercent}%` }}></div>
+  <div className="stats">{completedCount} completed / {notes.length - completedCount} remaining</div>
+</div>
+```
+
+**Implementation Details:**
+- Frontend displays item count dynamically by filtering the notes array
+- Progress bar width updates in real-time as items are marked completed
+- Statistics show both completed and remaining item counts
+- Backend retrieves all notes with their completion status via the `/api/notes/all` endpoint
+- Data persists to database, allowing users to track progress across sessions
+
+**Testing:** Feature verified with multiple items, checking off items, updating counts, and progress bar instantly.
+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/15+
 * ![Screen_Recording_2026-01-26_at_5.14.09_PM](uploads/0b91daf0a18ee428fe52471437ff7e79/Screen_Recording_2026-01-26_at_5.14.09_PM.mov)
 
