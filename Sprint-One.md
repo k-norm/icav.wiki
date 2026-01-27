@@ -325,12 +325,6 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 **Wiki Contributions:**
 
 - [Sprint One](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One) - Documented detailed implementation details for item count display, and auto-refresh mechanism with code snippets and explanations
-**Code Contributions:**
-
-* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/1ff39ebe0ec80ecc210a16efebc86d18e7f6b5f3 - Added ESLint and CheckStyle, implemented the ability to check off list items, and displayed the item count.
-* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/bc4c188f22b0cc650f8b8d4538179a28ac46d7f2 - Added auto-refresh so that notes are updated and displayed properly.
-
-**Wiki Contributions:** N.A.
 
 **Git Activity:** [Commits by Chehak](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Chehak%20Chopra)
 
