@@ -58,7 +58,9 @@ useEffect(() => {
 }, []);
 ```
 
-This ensures notes appear instantly after adding and stay synchronized across all interactions, as demonstrated in the video below.Child issues:
+This ensures notes appear instantly after adding and stay synchronized across all interactions, as demonstrated in the video below.
+
+##### Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/9+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/8+
@@ -68,7 +70,7 @@ This ensures notes appear instantly after adding and stay synchronized across al
 - [MR !1: Item-Count, EsLint](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/1)
 - Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+
 
-Child issues:
+##### Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/14+
 
@@ -117,7 +119,7 @@ const progressPercent = notes.length > 0 ? (completedCount / notes.length) * 100
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1+
 
-Child issues:
+##### Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
 * Evidence for Frontend Date Display ![Screenshot 2026-01-26 at 6.52.28 PM.png](uploads/1ca4c9158c8dfc907e99b5d718f27274/Screenshot_2026-01-26_at_6.52.28_PM.png){width="711" height="482"}
@@ -243,9 +245,10 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 - [Communication and Conflict Resolution](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Communication-and-Conflict-Resolution/history) - Fixed final paragraph wording
 - [Sprint One](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/history) - Added Individual Contributions section
 
-**Git Activity:** 
+**Git Activity:**
+
 - [Commits by Yingqi Xu](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Yingqi%20Xu)
-- [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40 
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40
 
 ---
 
@@ -309,7 +312,7 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 **Git Activity:**
 
 * [Commits by Sophie](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Sophie%20Hoogeveen)
-* [User activity](https://gitlab.socs.uoguelph.ca/users/shoogeve/activity) for @shoogeve
+* [User Activity](https://gitlab.socs.uoguelph.ca/users/shoogeve/activity) for @shoogeve
 
 ---
 
