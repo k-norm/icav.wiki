@@ -21,7 +21,7 @@
 <details>
 <summary>Click to expand</summary>
 
- Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
+Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
 
 ### Bug Fix and User Stories
 
@@ -56,7 +56,7 @@ Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
 * Evidence for Frontend Date Display
-
+  ![Screenshot 2026-01-26 at 6.52.28 PM.png](uploads/1ca4c9158c8dfc907e99b5d718f27274/Screenshot_2026-01-26_at_6.52.28_PM.png){width=711 height=482}
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
 * Evidence for Backend Date Retrieval ![Backend_date_retrieval](uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4)
 
@@ -79,9 +79,9 @@ Child issues:
 
 Click to expand
 
-See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Development-Tools) and [Languages and Libraries](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries) for more information.
-
 </summary>
+
+See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Development-Tools) and [Languages and Libraries](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries) for more information.
 
 ### Containerization
 
@@ -98,9 +98,6 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 | Kieran Norman | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
 | Sophie Hoogeveen | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
 | Yingqi Xu | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
-
-
-### 
 
 ### Repository and Version Control
 
@@ -236,10 +233,9 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 - [Sprint One](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One) - Linked Scrum board, issue tickets, and activity dashboards; added meeting notes; updated Docker evidence table.
 - https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards - Added branch naming conventions.
 
-**Git Activity:** 
+**Git Activity:**
 
 * [Commits by Sophie](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Sophie%20Hoogeveen)
-
 * [User activity](https://gitlab.socs.uoguelph.ca/users/shoogeve/activity) for @shoogeve
 
 </details>
