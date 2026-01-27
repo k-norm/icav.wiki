@@ -90,14 +90,13 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - List the roles assigned to team members for this sprint (Scrum Master, Product Owner Representative, Developers).
 
-</details>
-
 | Role | Team member |
 |------|-------------|
 | Scrum Master | Lucas |
 | Product Owner Representative | Sophie |
 | Developers | Chehak, Caitlin, Kieran |
 
+</details>
 
 <details>
 <summary>
