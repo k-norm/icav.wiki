@@ -4,7 +4,7 @@
 
 1. [Development](#development)
    - [Bug Fix and User Stories](#bug-fix-and-user-stories)
-     * [Bug fix: Refresh when new item is added](#bug-fix-refresh-when-new-item-is-added)
+     * [Bug fix: Refresh when new item is added](#bug-fix:-refresh-when-a-new-item-is-added)
      * [User story: Item Count](#user-story-item-count)
      * [User story: Current Date Display](#user-story-current-date-display)
      * [Tech task: Linters](#tech-task-linters)
@@ -213,6 +213,7 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 
 **Monday, January 26**
 
+* [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1) completed by Yingqi and closed, ready to deploy.
 * Confirmed that deployment, completed by Kieran, was successful.
 * Reminded team members to submit their peer evaluations and sprint reflections for tonight.
 * Reviewed submission requirements.
@@ -353,4 +354,3 @@ Completed the Languages and Libraries section.
 **Git Activity:** [Commits by Caitlin](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Caitlin%20Christopoulos)
 
 </details>
-
