@@ -64,7 +64,7 @@ Child issues:
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/8+
 
 ##### User story: Item Count
-`- [MR !1: Item-Count, EsLint](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/1)-`
+- [MR !1: Item-Count, EsLint](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/1)-
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+
 Child issues:
 
