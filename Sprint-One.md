@@ -20,7 +20,7 @@
 
 <details>
 <summary>Click to expand</summary>
-- LINK FOR THE DEPLOYED SERVER <https://saffron-site.socs.uoguelph.ca/>
+- LINK FOR THE DEPLOYED SERVER [yatdl](https://saffron-site.socs.uoguelph.ca/)
 
 ### Bug Fix and User Stories
 
