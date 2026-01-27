@@ -7,6 +7,7 @@
      * [Bug fix: Refresh when new item is added](#bug-fix-refresh-when-new-item-is-added)
      * [User story: Item Count](#user-story-item-count)
      * [User story: Current Date Display](#user-story-current-date-display)
+     * [Tech task: Linters](#tech-task-linters)
    - [Team Activity](#team-activity)
 2. [Technology Use](#technology-use)
    - [Containerization](#containerization)
@@ -55,10 +56,16 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1+
 Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/13+
-* Evidence for Frontend Date Display
-  ![Screenshot 2026-01-26 at 6.52.28 PM.png](uploads/1ca4c9158c8dfc907e99b5d718f27274/Screenshot_2026-01-26_at_6.52.28_PM.png){width=711 height=482}
+* Evidence for Frontend Date Display ![Screenshot 2026-01-26 at 6.52.28 PM.png](uploads/1ca4c9158c8dfc907e99b5d718f27274/Screenshot_2026-01-26_at_6.52.28_PM.png){width="711" height="482"}
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
 * Evidence for Backend Date Retrieval ![Backend_date_retrieval](uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4)
+
+##### Tech task: Linters
+
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6+
+
+* Added ESLint for the front end and CheckStyle for the back end.
+* For further information on the linters, see Linters section in https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards#linters.
 
 ### Team Activity
 
@@ -67,6 +74,7 @@ Child issues:
   - The team’s **GitLab analytics dashboard:**
     * [Productivity dashboard](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/productivity_analytics?group_id=cis3760w26/saffron)
     * [Contribution dashboard](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics)
+- Also see [Individual Contributions](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One#:~:text=Scrum%20Board-,Individual%20Contributions,-Yingqi%20Xu) further down this page.
 
 </details>
 
@@ -75,11 +83,7 @@ Child issues:
 ## Technology Use
 
 <details>
-<summary>
-
-Click to expand
-
-</summary>
+<summary>Click to expand</summary>
 
 See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Development-Tools) and [Languages and Libraries](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries) for more information.
 
@@ -99,6 +103,7 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 | Sophie Hoogeveen | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
 | Yingqi Xu | \[X\] Yes / \[ \] No | \[X\] Yes / \[ \] No | \[ \] Yes / \[X\] No | N.A. |
 
+
 ### Repository and Version Control
 
 - Link to [GitLab repository](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl).
@@ -108,6 +113,7 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
   * `feature/*` is used to develop completely **new** features.
   * `bugfix/*` is used to fix an issue in an existing, **broken** feature.
   * `improvement/*` is used to add onto an existing, **functional** feature.
+- For further information on branching strategies, see https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards.
 
 </details>
 
@@ -129,19 +135,20 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
     * Blocked by [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), assigned to Chehak.
 * [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6) to be added by Chehak and Sophie.
 * [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3) to be worked on by Kieran and Lucas.
-* Work on tasks however time permits.; wait for further information on the moved deadline.
+* Work on tasks however time permits; wait for further information on the moved deadline.
 
 **Thursday, January 22**
 
-* [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3), [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6), [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5) completed.
+* [Refresh Bug](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3), [Check Items Off](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/16), [Linters](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6), [Item Count](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5) completed by Chehak.
 * [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1) is the only remaining coding task. Aim to finish it for Monday, January 26.
-* Wiki documentation to be done for Monday as well.
+* Wiki documentation to be done for Monday as well by all members.
+* Deployment to be completed by Kieran once [Current Date Display](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1) is closed.
 * Meet on **Monday, January 26 at 6 pm EST** to review submission requirements and finalize any remaining details.
 
 **Monday, January 26**
 
 * Confirmed that deployment, completed by Kieran, was successful.
-* Reminded team members to submit their peer evaluations and sprint reflections.
+* Reminded team members to submit their peer evaluations and sprint reflections for tonight.
 * Reviewed submission requirements.
 
 ### Scrum Board
@@ -237,6 +244,8 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 
 * [Commits by Sophie](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Sophie%20Hoogeveen)
 * [User activity](https://gitlab.socs.uoguelph.ca/users/shoogeve/activity) for @shoogeve
+
+---
 
 </details>
 
