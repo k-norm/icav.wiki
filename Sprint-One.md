@@ -346,7 +346,9 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/c52c7d5d8d210accf13ac1b233a655cb3434a81f - Approved and merged code written by Yingqi.
 
-**Wiki Contributions:** N.A.
+**Wiki Contributions:**
+
+Completed the Languages and Libraries section.
 
 **Git Activity:** [Commits by Caitlin](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Caitlin%20Christopoulos)
 
