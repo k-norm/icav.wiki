@@ -63,10 +63,10 @@ This ensures notes appear instantly after adding and stay synchronized across al
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/9+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/8+
 
-##### User story: Item Count
+#### User story: Item Count
 
 - [MR !1: Item-Count, EsLint](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/1)
-- Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+ 
+- Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+
 
 Child issues:
 
