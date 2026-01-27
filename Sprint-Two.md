@@ -71,8 +71,11 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 ### Branching and Code Reviews
 
-- Provide a link to the **branches page** of your repository.
-- Summarize your team’s branching strategy, ensuring it aligns with the naming conventions.
+- Link to [**branches page**](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/branches) of our repository.
+- Summarize your team’s branching strategy, ensuring it aligns with the naming conventions:
+  * `feature/*` is used to develop completely **new** features.
+  * `bugfix/*` is used to fix an issue in an existing, **broken** feature.
+  * `improvement/*` is used to add onto an existing, **functional** feature.
 - Provide a link to your **merge requests page** and include evidence of at least 3 completed code reviews:
 
 </details>
@@ -103,4 +106,3 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 - Highlight any updates or improvements made to the process during this sprint.
 
 </details>
-
