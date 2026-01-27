@@ -4,7 +4,7 @@
 
 1. [Development](#development)
    - [User Stories Completed](#user-stories-completed)
-     * [User story 1: Display task status](#user-story-1-display-task-status)
+     * [User story 1: Assign a status to a task](#user-story-1-display-task-status)
      * [User story 2: Filter tasks by status](#user-story-2-filter-tasks-by-status)
    - [Team Activity](#team-activity)
    - [Sprint-Specific Development Requirements](#sprint-specific-development-requirements)
@@ -24,9 +24,9 @@
   - Links to the deployment server showcasing the implemented user stories.
   - Notes or screenshots that demonstrate the functionality of each user story.
 
-#### User story 1: Display task status
+#### User story 1: Assign a status to a task
 
-Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/21+
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/25+
 
 #### **User story 2: Filter tasks by status**
 
@@ -126,6 +126,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 - [Wiki_Page_Name](URL) - Description
 
 **Git Activity:**
+
 - [Commits by Yingqi Xu](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Yingqi%20Xu)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40
 
@@ -141,9 +142,10 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - [Wiki_Page_Name](URL) - Description
 
-**Git Activity:** 
+**Git Activity:**
+
 - [Commits by Iliyan](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Iliyan%20Momin)
-- [User Activity](https://gitlab.socs.uoguelph.ca/users/imomin/activity) for @imomin 
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/imomin/activity) for @imomin
 
 ---
 
@@ -157,9 +159,10 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - [Wiki_Page_Name](URL) - Description
 
-**Git Activity:** 
+**Git Activity:**
+
 - [Commits by Lucas](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Lucas%20Scott)
-- [User Activity](https://gitlab.socs.uoguelph.ca/users/lscott16/activity) for @lscott16 
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/lscott16/activity) for @lscott16
 
 ---
 
@@ -173,9 +176,10 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - [Wiki_Page_Name](URL) - Description
 
-**Git Activity:** 
+**Git Activity:**
+
 - [Commits by Kieran](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Kieran%20Norman)
-- [User Activity](https://gitlab.socs.uoguelph.ca/users/normank/activity) for @normank 
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/normank/activity) for @normank
 
 ---
 
@@ -206,9 +210,10 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - [Wiki_Page_Name](URL) - Description
 
-**Git Activity:** 
+**Git Activity:**
+
 - [Commits by Chehak](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Chehak%20Chopra)
-- [User Activity](https://gitlab.socs.uoguelph.ca/users/choprac/activity) for @choprac 
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/choprac/activity) for @choprac
 
 ---
 
@@ -222,8 +227,10 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - [Wiki_Page_Name](URL) - Description
 
-**Git Activity:** 
+**Git Activity:**
+
 - [Commits by Caitlin](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Caitlin%20Christopoulos)
-- [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08 
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
+
