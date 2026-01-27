@@ -1,17 +1,18 @@
 ---
 title: Development Tools
 ---
+
 # Saffron Development Tools and Environment Setup
 
 This document outlines the development tools and environment setup required for the Saffron project.
 
 ## Table of Contents
-- [Essential Commands](#essential-commands)
-- [IDE and Code Editors](#ide-and-code-editors)
-- [Containerization](#containerization)
-- [Version Control](#version-control)
-- [Build Tools](#build-tools)
-- [Debugging Tools](#debugging-tools)
+1. [Essential Commands](#essential-commands)
+2. [IDE and Code Editors](#ide-and-code-editors)
+3. [Containerization](#containerization)
+4. [Version Control](#version-control)
+5. [Build Tools](#build-tools)
+6. [Debugging Tools](#debugging-tools)
 
 ## Essential Commands
 
