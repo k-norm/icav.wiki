@@ -244,7 +244,7 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 - [Sprint One](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One/history) - Added Individual Contributions section
 
 **Git Activity:** [Commits by Yingqi Xu](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Yingqi%20Xu)
-
+[User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40 
 ---
 
 ### Iliyan Momin
