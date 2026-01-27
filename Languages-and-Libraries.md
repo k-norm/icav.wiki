@@ -6,7 +6,7 @@ title: Languages and Libraries
 ### Languages
 
 - Back-End: Java
-- Front-End: JavaScript, Typescript, HTML, CSS, 
+- Front-End: JavaScript, Typescript, HTML, CSS
 - Database: SQL
 
 ### Libraries (and more)
