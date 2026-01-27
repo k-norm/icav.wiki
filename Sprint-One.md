@@ -309,6 +309,24 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 
 **Code Contributions:**
 
+* [yatdl@1ff39ebe](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/1ff39ebe0ec80ecc210a16efebc86d18e7f6b5f3) - Added ESLint and CheckStyle linters, implemented the ability to check off list items, and displayed the item count.
+  * **ESLint**: Configured for React + TypeScript with 2-space indentation, single quotes, and trailing commas
+  * **CheckStyle**: Set up for Java with 120-char line limit and comprehensive naming conventions
+  * **Checkbox Feature**: Added toggle functionality in `NoteList.tsx` with real-time database updates
+  * **Item Count**: Implemented count display badge and progress bar showing completed vs. remaining items
+  * **Database Integration**: Connected the checkbox state to the backend completion flag persisted in MariaDB
+
+* [yatdl@bc4c188f](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/bc4c188f22b0cc650f8b8d4538179a28ac46d7f2) - Added auto-refresh mechanism so that notes are updated and displayed properly without manual refresh.
+  * **Auto-Refresh Logic**: Implemented 1-second interval polling in `NoteList.tsx` to fetch latest notes from backend
+  * **Component Remounting**: Added `refreshTrigger` state in `App.tsx` to force NoteList re-render when new notes are added
+  * **Real-Time Updates**: Ensures UI stays synchronized with database changes across all user interactions
+  * **Instant Feedback**: Eliminated the need for manual page refresh when adding, completing, or modifying notes
+
+**Wiki Contributions:**
+
+- [Sprint One](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-One) - Documented detailed implementation details for item count display, and auto-refresh mechanism with code snippets and explanations
+**Code Contributions:**
+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/1ff39ebe0ec80ecc210a16efebc86d18e7f6b5f3 - Added ESLint and CheckStyle, implemented the ability to check off list items, and displayed the item count.
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/bc4c188f22b0cc650f8b8d4538179a28ac46d7f2 - Added auto-refresh so that notes are updated and displayed properly.
 
