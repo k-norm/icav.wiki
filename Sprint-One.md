@@ -4,7 +4,7 @@
 
 1. [Development](#development)
    - [Bug Fix and User Stories](#bug-fix-and-user-stories)
-     * [Bug fix: Refresh when a new item is added](#bug-fix:-refresh-when-a-new-item-is-added)
+     * [Bug fix: Refresh when a new item is added](#bug-fix-refresh-when-a-new-item-is-added)
      * [User story: Item Count](#user-story-item-count)
      * [User story: Current Date Display](#user-story-current-date-display)
      * [Tech task: Linters](#tech-task-linters)
