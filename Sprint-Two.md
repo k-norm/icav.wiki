@@ -77,7 +77,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
   * `feature/*` is used to develop completely **new** features.
   * `bugfix/*` is used to fix an issue in an existing, **broken** feature.
   * `improvement/*` is used to add onto an existing, **functional** feature.
-- Provide a link to your **merge requests page** and include evidence of at least 3 completed code reviews:
+- Provide a link to your **merge requests page** and include evidence of at least 3 completed code reviews: [Merge requests](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/merge_requests)
 
 </details>
 
@@ -114,9 +114,17 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
   - Dates, times, and locations.
   - Notes about any blockers discussed during the meetings.
 
-### Code Review Process
+**Tuesday, January 27 @ 12-12:30 pm**
 
-* [Merge requests page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/merge_requests)
+- Reviewed Sprint 2 PDF on Moodle
+- Assigned tentative team roles
+- Assigned tasks to members:
+  - Code Review documentation, assigned to Lucas
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/24+, assigned to Chehak
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+, assigned to Caitlin
+- Progress and updates to be assessed during Thursday's meeting
+
+### Code Review Process
 
 - Provide a link to your team’s code review process description or template.
 - Highlight any updates or improvements made to the process during this sprint.
