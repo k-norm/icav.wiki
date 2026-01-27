@@ -4,8 +4,8 @@
 
 1. [Development](#development)
    - [User Stories Completed](#user-stories-completed)
-     * [User story 1: Display task status](user-story-1-display-task-status)
-     * [User story 2: Filter tasks by status](user-story-2-filter-tasks-by-status)
+     * [User story 1: Display task status](#user-story-1-display-task-status)
+     * [User story 2: Filter tasks by status](#user-story-2-filter-tasks-by-status)
    - [Team Activity](#team-activity)
    - [Sprint-Specific Development Requirements](#sprint-specific-development-requirements)
 2. [Technology Use](#technology-use)
