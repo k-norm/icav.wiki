@@ -10,6 +10,7 @@
    - [Sprint-Specific Development Requirements](#sprint-specific-development-requirements)
 2. [Technology Use](#technology-use)
 3. [Scrum Process](#scrum-process)
+4. [Individual Contributions](#individual-contributions)
 
 ## Development
 
@@ -104,5 +105,125 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - Provide a link to your team’s code review process description or template.
 - Highlight any updates or improvements made to the process during this sprint.
+
+</details>
+
+---
+
+## Individual Contributions
+
+<details>
+<summary>Click to expand</summary>
+
+### Yingqi Xu
+
+**Code Contributions:**
+
+- [MR_name](URL) - Description
+
+**Wiki Contributions:**
+
+- [Wiki_Page_Name](URL) - Description
+
+**Git Activity:**
+- [Commits by Yingqi Xu](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Yingqi%20Xu)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40
+
+---
+
+### Iliyan Momin
+
+**Code Contributions:**
+
+- [MR_name](URL) - Description
+
+**Wiki Contributions:**
+
+- [Wiki_Page_Name](URL) - Description
+
+**Git Activity:** 
+- [Commits by Iliyan](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Iliyan%20Momin)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/imomin/activity) for @imomin 
+
+---
+
+### Lucas Scott
+
+**Code Contributions:**
+
+- [MR_name](URL) - Description
+
+**Wiki Contributions:**
+
+- [Wiki_Page_Name](URL) - Description
+
+**Git Activity:** 
+- [Commits by Lucas](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Lucas%20Scott)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/lscott16/activity) for @lscott16 
+
+---
+
+### Kieran Norman
+
+**Code Contributions:**
+
+- [MR_name](URL) - Description
+
+**Wiki Contributions:**
+
+- [Wiki_Page_Name](URL) - Description
+
+**Git Activity:** 
+- [Commits by Kieran](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Kieran%20Norman)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/normank/activity) for @normank 
+
+---
+
+### Sophie Hoogeveen
+
+**Code Contributions:**
+
+- [MR_name](URL) - Description
+
+**Wiki Contributions:**
+
+- [Wiki_Page_Name](URL) - Description
+
+**Git Activity:**
+
+- [Commits by Sophie](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Sophie%20Hoogeveen)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/shoogeve/activity) for @shoogeve
+
+---
+
+### Chehak Chopra
+
+**Code Contributions:**
+
+- [MR_name](URL) - Description
+
+**Wiki Contributions:**
+
+- [Wiki_Page_Name](URL) - Description
+
+**Git Activity:** 
+- [Commits by Chehak](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Chehak%20Chopra)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/choprac/activity) for @choprac 
+
+---
+
+### Caitlin Christopoulos
+
+**Code Contributions:**
+
+- [MR_name](URL) - Description
+
+**Wiki Contributions:**
+
+- [Wiki_Page_Name](URL) - Description
+
+**Git Activity:** 
+- [Commits by Caitlin](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Caitlin%20Christopoulos)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08 
 
 </details>
