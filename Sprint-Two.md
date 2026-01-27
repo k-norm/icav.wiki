@@ -122,6 +122,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
   - Code Review documentation, assigned to Lucas
   - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/24+, assigned to Chehak
   - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+, assigned to Caitlin
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/29+, assigned to Kieran
 - Progress and updates to be assessed during Thursday's meeting
 
 ### Code Review Process
