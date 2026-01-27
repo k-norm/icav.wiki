@@ -247,5 +247,28 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
 
 ---
 
+### Chehak Chopra
+
+**Code Contributions:**
+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/1ff39ebe0ec80ecc210a16efebc86d18e7f6b5f3 - Added ESLint and CheckStyle, implemented the ability to check off list items, and displayed the item count.
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/bc4c188f22b0cc650f8b8d4538179a28ac46d7f2 - Added auto-refresh so that notes are updated and displayed properly.
+
+**Wiki Contributions:** N.A.
+
+**Git Activity:** [Commits by Chehak](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Chehak%20Chopra)
+
+---
+
+### Caitlin Christopoulos
+
+**Code Contributions:**
+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/c52c7d5d8d210accf13ac1b233a655cb3434a81f - Approved and merged code written by Yingqi.
+
+**Wiki Contributions:** N.A.
+
+**Git Activity:** [Commits by Caitlin](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Caitlin%20Christopoulos)
+
 </details>
 
