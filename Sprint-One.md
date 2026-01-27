@@ -30,7 +30,30 @@ Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
   - Links to issue tickets.
   - Evidence of testing (e.g., screenshots, logs).
 
-##### Bug fix: Refresh when new item is added
+##### Bug fix: Refresh when a new item is added
+
+**Problem:** When users added a new note, it didn't appear in the list without a manual page refresh.
+
+**Solution:** Implemented a refresh trigger and interval of 1000ms:
+
+1. **Component Remounting** - Added `refreshTrigger` state in `App.tsx` that increments when a note is added:
+```tsx
+const handleNoteAdded = useCallback(() => {
+  setRefreshTrigger(prev => prev + 1);
+}, []);
+```
+
+2. **Auto-Refresh** - Added 1-second auto-refresh interval in `NoteList.tsx`:
+```tsx
+useEffect(() => {
+  const interval = setInterval(() => {
+    fetchNotes();
+  }, 1000);
+  return () => clearInterval(interval);
+}, []);
+```
+
+This ensures notes appear instantly after adding and stay synchronized across all interactions, as demonstrated in the video below.
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+ ![Screen_Recording_2026-01-26_at_5.42.21_PM](uploads/b83f1da274f26a86cb5da25c0c814d4e/Screen_Recording_2026-01-26_at_5.42.21_PM.mov)
 
