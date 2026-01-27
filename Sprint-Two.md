@@ -1,0 +1,106 @@
+# Sprint 2
+
+## Table of Contents
+
+1. [Development](#development)
+   - [User Stories Completed](#user-stories-completed)
+     * [User story 1: Display task status](user-story-1-display-task-status)
+     * [User story 2: Filter tasks by status](user-story-2-filter-tasks-by-status)
+   - [Team Activity](#team-activity)
+   - [Sprint-Specific Development Requirements](#sprint-specific-development-requirements)
+2. [Technology Use](#technology-use)
+3. [Scrum Process](#scrum-process)
+
+## Development
+
+<details>
+<summary>Click to expand</summary>
+
+### User Stories Completed
+
+- List all the user stories that were completed during the sprint. Include:
+  - Links to all issue tickets related to the user story. The tickets must indicate how the user story was completed.
+  - Links to the deployment server showcasing the implemented user stories.
+  - Notes or screenshots that demonstrate the functionality of each user story.
+
+#### User story 1: Display task status
+
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/21+
+
+#### **User story 2: Filter tasks by status**
+
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
+
+---
+
+### Team Activity
+
+- [**Burndown chart**](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/cadences/165/iterations/2997) for this sprint.
+- Provide a link to the **GitLab analytics dashboard**:
+  - [Productivity metrics.](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/productivity_analytics?group_id=cis3760w26/saffron)
+  - [Contribution metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics).
+
+### Sprint-Specific Development Requirements
+
+- For each user story:
+  - Summarize how the acceptance criteria were met.
+  - Explain how the unit tests validated the criteria.
+  - Highlight any challenges encountered and how they were resolved.
+
+</details>
+
+## Technology Use
+
+<details>
+<summary>Click to expand</summary>
+
+### Unit Testing
+
+- Provide links to:
+  - Unit test files (in the repo) for the frontend (TypeScript).
+  - Unit test files (in the repo) for the backend (Spring Boot).
+  - Documentation on how to run the unit tests.
+  - A summary of how test doubles (e.g., stubs, mocks) were implemented and why.
+
+### Continuous Integration
+
+- Provide links to:
+  - The CI pipeline configuration file.
+  - Pipeline runs showing successful executions.
+  - Evidence that the pipeline prevents merges if it fails.
+
+### Branching and Code Reviews
+
+- Provide a link to the **branches page** of your repository.
+- Summarize your team’s branching strategy, ensuring it aligns with the naming conventions.
+- Provide a link to your **merge requests page** and include evidence of at least 3 completed code reviews:
+
+</details>
+
+## Scrum Process
+
+<details>
+<summary>Click to expand</summary>
+
+### Roles and Responsibilities
+
+- List the roles assigned to team members for this sprint (Scrum Master, Product Owner Representative, Developers).
+
+### Sprint Board
+
+- [Sprint 2 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2184).
+- Issues must have clear descriptions, assignees, and due dates.
+
+### Standup Meetings
+
+- Provide the schedule for standup meetings:
+  - Dates, times, and locations.
+  - Notes about any blockers discussed during the meetings.
+
+### Code Review Process
+
+- Provide a link to your team’s code review process description or template.
+- Highlight any updates or improvements made to the process during this sprint.
+
+</details>
+
