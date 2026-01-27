@@ -30,16 +30,17 @@ Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
   - Links to issue tickets.
   - Evidence of testing (e.g., screenshots, logs).
 
-##### Bug fix: Refresh when a new item is added
-`
-- [MR !6: Auto Refresh Fix ](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/6)- 
-Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+ ![Screen_Recording_2026-01-26_at_5.42.21_PM](uploads/b83f1da274f26a86cb5da25c0c814d4e/Screen_Recording_2026-01-26_at_5.42.21_PM.mov)
+#### Bug fix: Refresh when a new item is added
+
+- [MR !6: Auto Refresh Fix](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/6)
+- Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/3+ ![Screen_Recording_2026-01-26_at_5.42.21_PM](uploads/b83f1da274f26a86cb5da25c0c814d4e/Screen_Recording_2026-01-26_at_5.42.21_PM.mov)
 
 **Problem:** When users added a new note, it didn't appear in the list without a manual page refresh.
 
 **Solution:** Implemented a refresh trigger and interval of 1000ms:
 
 1. **Component Remounting** - Added `refreshTrigger` state in `App.tsx` that increments when a note is added:
+
 ```tsx
 const handleNoteAdded = useCallback(() => {
   setRefreshTrigger(prev => prev + 1);
@@ -47,6 +48,7 @@ const handleNoteAdded = useCallback(() => {
 ```
 
 2. **Auto-Refresh** - Added 1-second auto-refresh interval in `NoteList.tsx`:
+
 ```tsx
 useEffect(() => {
   const interval = setInterval(() => {
@@ -56,16 +58,16 @@ useEffect(() => {
 }, []);
 ```
 
-This ensures notes appear instantly after adding and stay synchronized across all interactions, as demonstrated in the video below.
-
-Child issues:
+This ensures notes appear instantly after adding and stay synchronized across all interactions, as demonstrated in the video below.Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/9+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/8+
 
 ##### User story: Item Count
-- [MR !1: Item-Count, EsLint](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/1)-
-Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+
+
+- [MR !1: Item-Count, EsLint](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/1)
+- Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/5+ 
+
 Child issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/14+
@@ -75,6 +77,7 @@ Child issues:
 **Solution:** Added item count display and progress tracking in `NoteList.tsx`:
 
 1. **Count Display** - Shows total items with a badge:
+
 ```tsx
 <div className="note-stats">
   <span className="item-count">{notes.length} items</span>
@@ -82,12 +85,14 @@ Child issues:
 ```
 
 2. **Progress Calculation** - Calculates completion percentage:
+
 ```tsx
 const completedCount = notes.filter(note => note.completed).length;
 const progressPercent = notes.length > 0 ? (completedCount / notes.length) * 100 : 0;
 ```
 
 3. **Visual Progress Bar** - Displays completion progress with statistics:
+
 ```tsx
 <div className="progress-container">
   <div className="progress-bar" style={{ width: `${progressPercent}%` }}></div>
@@ -96,6 +101,7 @@ const progressPercent = notes.length > 0 ? (completedCount / notes.length) * 100
 ```
 
 **Implementation Details:**
+
 - Frontend displays item count dynamically by filtering the notes array
 - Progress bar width updates in real-time as items are marked completed
 - Statistics show both completed and remaining item counts
@@ -107,7 +113,7 @@ const progressPercent = notes.length > 0 ? (completedCount / notes.length) * 100
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/15+
 * ![Screen_Recording_2026-01-26_at_5.14.09_PM](uploads/0b91daf0a18ee428fe52471437ff7e79/Screen_Recording_2026-01-26_at_5.14.09_PM.mov)
 
-##### User story: Current Date Display
+#### User story: Current Date Display
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/1+
 
@@ -118,7 +124,7 @@ Child issues:
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/12+
 * Evidence for Backend Date Retrieval ![Backend_date_retrieval](uploads/e06fa6fbf77c1c48ef0c68e39758ee77/Backend_date_retrieval.mp4)
 
-##### Tech task: Linters
+#### Tech task: Linters
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/6+
 
@@ -315,7 +321,6 @@ See [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffro
   * **Checkbox Feature**: Added toggle functionality in `NoteList.tsx` with real-time database updates
   * **Item Count**: Implemented count display badge and progress bar showing completed vs. remaining items
   * **Database Integration**: Connected the checkbox state to the backend completion flag persisted in MariaDB
-
 * [yatdl@bc4c188f](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/bc4c188f22b0cc650f8b8d4538179a28ac46d7f2) - Added auto-refresh mechanism so that notes are updated and displayed properly without manual refresh.
   * **Auto-Refresh Logic**: Implemented 1-second interval polling in `NoteList.tsx` to fetch latest notes from backend
   * **Component Remounting**: Added `refreshTrigger` state in `App.tsx` to force NoteList re-render when new notes are added
