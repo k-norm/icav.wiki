@@ -2,6 +2,7 @@
 title: Development Tools
 ---
 
+
 # Saffron Development Tools and Environment Setup
 
 This document outlines the development tools and environment setup required for the Saffron project.
@@ -131,6 +132,6 @@ VS Code Dev Containers allow you to develop inside a Docker container, providing
 ### Database Access
 - Connect to MariaDB container:
 ```bash
-  docker exec -it yatdl-database-1 mysql -u root -p
+  docker compose exec database mysql -u root -p
 ```
-  (Default password is in the `compose.yaml` file)
+(Default password is `pwd` as defined in compose.yaml)
