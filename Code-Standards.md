@@ -14,6 +14,11 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
    - [Typescript](#typescript)
 7. [Static Analysis Tools](#static-analysis-tools)
 8. [Git Practices](#git-practices)
+   - [Branching and Branch Naming](#branching-and-branch-naming)
+   - [Merge Requests](#merge-requests)
+   - [Pushing to Main](#pushing-to-main)
+   - [CI Pipelines](#ci-pipelines)
+9. [Unit Testing](#unit-testing)
 
 ## Naming
 
@@ -62,6 +67,23 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 - Use Javadoc comments for methods and classes.
 
 ### Typescript-Specific Comments
+
+- Use JSDoc-style comments for functions and interfaces:
+```typescript
+  /**
+   * Calculates the total price including tax.
+   * @param price - The base price
+   * @param taxRate - The tax rate as a decimal (e.g., 0.13 for 13%)
+   * @returns The total price with tax
+   */
+  function calculateTotal(price: number, taxRate: number): number {
+    return price * (1 + taxRate);
+  }
+```
+- Document complex types and interfaces with descriptions.
+- Use `// TODO:` comments for planned improvements.
+- Use `// FIXME:` comments for known issues that need attention.
+- Avoid commented-out code; use version control instead.
 
 ## Build Tools
 
@@ -145,7 +167,14 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 ### Typescript-Specific Tools
 
-- Use ESLint and resolve any issues it reports.
+- **ESLint**: Primary static analysis tool for TypeScript/React
+  - Detects potential bugs, style issues, and problematic patterns
+  - Run: `npm run lint` or `npx eslint . --ext .js,.jsx,.ts,.tsx`
+  - Fix auto-fixable issues: `npm run lint -- --fix`
+- **TypeScript Compiler (`tsc`)**: Built-in type checking
+  - Enable `strict` mode in `tsconfig.json` for maximum type safety
+  - Run: `npx tsc --noEmit` to check types without building
+- Integrate both tools into the CI pipeline to catch issues before merge.
 
 # Addendum: Git Practices
 
@@ -183,11 +212,45 @@ This addendum outlines the Git practices followed by the Saffron team. These pra
 
 - Submit merge requests with meaningful descriptions.
 - Use feedback from reviewers.
+- **The merge request author cannot approve their own MR.**
+- At least one team member must review and approve before merging.
+
+### Code Review Process
+
+1. **Author** creates a merge request with:
+   - Clear title describing the change
+   - Description of what was changed and why
+   - Link to the related issue
+   - Screenshots for UI changes (if applicable)
+
+2. **Reviewer** checks the following:
+   - [ ] Code follows team coding standards
+   - [ ] Variable and function names are meaningful
+   - [ ] No unnecessary complexity or code duplication
+   - [ ] Unit tests are included and pass
+   - [ ] No linter warnings or errors
+   - [ ] Code is readable and well-commented where needed
+
+3. **Feedback** is provided via GitLab comments:
+   - Use the discussion feature to leave inline comments
+   - Be constructive and specific
+   - Suggest improvements, not just criticisms
+
+4. **Author** addresses all comments and pushes updates.
+
+5. **Reviewer** approves once all issues are resolved.
+
+6. **Merge** only after:
+   - At least one approval received
+   - CI pipeline passes
+   - All discussions resolved
 
 ### Best Practices
 
 - Run tests before creating a merge request.
 - Resolve conflicts before merging.
+- Keep merge requests small and focused on a single issue.
+- Respond to review feedback promptly.
 
 ## Pushing to Main
 
@@ -263,3 +326,37 @@ To ensure merge requests cannot be merged when the pipeline fails:
 1. Go to **Settings > Merge Requests** in your GitLab project
 2. Enable **"Pipelines must succeed"** under Merge checks
 3. This prevents merging any MR where the CI pipeline has failed
+
+## Unit Testing
+
+### General Guidelines
+
+- Write unit tests for all new features and bug fixes.
+- Tests should be independent and not rely on other tests.
+- Use descriptive test names that explain what is being tested.
+- Follow the Arrange-Act-Assert (AAA) pattern.
+- Aim for meaningful coverage of critical code paths.
+
+### Java-Specific Testing
+
+- **Framework**: JUnit 5
+- **Mocking**: Mockito for creating test doubles
+- Run tests: `./gradlew test`
+- Test files location: `src/test/java/`
+- Naming convention: `ClassNameTest.java`
+
+### Typescript-Specific Testing
+
+- **Framework**: Jest with React Testing Library
+- **Mocking**: Jest built-in mocks or Mock Service Worker (MSW) for API calls
+- Run tests: `npm test`
+- Test files location: Same directory as source files or `__tests__/` folder
+- Naming convention: `ComponentName.test.tsx` or `functionName.test.ts`
+
+### Test Doubles
+
+Use test doubles to isolate units under test:
+- **Mocks**: Verify interactions (e.g., check if a method was called)
+- **Stubs**: Return predefined data (e.g., fake API responses)
+- **Spies**: Record interactions without replacing behavior
+- **Dummies**: Placeholder objects for unused parameters
