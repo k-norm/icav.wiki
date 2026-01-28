@@ -32,12 +32,10 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 ## Formatting
 
 ### General Guidelines
-
-- Use 4 spaces per indentation level.
 - Limit lines to 100-120 characters.
 
 ### Java-Specific Formatting
-
+- Use 4 spaces per indentation level.
 - Keep the `import` statements at the top of the file.
 
 ### Typescript-Specific Formatting
@@ -309,11 +307,11 @@ lint-backend:
 
 lint-frontend:
   stage: lint
-  image: node:16
+  image: node:18
   script:
     - cd frontend
     - npm install
-    - npx eslint . --ext .js,.jsx,.ts,.tsx
+    - npm run lint
   rules:
     - when: always
   allow_failure: false
