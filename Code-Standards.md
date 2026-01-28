@@ -88,24 +88,22 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 ## Build Tools
 
 ### General Guidelines
-
-- Ensure all build scripts are stored in the `src/` directory.
+- Ensure all build scripts are stored in the project root directory.
 - Use different build configurations for development, testing, and production as needed.
 
 ### Java-Specific Build Tools
+- Use Gradle for dependency management and build automation.
+- Maintain `build.gradle` file with dependency definitions.
+- Build configuration location: `backend/build.gradle`
 
-- Use gradle for dependency management and build automation.
-- Maintain build.gradle file with dependency definitions.
-
-### Typescript-Specific Build Tools
-
+### TypeScript-Specific Build Tools
 - Use npm for package management.
 - Maintain `package.json` file.
+- Build configuration location: `frontend/package.json`
 
 ## Linters
 
 ### General Guidelines
-
 - Run linters as part of the CI pipeline to catch issues early.
 - Address all linter warnings and errors before merging code.
 - Configure linters to match team coding standards.
@@ -113,26 +111,27 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 - Run linters locally before pushing to catch issues early.
 
 ### Java-Specific Linters
-
 - **Checkstyle**: Enforces coding style and conventions
-  - Configuration: `checkstyle.xml` in project root
-  - Run locally: `./gradlew check`
+  - Configuration: `checkstyle.xml` in backend directory
+  - Run locally: `./gradlew check` or `./gradlew checkstyleMain`
   - Integrated into CI pipeline via Gradle
 
-### Typescript-Specific Linters
-
+### TypeScript-Specific Linters
 - **ESLint**: Primary linter for TypeScript/JavaScript/React
-  - Configuration: `.eslintrc.js`, `eslint.config.js`, or `eslint.config.mjs`
+  - Configuration: `.eslintrc.json`
   - Run locally: `npm run lint` or `npx eslint . --ext .js,.jsx,.ts,.tsx`
-  - Rules should enforce:
+  - Rules enforce:
     - Consistent formatting (indentation, quotes, semicolons)
     - No unused variables
     - Proper React hooks usage
     - TypeScript type safety
-- Install ESLint with TypeScript support:
+  - Install ESLint with TypeScript support:
 ```bash
-  npm install --save-dev eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin
+npm install --save-dev eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin
 ```
+- **Prettier**: Code formatting
+  - Configuration: `.prettierrc`
+  - Run locally: `npm run format` or `npm run format:check`
 - Run before committing: `npm run lint` to verify no errors exist.
 
 ## Language-Specific Variations
@@ -155,22 +154,22 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 ## Static Analysis Tools
 
 ### General Guidelines
-
 - Integrate static analysis tools into the CI pipeline.
 - Address issues reported by these tools before merging.
 
 ### Java-Specific Tools
+- **Checkstyle**: Enforces coding style and conventions
+  - Configuration: `checkstyle.xml`
+  - Run: `./gradlew check` or `./gradlew checkstyleMain`
+- **JaCoCo**: Code coverage analysis
+  - Run: `./gradlew test jacocoTestReport`
+  - Reports generated in `backend/build/reports/jacoco/`
 
-- **PMD**: Detects common programming flaws
-- **SpotBugs**: Finds potential bugs through static analysis
-- Run: `./gradlew check`
-
-### Typescript-Specific Tools
-
+### TypeScript-Specific Tools
 - **ESLint**: Primary static analysis tool for TypeScript/React
   - Detects potential bugs, style issues, and problematic patterns
   - Run: `npm run lint` or `npx eslint . --ext .js,.jsx,.ts,.tsx`
-  - Fix auto-fixable issues: `npm run lint -- --fix`
+  - Fix auto-fixable issues: `npm run lint:fix`
 - **TypeScript Compiler (`tsc`)**: Built-in type checking
   - Enable `strict` mode in `tsconfig.json` for maximum type safety
   - Run: `npx tsc --noEmit` to check types without building
@@ -330,7 +329,6 @@ To ensure merge requests cannot be merged when the pipeline fails:
 ## Unit Testing
 
 ### General Guidelines
-
 - Write unit tests for all new features and bug fixes.
 - Tests should be independent and not rely on other tests.
 - Use descriptive test names that explain what is being tested.
@@ -338,23 +336,22 @@ To ensure merge requests cannot be merged when the pipeline fails:
 - Aim for meaningful coverage of critical code paths.
 
 ### Java-Specific Testing
-
 - **Framework**: JUnit 5
 - **Mocking**: Mockito for creating test doubles
+- **Coverage**: JaCoCo for code coverage reporting
 - Run tests: `./gradlew test`
+- Run tests with coverage: `./gradlew test jacocoTestReport`
 - Test files location: `src/test/java/`
 - Naming convention: `ClassNameTest.java`
 
-### Typescript-Specific Testing
-
-- **Framework**: Jest with React Testing Library
-- **Mocking**: Jest built-in mocks or Mock Service Worker (MSW) for API calls
+### TypeScript-Specific Testing
+- **Framework**: Jest (bundled with React Scripts)
+- **Mocking**: Jest built-in mocks
 - Run tests: `npm test`
 - Test files location: Same directory as source files or `__tests__/` folder
 - Naming convention: `ComponentName.test.tsx` or `functionName.test.ts`
 
 ### Test Doubles
-
 Use test doubles to isolate units under test:
 - **Mocks**: Verify interactions (e.g., check if a method was called)
 - **Stubs**: Return predefined data (e.g., fake API responses)
