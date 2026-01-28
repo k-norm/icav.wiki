@@ -164,7 +164,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 **Git Activity:**
 
 - [Commits by Yingqi Xu](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Yingqi%20Xu)
-- [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40 
 
 ---
 
@@ -268,17 +268,4 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 - [Commits by Caitlin](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Caitlin%20Christopoulos)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
-  ```glql
-  query: assignee = currentUser()
-  fields: title, createdAt, milestone, assignee
-  title: Issues assigned to current user
-  ```
-
-  ```markdown
-  query: assignee = currentUser()
-  fields: title, createdAt, milestone, assignee
-  title: Issues assigned to current user
-  ```
-
 </details>
-
