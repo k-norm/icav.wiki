@@ -147,7 +147,19 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- [Code Standards](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards):
+  - [Updated Sections: Formatting - Typescript-Specific Formatting, Linters, Git Practices - CI Pipelines](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=b899280aaea488155f1d306c1745650f35bd7c66)
+  - [Add New Section: Unit Testing, Updated Sections: Comments - Typescript-Specific Comments, Static Analysis Tools - Typescript-Specific Tools, Git Practices    - Merge Requests](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=f4678e0a29716822e31ddac7a5ec2e1f80039d38)
+  - [Updated Sections: Build Tools, Linters, Static Analysis Tools, Unit Testing](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=12c38f8d86a990607468e03d622d4c1c3d90631f)
+
+- [Required Domain Knowledge](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Required-Domain-Knowledge):
+  - [Created Contents for Required Domain Knowledge Page
+](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Required-Domain-Knowledge/diff?version_id=6cf335b808a057420db7016f9dd5c3630cfc6c8c
+)
+
+- [Languages and Libraries](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries):
+  - [Rewrite Languages and Libraries Page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries/diff?version_id=02a6f5a11b6904c1b3a2a29127b687f5cb403011
+)
 
 **Git Activity:**
 
@@ -255,6 +267,18 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - [Commits by Caitlin](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Caitlin%20Christopoulos)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
+
+  ```glql
+  query: assignee = currentUser()
+  fields: title, createdAt, milestone, assignee
+  title: Issues assigned to current user
+  ```
+
+  ```markdown
+  query: assignee = currentUser()
+  fields: title, createdAt, milestone, assignee
+  title: Issues assigned to current user
+  ```
 
 </details>
 
