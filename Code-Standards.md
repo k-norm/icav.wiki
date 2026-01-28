@@ -37,6 +37,19 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 
 ### Typescript-Specific Formatting
 
+- Use 2 spaces for indentation (common TypeScript/React convention).
+- Place opening braces on the same line as the statement.
+- Use single quotes for strings (or configure consistently via ESLint).
+- Add a trailing comma in multi-line arrays and objects.
+- Keep import statements organized:
+  1. External libraries (e.g., `react`, `axios`)
+  2. Internal modules (e.g., `./components`, `./services`)
+  3. Type imports last
+- Use semicolons consistently (either always or never, as configured in ESLint).
+- Prefer arrow functions for functional components and callbacks.
+- Limit line length to 100-120 characters.
+- Use template literals for string interpolation instead of concatenation.
+
 ## Comments
 
 ### General Guidelines
@@ -74,19 +87,31 @@ Welcome to the Saffron Coding Standards documentation. This guide outlines the c
 - Run linters as part of the CI pipeline to catch issues early.
 - Address all linter warnings and errors before merging code.
 - Configure linters to match team coding standards.
+- **Linter failures must block merge requests** - the pipeline should fail if linting fails.
+- Run linters locally before pushing to catch issues early.
 
 ### Java-Specific Linters
 
 - **Checkstyle**: Enforces coding style and conventions
   - Configuration: `checkstyle.xml` in project root
-  - Run: `./gradlew check`
+  - Run locally: `./gradlew check`
+  - Integrated into CI pipeline via Gradle
 
 ### Typescript-Specific Linters
 
-- **ESLint**: Primary linter for TypeScript/JavaScript
-  - Configuration: `.eslintrc.js` or `eslint.config.js`
-  - Run: `npm run lint` or `npx eslint . --ext .js,.jsx,.ts,.tsx`
-- Rules should be configured to enforce team standards
+- **ESLint**: Primary linter for TypeScript/JavaScript/React
+  - Configuration: `.eslintrc.js`, `eslint.config.js`, or `eslint.config.mjs`
+  - Run locally: `npm run lint` or `npx eslint . --ext .js,.jsx,.ts,.tsx`
+  - Rules should enforce:
+    - Consistent formatting (indentation, quotes, semicolons)
+    - No unused variables
+    - Proper React hooks usage
+    - TypeScript type safety
+- Install ESLint with TypeScript support:
+```bash
+  npm install --save-dev eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin
+```
+- Run before committing: `npm run lint` to verify no errors exist.
 
 ## Language-Specific Variations
 
@@ -178,8 +203,63 @@ This addendum outlines the Git practices followed by the Saffron team. These pra
 
 ### General Guidelines
 
-- Coming soon.
+- The CI pipeline is defined in `.gitlab-ci.yml` at the repository root.
+- The pipeline runs automatically on every push to any branch.
+- **All pipeline stages must pass before a merge request can be merged.**
+- The pipeline should include at minimum:
+  1. **Build stage**: Compile and build the application
+  2. **Lint stage**: Run linters for both backend and frontend
+- Use `allow_failure: false` to ensure failures block the merge.
 
 ### Best Practices
 
-- Coming soon.
+- Keep pipeline jobs focused and independent.
+- Use appropriate Docker images for each job (e.g., `gradle:7.5-jdk17` for Java, `node:16` or `node:18` for TypeScript).
+- Run linters in parallel when possible to speed up the pipeline.
+- Review pipeline logs when jobs fail to identify and fix issues.
+- Test your CI configuration locally before pushing changes.
+
+### Example Pipeline Structure
+```yaml
+stages:
+  - build
+  - lint
+
+build-backend:
+  stage: build
+  image: gradle:7.5-jdk17
+  script:
+    - cd backend
+    - gradle clean build -x test -x check
+  rules:
+    - when: always
+  allow_failure: false
+
+lint-backend:
+  stage: lint
+  image: gradle:7.5-jdk17
+  script:
+    - cd backend
+    - gradle check
+  rules:
+    - when: always
+  allow_failure: false
+
+lint-frontend:
+  stage: lint
+  image: node:16
+  script:
+    - cd frontend
+    - npm install
+    - npx eslint . --ext .js,.jsx,.ts,.tsx
+  rules:
+    - when: always
+  allow_failure: false
+```
+
+### Blocking Merges on Pipeline Failure
+
+To ensure merge requests cannot be merged when the pipeline fails:
+1. Go to **Settings > Merge Requests** in your GitLab project
+2. Enable **"Pipelines must succeed"** under Merge checks
+3. This prevents merging any MR where the CI pipeline has failed
