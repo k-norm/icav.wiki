@@ -94,7 +94,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 |------|-------------|
 | Scrum Master | Lucas |
 | Product Owner Representative | Sophie |
-| Developers | Chehak, Caitlin, Kieran, Yingqi |
+| Developers | Chehak, Caitlin, Kieran, Yingqi, Iliyan |
 
 </details>
 
