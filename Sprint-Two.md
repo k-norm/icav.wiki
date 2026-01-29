@@ -137,6 +137,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 ### Code Review Process
 
 - Provide a link to your team’s code review process description or template.
+  * [Code Review](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Review)
 - Highlight any updates or improvements made to the process during this sprint.
 
 </details>
