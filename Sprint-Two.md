@@ -114,7 +114,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
   - Dates, times, and locations.
   - Notes about any blockers discussed during the meetings.
 
-**Tuesday, January 27 @ 12-12:30 pm**
+**Tuesday, January 27 @ 12-12:30 pm, Discord call**
 
 - Reviewed Sprint 2 PDF on Moodle
 - Assigned tentative team roles
@@ -124,6 +124,15 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
   - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+, assigned to Caitlin
   - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/29+, assigned to Kieran
 - Progress and updates to be assessed during Thursday's meeting
+
+**Thursday, January 29 @ 1-2:20 pm, MAC 149**
+
+* Both user stories completed by Chehak.
+* Still need to complete CI/CD pipeline with:
+  * Linters
+  * Unit tests
+  * Deployment
+* Decided to meet on **Monday, February 2 at 9 pm** for a 10-15 minute meeting to finalize submission details.
 
 ### Code Review Process
 
@@ -149,22 +158,17 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - [Code Standards](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards):
   - [Updated Sections: Formatting - Typescript-Specific Formatting, Linters, Git Practices - CI Pipelines](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=b899280aaea488155f1d306c1745650f35bd7c66)
-  - [Add New Section: Unit Testing, Updated Sections: Comments - Typescript-Specific Comments, Static Analysis Tools - Typescript-Specific Tools, Git Practices    - Merge Requests](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=f4678e0a29716822e31ddac7a5ec2e1f80039d38)
+  - [Add New Section: Unit Testing, Updated Sections: Comments - Typescript-Specific Comments, Static Analysis Tools - Typescript-Specific Tools, Git Practices - Merge Requests](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=f4678e0a29716822e31ddac7a5ec2e1f80039d38)
   - [Updated Sections: Build Tools, Linters, Static Analysis Tools, Unit Testing](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=12c38f8d86a990607468e03d622d4c1c3d90631f)
-
 - [Required Domain Knowledge](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Required-Domain-Knowledge):
-  - [Created Contents for Required Domain Knowledge Page
-](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Required-Domain-Knowledge/diff?version_id=6cf335b808a057420db7016f9dd5c3630cfc6c8c
-)
-
+  - [Created Contents for Required Domain Knowledge Page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Required-Domain-Knowledge/diff?version_id=6cf335b808a057420db7016f9dd5c3630cfc6c8c)
 - [Languages and Libraries](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries):
-  - [Rewrite Languages and Libraries Page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries/diff?version_id=02a6f5a11b6904c1b3a2a29127b687f5cb403011
-)
+  - [Rewrite Languages and Libraries Page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries/diff?version_id=02a6f5a11b6904c1b3a2a29127b687f5cb403011)
 
 **Git Activity:**
 
 - [Commits by Yingqi Xu](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Yingqi%20Xu)
-- [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40 
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40
 
 ---
 
@@ -227,7 +231,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-Two - Created Sprint Two page and Scrum board; populated the board with initial user stories and tech tasks.
 
 **Git Activity:**
 
@@ -269,3 +273,4 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
+
