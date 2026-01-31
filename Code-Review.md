@@ -12,6 +12,7 @@ title: Code Review
 
 
 
+
 # Saffron Code Review Standards
 
 Before accepting a Merge Request, refer to this checklist to ensure the code is up-to-par as per the requirements of team Saffron. There are redundancies within this checklist, as some checks fall into numerous topics.
@@ -23,8 +24,8 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
     - [TypeScript Specific](#typescript-specific-code-conventions)
 4. [Functionality](#functionality)
 5. [Documentation](#documentation)
-    - [Java Specific](java-specific-documentation)
-    - [TypeScript Specific](typescript-specific-documentation)
+    - [Java Specific](#java-specific-documentation)
+    - [TypeScript Specific](#typescript-specific-documentation)
 
 # Code Structure and Design
 - [ ] Does the code follow a logical, thought-out structure?
