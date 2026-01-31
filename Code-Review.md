@@ -13,6 +13,7 @@ title: Code Review
 
 
 
+
 # Saffron Code Review Standards
 
 Before accepting a Merge Request, refer to this checklist to ensure the code is up-to-par as per the requirements of team Saffron. There are redundancies within this checklist, as some checks fall into numerous topics.
@@ -57,8 +58,6 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
     3. Type imports last
 - [ ] Are semi-colons used consistently throughout the file?
 - [ ] When possible, are arrow functions utilized for functional components and callbacks?
-- [ ] 
-
 
 # Functionality
 - [ ] Does the code in the merge request work as expected given the description?
