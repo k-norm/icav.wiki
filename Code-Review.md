@@ -9,6 +9,7 @@ title: Code Review
 
 
 
+
 # Saffron Code Review Standards
 
 Before accepting a Merge Request, refer to this checklist to ensure the code is up-to-par as per the requirements of team Saffron. There are redundancies within this checklist, as some checks fall into numerous topics.
@@ -16,10 +17,12 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 # Table of Contents
 1. [Code Structure and Design](#code-structure-and-design)
 2. [Code Conventions](#code-conventions)
-3. [Comments](#comments)
-4. [Build Tools](#build-tools)
-5. [Linters](#linters)
-6. [Language-Specific Variations](#language-specific-variations)
+    - [Java Specific]
+    - [TypeScript Specific](#TypeScript-Specific-Code-Conventions)
+4. [Comments](#comments)
+5. [Build Tools](#build-tools)
+6. [Linters](#linters)
+7. [Language-Specific Variations](#language-specific-variations)
    - [Java](#java)
    - [Typescript](#typescript)
 7. [Static Analysis Tools](#static-analysis-tools)
@@ -49,7 +52,7 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 - [ ] Are the indent levels the size of 4 spaces?
 
 
-## Type-Script Specific Code Conventions
+## TypeScript Specific Code Conventions
 - [ ] Are the indent levels the size of 2 spaces?
 - [ ] Are all opening brackets on the same line of the statement?
 - [ ] Are all strings defined between single quotes?
@@ -80,5 +83,5 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 ## Java Specific Documentation
 - [ ] Are there documentation comments for each Java class (javadoc)?
 
-## Type-Script Specific Documentation 
+## TypeScript Specific Documentation 
 - [ ] Are there JSDoc-style comments for functions and interfaces (specifically when complex)?
