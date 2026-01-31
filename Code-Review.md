@@ -14,6 +14,7 @@ title: Code Review
 
 
 
+
 # Saffron Code Review Standards
 
 Before accepting a Merge Request, refer to this checklist to ensure the code is up-to-par as per the requirements of team Saffron. There are redundancies within this checklist, as some checks fall into numerous topics.
@@ -27,6 +28,8 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 5. [Documentation](#documentation)
     - [Java Specific](#java-specific-documentation)
     - [TypeScript Specific](#typescript-specific-documentation)
+6. [Testing](#testing)
+7. [Security](#security)
 
 # Code Structure and Design
 - [ ] Does the code follow a logical, thought-out structure?
@@ -45,7 +48,6 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 
 ## Java Specific Code Conventions
 - [ ] Are the indent levels the size of 4 spaces?
-
 
 ## TypeScript Specific Code Conventions
 - [ ] Are the indent levels the size of 2 spaces?
@@ -78,3 +80,18 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 
 ## TypeScript Specific Documentation 
 - [ ] Are there JSDoc-style comments for functions and interfaces (specifically when complex)?
+
+# Testing
+- [ ] Are unit tests provide for the merge request that cover relevant functionality as per the description of the request?
+- [ ] Do the unit tests pass without unexpected failures?
+- [ ] Are unit tests in place for main workflows within the software?
+- [ ] Do the unit tests cover only main cases, edge cases, or both?
+- [ ] Are the unit tests documented adequately?
+
+# Security
+- [ ] Are there any possibilities for a security breach? (e.g. SQL injection or data validation issues)
+- [ ] Is data handled in a way that keeps sensitive data from users that do not need said data?
+
+# Performance
+- [ ] Is the code efficient?
+- [ ] Are there any bottlenecks seen within the code?
