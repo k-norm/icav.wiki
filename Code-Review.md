@@ -7,6 +7,7 @@ title: Code Review
 
 
 
+
 # Saffron Code Review Standards
 
 Before accepting a Merge Request, refer to this checklist to ensure the code is up-to-par as per the requirements of team Saffron. There are redundancies within this checklist, as some checks fall into numerous topics.
@@ -28,11 +29,40 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 - [ ] Is each line under 120 characters?
 - [ ] Are all `import` statements at the top of file?
 
+## Java Specific Code Conventions
+- [ ] Are the indent levels the size of 4 spaces?
+
+
+## Type-Script Specific Code Conventions
+- [ ] Are the indent levels the size of 2 spaces?
+- [ ] Are all opening brackets on the same line of the statement?
+- [ ] Are all strings defined between single quotes?
+- [ ] Do all multi-line arrays and objects have a trailing comma?
+- [ ] Are imports organized in the following manner?
+    1. External libraries first (e.g. `react`, `axios`)
+    2. Internal modules second (e.g. `./components`)
+    3. Type imports last
+- [ ] Are semi-colons used consistently throughout the file?
+- [ ] When possible, are arrow functions utilized for functional components and callbacks?
+- [ ] 
+
+
 # Functionality
+- [ ] Does the code in the merge request work as expected given the description?
+- [ ] Has every use-case form the merge request been tested thoroughly?
+- [ ] Is there any undocumented functionality within the merge request that should be documented?
+- [ ] Are all edge cases tested and passed?
+- [ ] If there is an error on input, do functions and methods handle the error?
+- [ ] Is there any unintended functionality within the merge request?
 
 # Documentation
 - [ ] Does the merge request describe what the merge accomplishes/fixes?
 - [ ] Is the code adequately commented?
 - [ ] Are there inline comments when necessary to provide context to the developer?
-- [ ] Are there documentation comments for each Java class?
-- [ ] 
+- [ ] Is there commented out code? If so, use version control to keep the code neat and concise.
+
+## Java Specific Documentation
+- [ ] Are there documentation comments for each Java class (javadoc)?
+
+## Type-Script Specific Documentation 
+- [ ] Are there JSDoc-style comments for functions and interfaces (specifically when complex)?
