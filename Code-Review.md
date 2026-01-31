@@ -11,6 +11,7 @@ title: Code Review
 
 
 
+
 # Saffron Code Review Standards
 
 Before accepting a Merge Request, refer to this checklist to ensure the code is up-to-par as per the requirements of team Saffron. There are redundancies within this checklist, as some checks fall into numerous topics.
@@ -20,19 +21,10 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 2. [Code Conventions](#code-conventions)
     - [Java Specific](#java-specific-code-conventions)
     - [TypeScript Specific](#typescript-specific-code-conventions)
-4. [Comments](#comments)
-5. [Build Tools](#build-tools)
-6. [Linters](#linters)
-7. [Language-Specific Variations](#language-specific-variations)
-   - [Java](#java)
-   - [Typescript](#typescript)
-7. [Static Analysis Tools](#static-analysis-tools)
-8. [Git Practices](#git-practices)
-   - [Branching and Branch Naming](#branching-and-branch-naming)
-   - [Merge Requests](#merge-requests)
-   - [Pushing to Main](#pushing-to-main)
-   - [CI Pipelines](#ci-pipelines)
-9. [Unit Testing](#unit-testing)
+4. [Functionality](#functionality)
+5. [Documentation](#documentation)
+    - [Java Specific](java-specific-documentation)
+    - [TypeScript Specific](typescript-specific-documentation)
 
 # Code Structure and Design
 - [ ] Does the code follow a logical, thought-out structure?
