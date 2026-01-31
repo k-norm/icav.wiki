@@ -220,13 +220,7 @@ This addendum outlines the Git practices followed by the Saffron team. These pra
    - Link to the related issue
    - Screenshots for UI changes (if applicable)
 
-2. **Reviewer** checks the following:
-   - [ ] Code follows team coding standards
-   - [ ] Variable and function names are meaningful
-   - [ ] No unnecessary complexity or code duplication
-   - [ ] Unit tests are included and pass
-   - [ ] No linter warnings or errors
-   - [ ] Code is readable and well-commented where needed
+2. **Reviewer** adhere to this [checklist](code-review)
 
 3. **Feedback** is provided via GitLab comments:
    - Use the discussion feature to leave inline comments
