@@ -198,7 +198,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- [Code Review](code-review) - Created an in-depth and descriptive code review checklist. This checklist follows our [code standards](code-standards) page. The code review page has numerous subsections so reviewers can easily search for specific requirements as per what they are assigned to review. There are also specific sections for both our Java and TypeScript requirements, as necessary. The topics included in our checklist are the following: Code Structure and Design, Code Conventions, Functionality, Documentation, Testing, Security, and Performance.
 
 **Git Activity:**
 
