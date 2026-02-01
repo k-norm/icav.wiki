@@ -16,6 +16,7 @@ title: Code Review
 
 
 
+
 # Saffron Code Review Standards
 
 Before accepting a Merge Request, refer to this checklist to ensure the code is up-to-par as per the requirements of team Saffron. There are redundancies within this checklist, as some checks fall into numerous topics.
@@ -89,6 +90,7 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 - [ ] Are unit tests in place for main workflows within the software?
 - [ ] Do the unit tests cover only main cases, edge cases, or both?
 - [ ] Are the unit tests documented adequately?
+- [ ] Are the unit test files named properly? (see [here](code-standards))
 
 # Security
 - [ ] Are there any possibilities for a security breach? (e.g. SQL injection or data validation issues)
