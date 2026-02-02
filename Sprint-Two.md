@@ -24,8 +24,7 @@
   - Links to the deployment server showcasing the implemented user stories.
   - Notes or screenshots that demonstrate the functionality of each user story.
  
-[MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
-#### User story 1: Assign a status to a task
+#### User story 1: Assign a status to a task - [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/25+
 
@@ -78,8 +77,7 @@ export const updateNoteStatus = async (note: Note, newStatus: string): Promise<N
 
 ---
 
-[MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
-#### **User story 2: Filter tasks by status**
+#### **User story 2: Filter tasks by status** - [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
