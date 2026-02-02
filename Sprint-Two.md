@@ -26,11 +26,81 @@
 
 #### User story 1: Assign a status to a task
 
-Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/25+
+**Summary:** Added a `status` field to tasks (back-end + DB + front-end) with three allowed values: `not started`, `in progress`, `done`. Status is validated in the model, persisted in the database, and editable in the UI via a dropdown. Checking the completion checkbox sets status to `done`, and setting status to `done` marks the note completed (bidirectional sync).
+
+**Acceptance criteria:**
+- UI shows a status dropdown for each task with the three statuses. ✅
+- Status changes are persisted (DB column `status`) and returned by the API. ✅
+- Only the allowed values are accepted (model validation). ✅
+- Unit tests to validate model setter and API behavior: **TODO** (see tests section below).
+
+**Representative snippets:**
+
+_Backend model (excerpt - `Note.java`):_
+```java
+private String status = "not started"; // not started, in progress, done
+
+public String getStatus() { return status; }
+
+public void setStatus(String status) {
+  if (status != null && (status.equals("not started") || status.equals("in progress") || status.equals("done"))) {
+    this.status = status;
+  } else {
+    this.status = "not started";
+  }
+}
+```
+
+_Database migration (excerpt - `database/scripts/setup.sql`):_
+```sql
+status varchar(20) null default 'not started' comment 'Task status: not started, in progress, or done'
+```
+
+_Frontend type & service (excerptes):_
+```ts
+// frontend/src/types/Note.ts
+status?: string; // 'not started' | 'in progress' | 'done'
+
+// frontend/src/services/noteService.ts
+export const updateNoteStatus = async (note: Note, newStatus: string): Promise<Note> => {
+  const updatedNote = { ...note, status: newStatus };
+  const response = await fetch('/api/update', {
+    method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(updatedNote)
+  });
+  if (!response.ok) throw new Error(`HTTP error! Status: ${response.status}`);
+  return await response.json();
+};
+```
+
+---
 
 #### **User story 2: Filter tasks by status**
 
-Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
+**Summary:** Added a status filter UI (buttons) and filtering logic to `NoteList` so users can display only tasks that match a selected status (`not started`, `in progress`, `done`) or view all tasks.
+
+**Acceptance criteria:**
+- Filter buttons exist for `All`, `Not started`, `In progress`, and `Done`. 
+- Selecting a filter updates the list to show only matching tasks and does not modify task data. 
+- Filter state is local to the UI (no DB changes). 
+- Unit tests to validate filtering behavior in the UI: **TODO** (see tests section below).
+
+**Representative snippets:**
+
+_Frontend filter logic (excerpt - `NoteList.tsx`):_
+```ts
+const [statusFilter, setStatusFilter] = useState<string | null>(null);
+const filteredNotes = statusFilter ? notes.filter(note => note.status === statusFilter) : notes;
+
+// Filter buttons
+<button onClick={() => setStatusFilter(null)}>All</button>
+<button onClick={() => setStatusFilter('not started')}>Not started</button>
+<button onClick={() => setStatusFilter('in progress')}>In progress</button>
+<button onClick={() => setStatusFilter('done')}>Done</button>
+```
+
+**Notes & next steps:**
+- Bidirectional sync between checkbox and status was implemented: checking a task sets `status` → `done`, setting `status` to `done` sets `completed` → `true`.
+- Unit tests (backend model/API + frontend component tests for status UI & filtering) are planned and listed as TODOs so the CI pipeline can enforce these acceptance criteria in a follow-up patch.
 
 ---
 
@@ -245,7 +315,10 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 **Code Contributions:**
 
-- [MR_name](URL) - Description
+- Implemented the *task status* feature end-to-end (added `status` to `Note.java`, DB `setup.sql`, model validation, and API persistence).
+- Added frontend support: `Note` type, `updateNoteStatus` in `noteService.ts`, status dropdown + filters in `NoteList.tsx`, and styles in `NoteList.css`.
+- Implemented checkbox ↔ status bidirectional sync and fixed related TypeScript and CSS issues.
+- Updated CI configuration (`.gitlab-ci.yml`) and updated sprint documentation (`sprint1.md`, `sprint2.md`) and reflection reports.
 
 **Wiki Contributions:**
 
