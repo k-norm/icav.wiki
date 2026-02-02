@@ -77,7 +77,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
   * `feature/*` is used to develop completely **new** feature: [backend unit test](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/feature/backend-unit-tests-fix?ref_type=heads), [frontend unit test](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/feature/30-frontend-unit-tests?ref_type=heads)
   * `bugfix/*` is used to fix an issue in an existing, **broken** feature.
   * `improvement/*` is used to add onto an existing, **functional** feature.
-- Provide a link to your **merge requests page** and include evidence of at least 3 completed code reviews:
+- Provide a link to your [**merge requests page**](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests) and include evidence of at least 3 completed code reviews: yatdl!12, yatdl!9
 
 </details>
 
