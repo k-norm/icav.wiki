@@ -208,17 +208,17 @@ it('filters notes by status', async () => {
 
 - Provide links to:
   - The CI pipeline configuration file.
-  - Pipeline runs showing successful executions.
-  - Evidence that the pipeline prevents merges if it fails.
+  - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
+  - [Evidence that the pipeline prevents merges if it fails](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/10/pipelines)
 
 ### Branching and Code Reviews
 
 - Link to [**branches page**](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/branches) of our repository.
 - Summarize your team’s branching strategy, ensuring it aligns with the naming conventions:
-  * `feature/*` is used to develop completely **new** features.
+  * `feature/*` is used to develop completely **new** feature: [backend unit test](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/feature/backend-unit-tests-fix?ref_type=heads), [frontend unit test](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/feature/30-frontend-unit-tests?ref_type=heads)
   * `bugfix/*` is used to fix an issue in an existing, **broken** feature.
   * `improvement/*` is used to add onto an existing, **functional** feature.
-- Provide a link to your **merge requests page** and include evidence of at least 3 completed code reviews: [Merge requests](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/merge_requests)
+- Provide a link to your [**merge requests page**](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests) and include evidence of at least 3 completed code reviews: yatdl!12, yatdl!9
 
 </details>
 
