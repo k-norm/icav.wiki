@@ -319,7 +319,7 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
 
 **Code Contributions:**
 
-- [MR_name](URL) - Description
+- [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8) - Added task assing by status and filter task by status
 
 
 - Implemented the *task status* feature end-to-end (added `status` to `Note.java`, DB `setup.sql`, model validation, and API persistence).
