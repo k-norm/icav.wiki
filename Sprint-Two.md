@@ -28,18 +28,18 @@
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/25+
 
-**Summary:** Added a `status` field to tasks (back-end + DB + front-end) with three allowed values: `not started`, `in progress`, `done`. Status is validated in the model, persisted in the database, and editable in the UI via a dropdown. Checking the completion checkbox sets status to `done`, and setting status to `done` marks the note completed (bidirectional sync).
+**Summary:** Added a `status` field to tasks (backend + DB + frontend) with three allowed values: `not started`, `in progress`, `done`. Status is validated in the model, persisted in the database, and editable in the UI via a dropdown. Checking the completion checkbox sets status to `done`, and setting status to `done` marks the note completed (bidirectional sync).
 
 **Acceptance criteria:**
 
 - UI shows a status dropdown for each task with the three statuses.
 - Status changes are persisted (DB column `status`) and returned by the API.
 - Only the allowed values are accepted (model validation).
-- Unit tests to validate model setter and API behavior: **TODO** (see tests section below).
+- Unit tests to validate model setter and API behavior: (see [Unit Testing](#unit-testing) section below).
 
 **Representative snippets:**
 
-_Backend model (excerpt - `Note.java`):_
+_Backend model (excerpt from `Note.java`):_
 
 ```java
 private String status = "not started"; // not started, in progress, done
@@ -55,7 +55,7 @@ public void setStatus(String status) {
 }
 ```
 
-_Database migration (excerpt - `database/scripts/setup.sql`):_
+_Database migration (excerpt from `database/scripts/setup.sql`):_
 
 ```sql
 status varchar(20) null default 'not started' comment 'Task status: not started, in progress, or done'
@@ -66,11 +66,9 @@ _Frontend type & service (excerptes):_
 ```ts
 // frontend/src/types/Note.ts
 
-
 status?: string; // 'not started' | 'in progress' | 'done'
 
 // frontend/src/services/noteService.ts
-
 
 export const updateNoteStatus = async (note: Note, newStatus: string): Promise<Note> => {
   const updatedNote = { ...note, status: newStatus };
@@ -99,18 +97,17 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 - Filter buttons exist for `All`, `Not started`, `In progress`, and `Done`.
 - Selecting a filter updates the list to show only matching tasks and does not modify task data.
 - Filter state is local to the UI (no DB changes).
-- Unit tests to validate filtering behavior in the UI: **TODO** (see tests section below).
+- Unit tests to validate filtering behavior in the UI: (see [Unit Testing](#unit-testing) section below).
 
 **Representative snippets:**
 
-_Frontend filter logic (excerpt - `NoteList.tsx`):_
+_Frontend filter logic (excerpt from `NoteList.tsx`):_
 
 ```ts
 const [statusFilter, setStatusFilter] = useState<string | null>(null);
 const filteredNotes = statusFilter ? notes.filter(note => note.status === statusFilter) : notes;
 
 // Filter buttons
-
 
 <button onClick={() => setStatusFilter(null)}>All</button>
 <button onClick={() => setStatusFilter('not started')}>Not started</button>
@@ -151,6 +148,62 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
   - Documentation on how to run the unit tests.
   - A summary of how test doubles (e.g., stubs, mocks) were implemented and why.
 
+#### **Frontend**
+
+**Link:**
+
+**Run:**
+
+```bash
+cd frontend 
+[ -f package-lock.json ] && npm ci || npm install
+npm test --if-present --silent -- --passWithNoTests
+```
+
+**Summary:** The frontend unit tests use Jest and React Testing Library to simulate real user behaviour (e.g., clicking buttons, submitting forms, changing dropdowns). The `noteService` API module is mocked using `jest.mock()` so components can be tested independently of the backend. Stubs return predefined data to simulate successful and failed API calls, while mocks verify that functions such as `addNote`, `updateNoteStatus`, and `getAllNotes` are called correctly.
+
+**Acceptance criteria:** (excerpts from `NoteList.test.tsx`)
+
+* Validate the functionality of updating and displaying task statuses:
+
+```typescript
+it('updates note status and refetches notes', async () => {
+  render(<NoteList />);
+  await waitFor(() => screen.getByText('task 1'));
+
+  const select = screen.getAllByRole('combobox')[0];
+  fireEvent.change(select, { target: { value: 'done' } });
+
+  expect(noteService.updateNoteStatus).toHaveBeenCalledWith(
+    expect.objectContaining({ id: 1, status: 'done' }),
+    'done',
+  );
+
+  await waitFor(() => {
+    expect(noteService.getAllNotes).toHaveBeenCalledTimes(2);
+  });
+});
+```
+
+* Validate the functionality of filtering tasks based on status:
+
+```typescript
+it('filters notes by status', async () => {
+  render(<NoteList />);
+  await waitFor(() => screen.getByText('task 1'));
+
+  const filterButton = screen.getByRole('button', { name: 'Done' });
+  fireEvent.click(filterButton);
+
+  expect(screen.queryByText('task 1')).not.toBeInTheDocument();
+  expect(screen.getByText('task 2')).toBeInTheDocument();
+});
+```
+
+#### **Backend**
+
+</details>
+
 ### Continuous Integration
 
 - Provide links to:
@@ -166,8 +219,6 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
   * `bugfix/*` is used to fix an issue in an existing, **broken** feature.
   * `improvement/*` is used to add onto an existing, **functional** feature.
 - Provide a link to your **merge requests page** and include evidence of at least 3 completed code reviews: [Merge requests](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/merge_requests)
-
-</details>
 
 ## Scrum Process
 
@@ -316,11 +367,15 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
 
 **Code Contributions:**
 
-- [MR_name](URL) - Description
+- [MR!9](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/9) - Adds unit tests for frontend components `NoteList`, `AddNote`, and `DateDisplay`
+  * **`NoteList`**: tests fetching, displaying, filtering notes, and updating completion/status.
+  * **`AddNote`**: tests adding a note and handling API errors.
+  * **`DateDisplay`**: tests loading state, successful date fetch, and error handling.
 
 **Wiki Contributions:**
 
 - https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-Two - Created Sprint Two page and Scrum board; populated the board with initial user stories and tech tasks.
+- [Unit Testing](#unit-testing) - Updated section on frontend unit tests.
 
 **Git Activity:**
 
