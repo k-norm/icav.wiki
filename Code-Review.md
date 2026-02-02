@@ -19,6 +19,7 @@ title: Code Review
 
 
 
+
 # Saffron Code Review Standards
 
 Before accepting a Merge Request, refer to this checklist to ensure the code is up-to-par as per the requirements of team Saffron. There are redundancies within this checklist, as some checks fall into numerous topics.
@@ -26,6 +27,8 @@ Before accepting a Merge Request, refer to this checklist to ensure the code is 
 ## Examples
 
 1. [Feature/backend unit tests fix](yatdl!12)
+2. [Add front end unit tests](yatdl!9)
+3. [Added task assing by status and filter task by status](yatdl!8)
 
 # Table of Contents
 1. [Code Structure and Design](#code-structure-and-design)
