@@ -24,15 +24,100 @@
   - Links to the deployment server showcasing the implemented user stories.
   - Notes or screenshots that demonstrate the functionality of each user story.
 
-#### User story 1: Assign a status to a task
+#### User story 1: Assign a status to a task - [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/25+
 
-#### **User story 2: Filter tasks by status**
+**Summary:** Added a `status` field to tasks (backend + DB + frontend) with three allowed values: `not started`, `in progress`, `done`. Status is validated in the model, persisted in the database, and editable in the UI via a dropdown. Checking the completion checkbox sets status to `done`, and setting status to `done` marks the note completed (bidirectional sync).
+
+**Acceptance criteria:**
+
+- UI shows a status dropdown for each task with the three statuses.
+- Status changes are persisted (DB column `status`) and returned by the API.
+- Only the allowed values are accepted (model validation).
+- Unit tests to validate model setter and API behavior: (see [Unit Testing](#unit-testing) section below).
+
+**Representative snippets:**
+
+_Backend model (excerpt from `Note.java`):_
+
+```java
+private String status = "not started"; // not started, in progress, done
+
+public String getStatus() { return status; }
+
+public void setStatus(String status) {
+  if (status != null && (status.equals("not started") || status.equals("in progress") || status.equals("done"))) {
+    this.status = status;
+  } else {
+    this.status = "not started";
+  }
+}
+```
+
+_Database migration (excerpt from `database/scripts/setup.sql`):_
+
+```sql
+status varchar(20) null default 'not started' comment 'Task status: not started, in progress, or done'
+```
+
+_Frontend type & service (excerptes):_
+
+```ts
+// frontend/src/types/Note.ts
+
+status?: string; // 'not started' | 'in progress' | 'done'
+
+// frontend/src/services/noteService.ts
+
+export const updateNoteStatus = async (note: Note, newStatus: string): Promise<Note> => {
+  const updatedNote = { ...note, status: newStatus };
+  const response = await fetch('/api/update', {
+    method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(updatedNote)
+  });
+  if (!response.ok) throw new Error(`HTTP error! Status: ${response.status}`);
+  return await response.json();
+};
+```
+
+Attached video will demonstrate how we can assign status to a task. The menu box gives options of in progress,not started and done and also updates the item count accordingly.
+
+![ScreenRecording_02-02-2026 11-06-36_1.mov](uploads/5a2f9738cac9e9324cd7f0c3837bf31f/ScreenRecording_02-02-2026_11-06-36_1.mov)
+
+---
+
+#### **User story 2: Filter tasks by status** - [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
+**Summary:** Added a status filter UI (buttons) and filtering logic to `NoteList` so users can display only tasks that match a selected status (`not started`, `in progress`, `done`) or view all tasks.
+
+**Acceptance criteria:**
+
+- Filter buttons exist for `All`, `Not started`, `In progress`, and `Done`.
+- Selecting a filter updates the list to show only matching tasks and does not modify task data.
+- Filter state is local to the UI (no DB changes).
+- Unit tests to validate filtering behavior in the UI: (see [Unit Testing](#unit-testing) section below).
+
+**Representative snippets:**
+
+_Frontend filter logic (excerpt from `NoteList.tsx`):_
+
+```ts
+const [statusFilter, setStatusFilter] = useState<string | null>(null);
+const filteredNotes = statusFilter ? notes.filter(note => note.status === statusFilter) : notes;
+
+// Filter buttons
+
+<button onClick={() => setStatusFilter(null)}>All</button>
+<button onClick={() => setStatusFilter('not started')}>Not started</button>
+<button onClick={() => setStatusFilter('in progress')}>In progress</button>
+<button onClick={() => setStatusFilter('done')}>Done</button>
+```
+
 ---
+
+### ![ScreenRecording_02-02-2026 11-19-19_1.mov](uploads/c3e02e54ae3c4451a80efc655ff84407/ScreenRecording_02-02-2026_11-19-19_1.mov)
 
 ### Team Activity
 
@@ -63,21 +148,77 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
   - Documentation on how to run the unit tests.
   - A summary of how test doubles (e.g., stubs, mocks) were implemented and why.
 
+#### **Frontend**
+
+**Link:**
+
+**Run:**
+
+```bash
+cd frontend 
+[ -f package-lock.json ] && npm ci || npm install
+npm test --if-present --silent -- --passWithNoTests
+```
+
+**Summary:** The frontend unit tests use Jest and React Testing Library to simulate real user behaviour (e.g., clicking buttons, submitting forms, changing dropdowns). The `noteService` API module is mocked using `jest.mock()` so components can be tested independently of the backend. Stubs return predefined data to simulate successful and failed API calls, while mocks verify that functions such as `addNote`, `updateNoteStatus`, and `getAllNotes` are called correctly.
+
+**Acceptance criteria:** (excerpts from `NoteList.test.tsx`)
+
+* Validate the functionality of updating and displaying task statuses:
+
+```typescript
+it('updates note status and refetches notes', async () => {
+  render(<NoteList />);
+  await waitFor(() => screen.getByText('task 1'));
+
+  const select = screen.getAllByRole('combobox')[0];
+  fireEvent.change(select, { target: { value: 'done' } });
+
+  expect(noteService.updateNoteStatus).toHaveBeenCalledWith(
+    expect.objectContaining({ id: 1, status: 'done' }),
+    'done',
+  );
+
+  await waitFor(() => {
+    expect(noteService.getAllNotes).toHaveBeenCalledTimes(2);
+  });
+});
+```
+
+* Validate the functionality of filtering tasks based on status:
+
+```typescript
+it('filters notes by status', async () => {
+  render(<NoteList />);
+  await waitFor(() => screen.getByText('task 1'));
+
+  const filterButton = screen.getByRole('button', { name: 'Done' });
+  fireEvent.click(filterButton);
+
+  expect(screen.queryByText('task 1')).not.toBeInTheDocument();
+  expect(screen.getByText('task 2')).toBeInTheDocument();
+});
+```
+
+#### **Backend**
+
+
+
 ### Continuous Integration
 
 - Provide links to:
   - The CI pipeline configuration file.
-  - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
-  - [Evidence that the pipeline prevents merges if it fails](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/10/pipelines)
+  - Pipeline runs showing successful executions.
+  - Evidence that the pipeline prevents merges if it fails.
 
 ### Branching and Code Reviews
 
 - Link to [**branches page**](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/branches) of our repository.
 - Summarize your team’s branching strategy, ensuring it aligns with the naming conventions:
-  * `feature/*` is used to develop completely **new** feature: [backend unit test](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/feature/backend-unit-tests-fix?ref_type=heads), [frontend unit test](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/feature/30-frontend-unit-tests?ref_type=heads)
+  * `feature/*` is used to develop completely **new** features.
   * `bugfix/*` is used to fix an issue in an existing, **broken** feature.
   * `improvement/*` is used to add onto an existing, **functional** feature.
-- Provide a link to your [**merge requests page**](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests) and include evidence of at least 3 completed code reviews: yatdl!12, yatdl!9
+- Provide a link to your **merge requests page** and include evidence of at least 3 completed code reviews: [Merge requests](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/merge_requests)
 
 </details>
 
@@ -90,17 +231,11 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 - List the roles assigned to team members for this sprint (Scrum Master, Product Owner Representative, Developers).
 
-- </details>
-
 | Role | Team member |
 |------|-------------|
 | Scrum Master | Lucas |
 | Product Owner Representative | Sophie |
-| Developers | Chehak, Caitlin, Kieran |
-
-
-<details>
-<summary>
+| Developers | Chehak, Caitlin, Kieran, Yingqi, Iliyan |
 
 ### Sprint Board
 
@@ -115,9 +250,30 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
   - Dates, times, and locations.
   - Notes about any blockers discussed during the meetings.
 
+**Tuesday, January 27 @ 12-12:30 pm, Discord call**
+
+- Reviewed Sprint 2 PDF on Moodle
+- Assigned tentative team roles
+- Assigned tasks to members:
+  - Code Review documentation, assigned to Lucas
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/24+, assigned to Chehak
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+, assigned to Caitlin
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/29+, assigned to Kieran
+- Progress and updates to be assessed during Thursday's meeting
+
+**Thursday, January 29 @ 1-2:20 pm, MAC 149**
+
+* Both user stories completed by Chehak.
+* Still need to complete CI/CD pipeline with:
+  * Linters
+  * Unit tests
+  * Deployment
+* Decided to meet on **Monday, February 2 at 9 pm** for a 10-15 minute meeting to finalize submission details.
+
 ### Code Review Process
 
 - Provide a link to your team’s code review process description or template.
+  * [Code Review](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Review)
 - Highlight any updates or improvements made to the process during this sprint.
 
 </details>
@@ -137,7 +293,14 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- [Code Standards](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards):
+  - [Updated Sections: Formatting - Typescript-Specific Formatting, Linters, Git Practices - CI Pipelines](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=b899280aaea488155f1d306c1745650f35bd7c66)
+  - [Add New Section: Unit Testing, Updated Sections: Comments - Typescript-Specific Comments, Static Analysis Tools - Typescript-Specific Tools, Git Practices - Merge Requests](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=f4678e0a29716822e31ddac7a5ec2e1f80039d38)
+  - [Updated Sections: Build Tools, Linters, Static Analysis Tools, Unit Testing](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards/diff?version_id=12c38f8d86a990607468e03d622d4c1c3d90631f)
+- [Required Domain Knowledge](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Required-Domain-Knowledge):
+  - [Created Contents for Required Domain Knowledge Page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Required-Domain-Knowledge/diff?version_id=6cf335b808a057420db7016f9dd5c3630cfc6c8c)
+- [Languages and Libraries](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries):
+  - [Rewrite Languages and Libraries Page](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries/diff?version_id=02a6f5a11b6904c1b3a2a29127b687f5cb403011)
 
 **Git Activity:**
 
@@ -171,7 +334,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- [Code Review](code-review) - Created an in-depth and descriptive code review checklist. This checklist follows our [code standards](code-standards) page. The code review page has numerous subsections so reviewers can easily search for specific requirements as per what they are assigned to review. There are also specific sections for both our Java and TypeScript requirements, as necessary. The topics included in our checklist are the following: Code Structure and Design, Code Conventions, Functionality, Documentation, Testing, Security, and Performance.
 
 **Git Activity:**
 
@@ -201,11 +364,15 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 **Code Contributions:**
 
-- [MR_name](URL) - Description
+- [MR!9](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/9) - Adds unit tests for frontend components `NoteList`, `AddNote`, and `DateDisplay`
+  * **`NoteList`**: tests fetching, displaying, filtering notes, and updating completion/status.
+  * **`AddNote`**: tests adding a note and handling API errors.
+  * **`DateDisplay`**: tests loading state, successful date fetch, and error handling.
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-Two - Created Sprint Two page and Scrum board; populated the board with initial user stories and tech tasks.
+- [Unit Testing](#unit-testing) - Updated section on frontend unit tests.
 
 **Git Activity:**
 
@@ -218,11 +385,15 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 
 **Code Contributions:**
 
-- [MR_name](URL) - Description
+- [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8) - Added task assign by status and filter task by status
+- Implemented the _task status_ feature end-to-end (added `status` to `Note.java`, DB `setup.sql`, model validation, and API persistence).
+- Added frontend support: `Note` type, `updateNoteStatus` in `noteService.ts`, status dropdown + filters in `NoteList.tsx`, and styles in `NoteList.css`.
+- Implemented checkbox status bidirectional sync and fixed related TypeScript and CSS issues.
+- Updated CI configuration (`.gitlab-ci.yml`) and updated sprint documentation and reflection reports.
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- [Developement](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-Two) - Added User Stories for Issue 1 & 2
 
 **Git Activity:**
 
