@@ -329,7 +329,7 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- [Developement](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-Two) - Added User Stories for Issue 1 & 2
 
 **Git Activity:**
 
