@@ -202,7 +202,7 @@ it('filters notes by status', async () => {
 
 #### **Backend**
 
-</details>
+
 
 ### Continuous Integration
 
@@ -220,6 +220,8 @@ it('filters notes by status', async () => {
   * `improvement/*` is used to add onto an existing, **functional** feature.
 - Provide a link to your **merge requests page** and include evidence of at least 3 completed code reviews: [Merge requests](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/merge_requests)
 
+</details>
+
 ## Scrum Process
 
 <details>
@@ -234,11 +236,6 @@ it('filters notes by status', async () => {
 | Scrum Master | Lucas |
 | Product Owner Representative | Sophie |
 | Developers | Chehak, Caitlin, Kieran, Yingqi, Iliyan |
-
-</details>
-
-<details>
-<summary>
 
 ### Sprint Board
 
