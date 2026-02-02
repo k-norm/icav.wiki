@@ -23,7 +23,8 @@
   - Links to all issue tickets related to the user story. The tickets must indicate how the user story was completed.
   - Links to the deployment server showcasing the implemented user stories.
   - Notes or screenshots that demonstrate the functionality of each user story.
-
+ 
+[MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
 #### User story 1: Assign a status to a task
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/25+
@@ -77,8 +78,7 @@ export const updateNoteStatus = async (note: Note, newStatus: string): Promise<N
 
 ---
 
-
-
+[MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
 #### **User story 2: Filter tasks by status**
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
@@ -319,7 +319,7 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
 
 **Code Contributions:**
 
-- [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8) - Added task assing by status and filter task by status
+- [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8) - Added task assign by status and filter task by status
 
 
 - Implemented the *task status* feature end-to-end (added `status` to `Note.java`, DB `setup.sql`, model validation, and API persistence).
