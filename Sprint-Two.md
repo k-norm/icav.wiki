@@ -324,7 +324,7 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
 
 - Implemented the *task status* feature end-to-end (added `status` to `Note.java`, DB `setup.sql`, model validation, and API persistence).
 - Added frontend support: `Note` type, `updateNoteStatus` in `noteService.ts`, status dropdown + filters in `NoteList.tsx`, and styles in `NoteList.css`.
-- Implemented checkbox ↔ status bidirectional sync and fixed related TypeScript and CSS issues.
+- Implemented checkbox status bidirectional sync and fixed related TypeScript and CSS issues.
 - Updated CI configuration (`.gitlab-ci.yml`) and updated sprint documentation and reflection reports.
 
 **Wiki Contributions:**
