@@ -23,16 +23,16 @@
   - Links to all issue tickets related to the user story. The tickets must indicate how the user story was completed.
   - Links to the deployment server showcasing the implemented user stories.
   - Notes or screenshots that demonstrate the functionality of each user story.
- 
+
 #### User story 1: Assign a status to a task - [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/25+
 
-
 **Summary:** Added a `status` field to tasks (back-end + DB + front-end) with three allowed values: `not started`, `in progress`, `done`. Status is validated in the model, persisted in the database, and editable in the UI via a dropdown. Checking the completion checkbox sets status to `done`, and setting status to `done` marks the note completed (bidirectional sync).
 
 **Acceptance criteria:**
-- UI shows a status dropdown for each task with the three statuses. 
+
+- UI shows a status dropdown for each task with the three statuses.
 - Status changes are persisted (DB column `status`) and returned by the API.
 - Only the allowed values are accepted (model validation).
 - Unit tests to validate model setter and API behavior: **TODO** (see tests section below).
@@ -40,6 +40,7 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/25+
 **Representative snippets:**
 
 _Backend model (excerpt - `Note.java`):_
+
 ```java
 private String status = "not started"; // not started, in progress, done
 
@@ -55,16 +56,22 @@ public void setStatus(String status) {
 ```
 
 _Database migration (excerpt - `database/scripts/setup.sql`):_
+
 ```sql
 status varchar(20) null default 'not started' comment 'Task status: not started, in progress, or done'
 ```
 
 _Frontend type & service (excerptes):_
+
 ```ts
 // frontend/src/types/Note.ts
+
+
 status?: string; // 'not started' | 'in progress' | 'done'
 
 // frontend/src/services/noteService.ts
+
+
 export const updateNoteStatus = async (note: Note, newStatus: string): Promise<Note> => {
   const updatedNote = { ...note, status: newStatus };
   const response = await fetch('/api/update', {
@@ -75,6 +82,10 @@ export const updateNoteStatus = async (note: Note, newStatus: string): Promise<N
 };
 ```
 
+Attached video will demonstrate how we can assign status to a task. The menu box gives options of in progress,not started and done and also updates the item count accordingly.
+
+![ScreenRecording_02-02-2026 11-06-36_1.mov](uploads/5a2f9738cac9e9324cd7f0c3837bf31f/ScreenRecording_02-02-2026_11-06-36_1.mov)
+
 ---
 
 #### **User story 2: Filter tasks by status** - [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8)
@@ -84,27 +95,32 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/22+
 **Summary:** Added a status filter UI (buttons) and filtering logic to `NoteList` so users can display only tasks that match a selected status (`not started`, `in progress`, `done`) or view all tasks.
 
 **Acceptance criteria:**
-- Filter buttons exist for `All`, `Not started`, `In progress`, and `Done`. 
-- Selecting a filter updates the list to show only matching tasks and does not modify task data. 
-- Filter state is local to the UI (no DB changes). 
+
+- Filter buttons exist for `All`, `Not started`, `In progress`, and `Done`.
+- Selecting a filter updates the list to show only matching tasks and does not modify task data.
+- Filter state is local to the UI (no DB changes).
 - Unit tests to validate filtering behavior in the UI: **TODO** (see tests section below).
 
 **Representative snippets:**
 
 _Frontend filter logic (excerpt - `NoteList.tsx`):_
+
 ```ts
 const [statusFilter, setStatusFilter] = useState<string | null>(null);
 const filteredNotes = statusFilter ? notes.filter(note => note.status === statusFilter) : notes;
 
 // Filter buttons
+
+
 <button onClick={() => setStatusFilter(null)}>All</button>
 <button onClick={() => setStatusFilter('not started')}>Not started</button>
 <button onClick={() => setStatusFilter('in progress')}>In progress</button>
 <button onClick={() => setStatusFilter('done')}>Done</button>
 ```
 
-
 ---
+
+### ![ScreenRecording_02-02-2026 11-19-19_1.mov](uploads/c3e02e54ae3c4451a80efc655ff84407/ScreenRecording_02-02-2026_11-19-19_1.mov)
 
 ### Team Activity
 
@@ -318,9 +334,7 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
 **Code Contributions:**
 
 - [MR!8](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/8) - Added task assign by status and filter task by status
-
-
-- Implemented the *task status* feature end-to-end (added `status` to `Note.java`, DB `setup.sql`, model validation, and API persistence).
+- Implemented the _task status_ feature end-to-end (added `status` to `Note.java`, DB `setup.sql`, model validation, and API persistence).
 - Added frontend support: `Note` type, `updateNoteStatus` in `noteService.ts`, status dropdown + filters in `NoteList.tsx`, and styles in `NoteList.css`.
 - Implemented checkbox status bidirectional sync and fixed related TypeScript and CSS issues.
 - Updated CI configuration (`.gitlab-ci.yml`) and updated sprint documentation and reflection reports.
