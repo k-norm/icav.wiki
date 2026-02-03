@@ -317,11 +317,11 @@ it('filters notes by status', async () => {
 
 **Wiki Contributions:**
 
-- [Sprint 2](URL) - Added Individual Contribution section
+- [Sprint 2](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-Two/diff?version_id=1832660272db148fdc06678cf1b67d1e8c3659e2) - Added Individual Contribution section
 
 **Git Activity:**
 
-- [Commits by Iliyan](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Iliyan%20Momin)
+- [Commits by Iliyan](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/development?author=Iliyan%20Momin)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/imomin/activity) for @imomin
 
 ---
