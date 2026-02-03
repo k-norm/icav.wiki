@@ -400,8 +400,7 @@ Test example: mocking and stubbing getting all notes when there are none in the 
 
 **Wiki Contributions:**
 
-- [Continuous Integration](#Continuous-Integration) - Added evidence
-- [Branching and Code Reviews](#Branching-and-Code-Reviews) - Added evidence
+- [CI, Branching and Code Review](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-Two/diff?version_id=d9ab9406e3faa9e6161ba35dac2abebdf15a878e) - Added evidence
 
 
 **Git Activity:**
