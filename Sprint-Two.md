@@ -207,10 +207,14 @@ it('filters notes by status', async () => {
 - Provide links to:
   - The CI pipeline configuration file. [.gitlab-ci.yml](.gitlab-ci.yml)
 
-    successfully ran the below tests 
-  - ![image.png](uploads/d5fa94b385105b7ee7592b223a61da58/image.png){width=900 height=543}
+    successfully ran the below tests
+  - ![image.png](uploads/d5fa94b385105b7ee7592b223a61da58/image.png){width=900 height=543}Below screenshot shows successful front end tests ran in the pipeline
+
+    ![image.png](uploads/e50bc675d5c52ab99d7814ed10fd49eb/image.png){width=900 height=533}
+  - below screenshot shows frontend - lint 
+  - ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width=900 height=565}
   - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
-  - ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width="900" height="393"}
+  - ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width=900 height=393}
   - [Evidence that the pipeline prevents merges if it fails](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/10/pipelines)
 
 ### Branching and Code Reviews
