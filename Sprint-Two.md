@@ -237,7 +237,7 @@ Test example: mocking and stubbing getting all notes when there are none in the 
     }
 ```
 
-### Continuous Integration
+### Continuous Integration 
 
 - Provide links to:
   - The CI pipeline configuration file. [.gitlab-ci.yml](.gitlab-ci.yml)
@@ -387,11 +387,13 @@ Test example: mocking and stubbing getting all notes when there are none in the 
 
 **Code Contributions:**
 
-- [MR_name](URL) - Description
+- Deployed code to server
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- [Continuous Integration](#Continuous-Integration) - Added evidence
+- [Branching and Code Reviews](#Branching-and-Code-Reviews) - Added evidence
+
 
 **Git Activity:**
 
