@@ -152,7 +152,7 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
 
 #### **Frontend**
 
-**Link:** 
+**Link:**
 
 https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/main/frontend/src/__tests__?ref_type=heads
 
@@ -210,7 +210,7 @@ it('filters notes by status', async () => {
 
 #### **Backend**
 
-**Link:** 
+**Link:**
 
 https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/main/backend/src/test/java/com/example/cis4900/spring/template?ref_type=heads
 
@@ -270,7 +270,7 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 ### Continuous Integration
 
 - Provide links to:
-  - The CI pipeline configuration file. [.gitlab-ci.yml](.gitlab-ci.yml) successfully ran the below tests:
+  - The CI pipeline configuration file. [.gitlab-ci.yml](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/.gitlab-ci.yml?ref_type=heads) successfully ran the below tests:
 
     ![image.png](uploads/d5fa94b385105b7ee7592b223a61da58/image.png){width="900" height="543"}
   - Below screenshot shows successful front end tests ran in the pipeline:
@@ -468,7 +468,7 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 **Wiki Contributions:**
 
 - [Developement](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-Two) - Added User Stories for Issue 1 & 2
-- [.gitlab-ci.yml](.gitlab-ci.yml) created for CI lint and auto tests.
+- [.gitlab-ci.yml](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/.gitlab-ci.yml?ref_type=heads) created for CI lint and auto tests.
 
 **Git Activity:**
 
