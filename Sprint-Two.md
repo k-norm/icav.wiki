@@ -202,29 +202,32 @@ it('filters notes by status', async () => {
 
 #### **Backend**
 
-**Run:**
+**Run:** 
+
 (without container)
+
 ```bash
 cd backend
 ./gradlew test
 ```
+
 (in container)
+
 ```bash
 docker compose up --build -d backend
 docker compose exec backend ./gradlew test
-``` 
+```
 
-Also, Iliyan ran the test during development with `docker run --rm -v ${PWD}:/app -w /app eclipse-temurin:17 ./gradlew test` 
+Also, Iliyan ran the test during development with `docker run --rm -v ${PWD}:/app -w /app eclipse-temurin:17 ./gradlew test`
 
 **Coverage:**
+
 - You can find the coverage report by going to into backend/build/reports/jacoco/test/html and viewing the index.html in your browser.
-- Even though the coverage needed was only 30%, the backend was able to accomplish ~60% coverage (seen below).
+- Even though the coverage needed was only 30%, the backend was able to accomplish \~60% coverage (seen below).
 
 **Summary:**
 
-The backend tests are implemented to test the Spring Boot code base.
-
-Test example: mocking and stubbing getting all notes when there are none in the database
+The backend tests are implemented to test the Spring Boot code base.Test example: mocking and stubbing getting all notes when there are none in the database.
 
 ```bash
 @Test
@@ -240,26 +243,27 @@ Test example: mocking and stubbing getting all notes when there are none in the 
         verify(notesService).allNotes();
     }
 ```
+
 **Implementation of Test Doubles**
+
 - All unit tests use Mockito-based test doubles to isolate dependencies:
 - Controller tests: The service layer is mocked (@MockBean NotesService)
 - Service tests: The data access layer is mocked (@Mock NotesDao)
-- Mock behavior is explicitly defined for each test case. For example, service responses and DAO queries are stubbed to return controlled results.
+- Mock behaviour is explicitly defined for each test case. For example, service responses and DAO queries are stubbed to return controlled results.
 
-### Continuous Integration 
+### Continuous Integration
 
 - Provide links to:
-  - The CI pipeline configuration file. [.gitlab-ci.yml](.gitlab-ci.yml)
+  - The CI pipeline configuration file. [.gitlab-ci.yml](.gitlab-ci.yml) successfully ran the below tests:
+  - ![image.png](uploads/d5fa94b385105b7ee7592b223a61da58/image.png){width="900" height="543"}
+  - Below screenshot shows successful front end tests ran in the pipeline:
 
-    successfully ran the below tests
-  - ![image.png](uploads/d5fa94b385105b7ee7592b223a61da58/image.png){width=900 height=543}Below screenshot shows successful front end tests ran in the pipeline
-
-    ![image.png](uploads/e50bc675d5c52ab99d7814ed10fd49eb/image.png){width=900 height=533}
-  - below screenshot shows frontend - lint 
-  - ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width=900 height=565}
+    ![image.png](uploads/e50bc675d5c52ab99d7814ed10fd49eb/image.png){width="900" height="533"}
+  - Below screenshot shows frontend-lint:
+  - ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width="900" height="565"}
   - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
-  - ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width=900 height=393}
-  - [Evidence that the pipeline prevents merges if it fails](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/10/pipelines)
+  - ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width="900" height="393"}
+  - [Link showing pipeline prevents merges if it fails](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/10/pipelines).
 
 ### Branching and Code Reviews
 
@@ -338,7 +342,7 @@ Test example: mocking and stubbing getting all notes when there are none in the 
 
 **Code Contributions:**
 
-- [MR_name](URL) - Description
+- N/A
 
 **Wiki Contributions:**
 
@@ -379,7 +383,7 @@ Test example: mocking and stubbing getting all notes when there are none in the 
 
 **Code Contributions:**
 
-- [MR_name](URL) - Description
+- N/A
 
 **Wiki Contributions:**
 
@@ -401,7 +405,6 @@ Test example: mocking and stubbing getting all notes when there are none in the 
 **Wiki Contributions:**
 
 - [CI, Branching and Code Review](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-Two/diff?version_id=d9ab9406e3faa9e6161ba35dac2abebdf15a878e) - Added evidence
-
 
 **Git Activity:**
 
