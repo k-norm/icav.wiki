@@ -281,9 +281,9 @@ The backend tests are implemented to test the Spring Boot code base.Test example
     ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width="900" height="565"}
   - Below screen recording shows the successful pipeline build in our main branch and all the tests have been passed too with their job logs.
   - ![Screen Recording 2026-02-02 at 11.17.15 PM.mp4](uploads/bddc3fea4adda18b619d0e4a23024bc5/Screen_Recording_2026-02-02_at_11.17.15_PM.mp4)
-  - Evidence of pipeline passing on main attached below
+  - Evidence of pipeline passing on main attached below:
   - ![image.png](uploads/b8624424fcd97bbff28bbabfd9269549/image.png){width="872" height="590"}
-  - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
+  - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12):
 
     ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width="900" height="393"}
   - [Link showing pipeline prevents merges if it fails](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/10/pipelines).
@@ -348,7 +348,7 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 ### Code Review Process
 
 - Provide a link to your team’s code review process description or template.
-  * [Code Review](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Review)
+  * [Code Review](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Review), created by Lucas. An in-depth and descriptive code review checklist that follows our [Code Standards](code-standards) page.
 
 </details>
 
@@ -408,7 +408,7 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 
 **Wiki Contributions:**
 
-- [Code Review](code-review) - Created an in-depth and descriptive code review checklist. This checklist follows our [code standards](code-standards) page. The code review page has numerous subsections so reviewers can easily search for specific requirements as per what they are assigned to review. There are also specific sections for both our Java and TypeScript requirements, as necessary. The topics included in our checklist are the following: Code Structure and Design, Code Conventions, Functionality, Documentation, Testing, Security, and Performance.
+- [Code Review](code-review) - Created an in-depth and descriptive code review checklist. This checklist follows our [Code Standards](code-standards) page. The code review page has numerous subsections so reviewers can easily search for specific requirements as per what they are assigned to review. There are also specific sections for both our Java and TypeScript requirements, as necessary. The topics included in our checklist are the following: Code Structure and Design, Code Conventions, Functionality, Documentation, Testing, Security, and Performance.
 
 **Git Activity:**
 
@@ -482,7 +482,7 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 **Code Contributions:**
 
 - [MR !12 Code Review](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12) - Conducted a code review of Iliyan's merge request for the backend tests.
-- [Updated Dockerfile](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/0e7c034d3eb42095228dc77f8fb948a70130d15d) - updated the Dockerfile so Gradle would work when running backend tests using docker compose.
+- [Updated Dockerfile](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/0e7c034d3eb42095228dc77f8fb948a70130d15d) - Updated the Dockerfile so Gradle would work when running backend tests using docker compose.
 
 **Wiki Contributions:**
 
