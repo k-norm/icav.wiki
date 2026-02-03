@@ -313,11 +313,11 @@ it('filters notes by status', async () => {
 
 **Code Contributions:**
 
-- [MR_name](URL) - Description
+- [Feature/backend-unit-tests-fix](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/13) - Implemented comprehensive backend unit tests for Spring Boot application achieving 65% overall test coverage. Includes controller tests with @WebMvcTest and service layer tests with Mockito test doubles, covering all major API endpoints while maintaining independence from external containers.
 
 **Wiki Contributions:**
 
-- [Wiki_Page_Name](URL) - Description
+- [Sprint 2](URL) - Added Individual Contribution section
 
 **Git Activity:**
 
