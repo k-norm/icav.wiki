@@ -128,12 +128,7 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
   - [Productivity metrics.](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/productivity_analytics?group_id=cis3760w26/saffron)
   - [Contribution metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics).
 
-### Sprint-Specific Development Requirements
-
-- For each user story:
-  - Summarize how the acceptance criteria were met.
-  - Explain how the unit tests validated the criteria.
-  - Highlight any challenges encountered and how they were resolved.
+### 
 
 </details>
 
