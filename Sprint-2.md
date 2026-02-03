@@ -1,3 +1,6 @@
+---
+title: Sprint 2
+---
 # Sprint 2
 
 ## Table of Contents
