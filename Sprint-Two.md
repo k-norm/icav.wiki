@@ -204,7 +204,7 @@ it('filters notes by status', async () => {
 });
 ```
 
-**Coverage: \~**47%
+**Coverage:** \~47%
 
 ![image.png](uploads/dd65c76ee4a541080d2d3b9a6c18dd45/image.png){width="900" height="305"}
 
