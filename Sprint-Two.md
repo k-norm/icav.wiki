@@ -17,6 +17,8 @@
 <details>
 <summary>Click to expand</summary>
 
+Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
+
 ### User Stories Completed
 
 - List all the user stories that were completed during the sprint. Include:
@@ -274,7 +276,7 @@ The backend tests are implemented to test the Spring Boot code base.Test example
   - Below screen recording shows the successful pipeline build in our main branch and all the tests have been passed too with their job logs.
   - ![Screen Recording 2026-02-02 at 11.17.15 PM.mp4](uploads/bddc3fea4adda18b619d0e4a23024bc5/Screen_Recording_2026-02-02_at_11.17.15_PM.mp4)
   - Evidence of pipeline passing on main attached below
-  - ![image.png](uploads/b8624424fcd97bbff28bbabfd9269549/image.png){width=872 height=590}
+  - ![image.png](uploads/b8624424fcd97bbff28bbabfd9269549/image.png){width="872" height="590"}
   - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
 
     ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width="900" height="393"}
