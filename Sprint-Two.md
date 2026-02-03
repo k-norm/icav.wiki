@@ -204,7 +204,7 @@ it('filters notes by status', async () => {
 });
 ```
 
-**Coverage:**
+**Coverage: \~**47%
 
 ![image.png](uploads/dd65c76ee4a541080d2d3b9a6c18dd45/image.png){width="900" height="305"}
 
@@ -237,6 +237,8 @@ Also, Iliyan ran the test during development with `docker run --rm -v ${PWD}:/ap
 - You can find the coverage report by going to into backend/build/reports/jacoco/test/html and viewing the index.html in your browser.
 - Even though the coverage needed was only 30%, the backend was able to accomplish \~60% coverage (seen below).
 
+![image.png](/groups/cis3760w26/saffron/-/wikis/uploads/4f88f947bc2a8f70bcf8ddf3d3e1429b/image.png){width="900" height="148"}
+
 **Summary:**
 
 The backend tests are implemented to test the Spring Boot code base.Test example: mocking and stubbing getting all notes when there are none in the database.
@@ -262,10 +264,6 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 - Controller tests: The service layer is mocked (@MockBean NotesService)
 - Service tests: The data access layer is mocked (@Mock NotesDao)
 - Mock behaviour is explicitly defined for each test case. For example, service responses and DAO queries are stubbed to return controlled results.
-
-**Coverage:**
-
-![image.png](uploads/4f88f947bc2a8f70bcf8ddf3d3e1429b/image.png){width="900" height="148"}
 
 ### Continuous Integration
 
