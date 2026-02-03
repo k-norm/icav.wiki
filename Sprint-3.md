@@ -1,3 +1,6 @@
+---
+title: Sprint 3
+---
 ## Development
 
 ### Due Date and Sorting (15 points)
