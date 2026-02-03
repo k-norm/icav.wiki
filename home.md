@@ -30,13 +30,12 @@ Introducing YetAnotherToDoList: the world’s first app that lets you remember t
 
 ### Sprints
 
-- [Sprint 01](Sprint-One)
-- [Sprint 02](Sprint-Two)
-- [Sprint 03](Sprint-Three)
-- [Sprint 04](Sprint-Four)
-- [Sprint 05](Sprint-Five)
-- [Sprint 06](Sprint-Six)
-- [Sprint 07](Sprint-Seven)
-- [Sprint 08](Sprint-Eight)
-- [Sprint 09](Sprint-Nine)
-- [Sprint 10](Sprint-Ten)
+- [Sprint 1](Sprint-1)
+- [Sprint 2](Sprint-2)
+- [Sprint 3](Sprint-3)
+- [Sprint 4](Sprint-4)
+- [Sprint 5](Sprint-5)
+- [Sprint 6](Sprint-6)
+- [Sprint 7](Sprint-7)
+- [Sprint 8](Sprint-8)
+- [Sprint 9](Sprint-9)
