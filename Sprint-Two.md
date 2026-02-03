@@ -202,25 +202,25 @@ it('filters notes by status', async () => {
 
 #### **Backend**
 
-**Run:**
-(without container)
+**Run:** (without container)
+
 ```bash
 cd backend
 ./gradlew test
 ```
+
 (in container)
+
 ```bash
 docker compose up --build -d backend
 docker compose exec backend ./gradlew test
-``` 
+```
 
-Also, Iliyan ran the test during development with `docker run --rm -v ${PWD}:/app -w /app eclipse-temurin:17 ./gradlew test` 
+Also, Iliyan ran the test during development with `docker run --rm -v ${PWD}:/app -w /app eclipse-temurin:17 ./gradlew test`
 
 **Summary:**
 
-The backend tests are implemented to test the Spring Boot code base.
-
-Test example: mocking and stubbing getting all notes when there are none in the database
+The backend tests are implemented to test the Spring Boot code base.Test example: mocking and stubbing getting all notes when there are none in the database
 
 ```bash
 @Test
@@ -237,19 +237,22 @@ Test example: mocking and stubbing getting all notes when there are none in the 
     }
 ```
 
-### Continuous Integration 
+### Continuous Integration
 
 - Provide links to:
   - The CI pipeline configuration file. [.gitlab-ci.yml](.gitlab-ci.yml)
 
     successfully ran the below tests
-  - ![image.png](uploads/d5fa94b385105b7ee7592b223a61da58/image.png){width=900 height=543}Below screenshot shows successful front end tests ran in the pipeline
+  - ![image.png](uploads/d5fa94b385105b7ee7592b223a61da58/image.png){width="900" height="543"}Below screenshot shows successful front end tests ran in the pipeline
 
-    ![image.png](uploads/e50bc675d5c52ab99d7814ed10fd49eb/image.png){width=900 height=533}
-  - below screenshot shows frontend - lint 
-  - ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width=900 height=565}
+    ![image.png](uploads/e50bc675d5c52ab99d7814ed10fd49eb/image.png){width="900" height="533"}
+  - below screenshot shows frontend - lint
+  - ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width="900" height="565"}
+  - The screen recording below shows the successful build of our pipeline with all the tests passed.
+
+    ![Screen Recording 2026-02-02 at 10.08.26 PM-2-2.mov](uploads/27879c9861ab14647755321be39f302f/Screen_Recording_2026-02-02_at_10.08.26_PM-2-2.mov)
   - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
-  - ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width=900 height=393}
+  - ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width="900" height="393"}
   - [Evidence that the pipeline prevents merges if it fails](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/10/pipelines)
 
 ### Branching and Code Reviews
@@ -393,7 +396,6 @@ Test example: mocking and stubbing getting all notes when there are none in the 
 
 - [Continuous Integration](#Continuous-Integration) - Added evidence
 - [Branching and Code Reviews](#Branching-and-Code-Reviews) - Added evidence
-
 
 **Git Activity:**
 
