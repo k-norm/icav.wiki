@@ -80,7 +80,7 @@ export const updateNoteStatus = async (note: Note, newStatus: string): Promise<N
 };
 ```
 
-Attached video will demonstrate how we can assign status to a task. The menu box gives options of in progress,not started and done and also updates the item count accordingly.
+Attached video will demonstrate how we can assign status to a task. The menu box gives options of in progress, not started and done and also updates the item count accordingly.
 
 ![ScreenRecording_02-02-2026 11-06-36_1.mov](uploads/5a2f9738cac9e9324cd7f0c3837bf31f/ScreenRecording_02-02-2026_11-06-36_1.mov)
 
@@ -150,7 +150,7 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
 
 #### **Frontend**
 
-**Link:**
+**Link:** [frontend/src/__tests__](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/main/frontend/src/__tests__?ref_type=heads)
 
 **Run:**
 
@@ -257,7 +257,7 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 
 **Coverage:**
 
-![image.png](uploads/4f88f947bc2a8f70bcf8ddf3d3e1429b/image.png){width=900 height=148}
+![image.png](uploads/4f88f947bc2a8f70bcf8ddf3d3e1429b/image.png){width="900" height="148"}
 
 ### Continuous Integration
 
@@ -270,7 +270,7 @@ The backend tests are implemented to test the Spring Boot code base.Test example
     ![image.png](uploads/e50bc675d5c52ab99d7814ed10fd49eb/image.png){width="900" height="533"}
   - Below screenshot shows frontend-lint:
 
-    ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width=900 height=565}
+    ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width="900" height="565"}
   - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
 
     ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width="900" height="393"}
@@ -332,13 +332,11 @@ The backend tests are implemented to test the Spring Boot code base.Test example
   * Linters
   * Unit tests
   * Deployment
-* Decided to meet on **Monday, February 2 at 9 pm** for a 10-15 minute meeting to finalize submission details.
 
 ### Code Review Process
 
 - Provide a link to your team’s code review process description or template.
   * [Code Review](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Review)
-- Highlight any updates or improvements made to the process during this sprint.
 
 </details>
 
@@ -471,8 +469,8 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 
 **Code Contributions:**
 
-- [MR !12 Code Review](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12) -  Conducted a code review of Iliyan's merge request for the backend tests.
-- [Updated Dockerfile](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/0e7c034d3eb42095228dc77f8fb948a70130d15d) - updated the Dockerfile so Gradle would work when running backend tests using docker compose. 
+- [MR !12 Code Review](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12) - Conducted a code review of Iliyan's merge request for the backend tests.
+- [Updated Dockerfile](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/0e7c034d3eb42095228dc77f8fb948a70130d15d) - updated the Dockerfile so Gradle would work when running backend tests using docker compose.
 
 **Wiki Contributions:**
 
