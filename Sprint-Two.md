@@ -202,7 +202,7 @@ it('filters notes by status', async () => {
 
 **Coverage:**
 
-![image.png](uploads/dd65c76ee4a541080d2d3b9a6c18dd45/image.png){width=900 height=305}
+![image.png](uploads/dd65c76ee4a541080d2d3b9a6c18dd45/image.png){width="900" height="305"}
 
 #### **Backend**
 
@@ -255,18 +255,25 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 - Service tests: The data access layer is mocked (@Mock NotesDao)
 - Mock behaviour is explicitly defined for each test case. For example, service responses and DAO queries are stubbed to return controlled results.
 
+**Coverage:**
+
+![image.png](uploads/4f88f947bc2a8f70bcf8ddf3d3e1429b/image.png){width=900 height=148}
+
 ### Continuous Integration
 
 - Provide links to:
   - The CI pipeline configuration file. [.gitlab-ci.yml](.gitlab-ci.yml) successfully ran the below tests:
-  - ![image.png](uploads/d5fa94b385105b7ee7592b223a61da58/image.png){width="900" height="543"}
+
+    ![image.png](uploads/d5fa94b385105b7ee7592b223a61da58/image.png){width="900" height="543"}
   - Below screenshot shows successful front end tests ran in the pipeline:
 
     ![image.png](uploads/e50bc675d5c52ab99d7814ed10fd49eb/image.png){width="900" height="533"}
   - Below screenshot shows frontend-lint:
-  - ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width="900" height="565"}
+
+    ![image.png](uploads/5d50dfad57da68292b7287a3636b040d/image.png){width=900 height=565}
   - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
-  - ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width="900" height="393"}
+
+    ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width="900" height="393"}
   - [Link showing pipeline prevents merges if it fails](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/10/pipelines).
 
 ### Branching and Code Reviews
