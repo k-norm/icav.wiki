@@ -471,7 +471,8 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 
 **Code Contributions:**
 
-- [MR !12 Code Review](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12) -  Conducted a code review of Iliyan's merge request for the backend tests. 
+- [MR !12 Code Review](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12) -  Conducted a code review of Iliyan's merge request for the backend tests.
+- [Updated Dockerfile](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commit/0e7c034d3eb42095228dc77f8fb948a70130d15d) - updated the Dockerfile so Gradle would work when running backend tests using docker compose. 
 
 **Wiki Contributions:**
 
