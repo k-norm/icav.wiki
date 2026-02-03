@@ -471,7 +471,7 @@ The backend tests are implemented to test the Spring Boot code base.Test example
 
 **Code Contributions:**
 
-- [MR !12 Code Review](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12) - I conducted a code review of Iliyan's merge request for the backend tests. 
+- [MR !12 Code Review](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12) -  Conducted a code review of Iliyan's merge request for the backend tests. 
 
 **Wiki Contributions:**
 
