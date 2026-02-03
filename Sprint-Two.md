@@ -209,6 +209,7 @@ it('filters notes by status', async () => {
 - Provide links to:
   - The CI pipeline configuration file.
   - [Pipeline runs showing successful executions](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/12)
+  - ![Screenshot_2026-02-02_at_8.45.15_PM](uploads/d9e47700df2a9f2e324b64ff70592851/Screenshot_2026-02-02_at_8.45.15_PM.png){width=900 height=393}
   - [Evidence that the pipeline prevents merges if it fails](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/10/pipelines)
 
 ### Branching and Code Reviews
