@@ -202,6 +202,41 @@ it('filters notes by status', async () => {
 
 #### **Backend**
 
+**Run:**
+(without container)
+```bash
+cd backend
+./gradlew test
+```
+(in container)
+```bash
+docker compose up --build -d backend
+docker compose exec backend ./gradlew test
+``` 
+
+Also, Iliyan ran the test during development with `docker run --rm -v ${PWD}:/app -w /app eclipse-temurin:17 ./gradlew test` 
+
+**Summary:**
+
+The backend tests are implemented to test the Spring Boot code base.
+
+Test example: mocking and stubbing getting all notes when there are none in the database
+
+```bash
+@Test
+    public void testGetAllNotes_ReturnsEmptyList() throws Exception {
+        // Arrange
+        when(notesService.allNotes()).thenReturn(Arrays.asList());
+        
+        // Act & Assert
+        mockMvc.perform(get("/api/notes/all"))
+               .andExpect(status().isOk())
+               .andExpect(jsonPath("$", hasSize(0)));
+        
+        verify(notesService).allNotes();
+    }
+```
+
 ### Continuous Integration
 
 - Provide links to:
