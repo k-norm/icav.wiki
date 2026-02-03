@@ -152,7 +152,9 @@ const filteredNotes = statusFilter ? notes.filter(note => note.status === status
 
 #### **Frontend**
 
-**Link:** [frontend/src/**tests**](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/main/frontend/src/__tests__?ref_type=heads)
+**Link:** 
+
+https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/main/frontend/src/__tests__?ref_type=heads
 
 **Run:**
 
@@ -207,6 +209,10 @@ it('filters notes by status', async () => {
 ![image.png](uploads/dd65c76ee4a541080d2d3b9a6c18dd45/image.png){width="900" height="305"}
 
 #### **Backend**
+
+**Link:** 
+
+https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/tree/main/backend/src/test/java/com/example/cis4900/spring/template?ref_type=heads
 
 **Run:**
 
