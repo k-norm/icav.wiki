@@ -3,6 +3,7 @@ title: Sprint 3
 ---
 
 
+
 ## Development
 
 ### Due Date and Sorting (15 points)
@@ -48,6 +49,8 @@ erDiagram
         boolean completed
     }
 ```
+
+Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/database/scripts/setup.sql)
 
 #### Design Decisions:
 1. Single table design - The application stores only TODO items, so one note table is sufficient without additional entities or relationships.
