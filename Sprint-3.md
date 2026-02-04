@@ -1,6 +1,7 @@
 ---
 title: Sprint 3
 ---
+
 ## Development
 
 ### Due Date and Sorting (15 points)
@@ -62,6 +63,8 @@ title: Sprint 3
 - Sprint retrospective with an improvement goal.
 - Scrum meetings with blockers and resolutions noted.
 - Backlog refinement meeting summary.
+
+- [Sprint 3 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2250)
 
 ### Developers Section in Wiki (10 points)
 
