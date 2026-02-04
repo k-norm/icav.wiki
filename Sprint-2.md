@@ -1,16 +1,16 @@
 ---
 title: Sprint 2
 ---
+
 # Sprint 2
 
 ## Table of Contents
 
 1. [Development](#development)
    - [User Stories Completed](#user-stories-completed)
-     * [User story 1: Assign a status to a task](#user-story-1-display-task-status)
-     * [User story 2: Filter tasks by status](#user-story-2-filter-tasks-by-status)
+     * [User story 1: Assign a status to a task](#user-story-1-assign-a-status-to-a-task---mr8)
+     * [User story 2: Filter tasks by status](#user-story-2-filter-tasks-by-status---mr8)
    - [Team Activity](#team-activity)
-   - [Sprint-Specific Development Requirements](#sprint-specific-development-requirements)
 2. [Technology Use](#technology-use)
 3. [Scrum Process](#scrum-process)
 4. [Individual Contributions](#individual-contributions)
