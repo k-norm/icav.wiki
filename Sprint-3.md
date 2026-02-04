@@ -4,6 +4,7 @@ title: Sprint 3
 
 
 
+
 ## Development
 
 ### Due Date and Sorting (15 points)
@@ -99,3 +100,129 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 - Link to the Developers section in the wiki:
 - ensure that the section has all the information a new member of your team would need
 - Highlight updates made to the section during this sprint.
+
+---
+
+## Individual Contributions
+
+<details>
+<summary>Click to expand</summary>
+
+### Yingqi Xu
+
+**Code Contributions:**
+
+- [MR](url) - Description
+
+**Wiki Contributions:**
+
+- [WikiPage](url) - Description
+
+**Git Activity:**
+
+- [Commits by Yingqi](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Yingqi%20Xu)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40
+
+---
+
+### Iliyan Momin
+
+**Code Contributions:**
+
+- [MR](url) - Description
+
+**Wiki Contributions:**
+
+- [WikiPage](url) - Description
+
+**Git Activity:**
+
+- [Commits by Iliyan](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/development?author=Iliyan%20Momin)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/imomin/activity) for @imomin
+
+---
+
+### Lucas Scott
+
+**Code Contributions:**
+
+- [MR](url) - Description
+
+**Wiki Contributions:**
+
+- [WikiPage](url) - Description
+
+**Git Activity:**
+
+- [Commits by Lucas](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Lucas%20Scott)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/lscott16/activity) for @lscott16
+
+---
+
+### Kieran Norman
+
+**Code Contributions:**
+
+- [MR](url) - Description
+
+**Wiki Contributions:**
+
+- [WikiPage](url) - Description
+
+**Git Activity:**
+
+- [Commits by Kieran](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Kieran%20Norman)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/normank/activity) for @normank
+
+---
+
+### Sophie Hoogeveen
+
+**Code Contributions:**
+
+- [MR](url) - Description
+
+**Wiki Contributions:**
+
+- [WikiPage](url) - Description
+
+**Git Activity:**
+
+- [Commits by Sophie](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Sophie%20Hoogeveen)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/shoogeve/activity) for @shoogeve
+
+---
+
+### Chehak Chopra
+
+**Code Contributions:**
+
+- [MR](url) - Description
+
+**Wiki Contributions:**
+
+- [WikiPage](url) - Description
+
+**Git Activity:**
+
+- [Commits by Chehak](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Chehak%20Chopra)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/choprac/activity) for @choprac
+
+---
+
+### Caitlin Christopoulos
+
+**Code Contributions:**
+
+- [MR](url) - Description
+
+**Wiki Contributions:**
+
+- [WikiPage](url) - Description
+
+**Git Activity:**
+
+- [Commits by Caitlin](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/commits/main?author=Caitlin%20Christopoulos)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
+
+</details>
