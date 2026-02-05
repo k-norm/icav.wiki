@@ -1,6 +1,7 @@
 ---
 title: Sprint 3
 ---
+
 # Sprint 3
 
 ## Table of Contents
@@ -43,10 +44,10 @@ Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
 |--------|------|-----------|-------------|
 | id | Integer | Unique identifier for each task | Primary Key, Auto-increment |
 | text | String (VARCHAR 255) | Description of the task to be completed | Nullable |
-| due_date | DateTime | The date and time when the task is due | Nullable, format: YYYY-MM-DD HH:MM:SS |
-| status | String (VARCHAR 20) | Current progress status of the task | Default: "not started". Values: "not started", "in progress", "done" |
 | created_date | DateTime | Timestamp when the task was created | Default: current_timestamp |
 | completed | Boolean | Whether the task has been marked complete | Default: false |
+| status | String (VARCHAR 20) | Current progress status of the task | Default: "not started". Values: "not started", "in progress", "done" |
+| due_date | Date | The date when the task is due | Nullable, format: YYYY-MM-DD |
 
 #### ER Diagram:
 
@@ -55,10 +56,10 @@ erDiagram
     NOTE {
         int id PK
         varchar text
-        datetime due_date
-        varchar status
         datetime created_date
         boolean completed
+        varchar status
+        date due_date
     }
 ```
 
@@ -66,10 +67,10 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 #### Design Decisions:
 
-1. Single table design - The application stores only TODO items, so one note table is sufficient without additional entities or relationships.
-2. DateTime for dates - Both created_date and due_date use DateTime type for consistency and to allow time-specific deadlines if needed.
-3. Status as string vs boolean - We have both a status field (with three states) and a completed boolean. The status field provides more granular tracking ("not started" → "in progress" → "done"), while completed offers quick boolean checks. Teams may choose to consolidate these in future iterations.
-4. Nullable due_date - Tasks don't always have deadlines, so due_date allows NULL values.
+1. **Single table design** - The application stores only TODO items, so one note table is sufficient without additional entities or relationships.
+2. **Date types** - created_date uses DateTime to capture the exact creation timestamp, while due_date uses Date since task deadlines typically only need day-level precision.
+3. **Status as string vs boolean** - We have both a status field (with three states) and a completed boolean. The status field provides more granular tracking ("not started" → "in progress" → "done"), while completed offers quick boolean checks. Teams may choose to consolidate these in future iterations.
+4. **Nullable due_date** - Tasks don't always have deadlines, so due_date allows NULL values.
 
 ## Technology Use
 
