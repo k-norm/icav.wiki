@@ -1,9 +1,14 @@
 ---
 title: Sprint 3
 ---
+#Sprint 3
 
+## Table of Contents
 
-
+1. [Development](#development)
+2. [Technology Use](#technology-use)
+3. [Agile Process](#agile-process)
+4. [Individual Contributions](#individual-contributions)
 
 ## Development
 
