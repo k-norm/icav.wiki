@@ -1,7 +1,8 @@
 ---
 title: Sprint 3
 ---
-#Sprint 3
+
+# Sprint 3
 
 ## Table of Contents
 
