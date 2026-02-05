@@ -1,7 +1,6 @@
 ---
 title: Sprint 3
 ---
-
 # Sprint 3
 
 ## Table of Contents
@@ -25,16 +24,6 @@ title: Sprint 3
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
-
-### Data Ingester (15 points)
-
-- List all user stories related to the writing and testing of the data ingester
-  - Links to issue tickets for each user story.
-  - Links to any relevant artifacts or code snippets
-    - You can link directly to specific lines of code
-    - Links to unit testing
-- Ensure that there is easy to reach evidence that the ingester is filtering data by updated date
-- Ensure that there is easy to reach information about how the data were transformed to fit the database schema.
 
 ### Database Schema and ER Diagram (10 points)
 
@@ -82,11 +71,6 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
   - Backend
   - Ingester
 
-### Python Container (10)
-
-- Provide evidence that the Python container is functional:
-- Screenshots, logs, or other evidence.
-
 ## Agile Process
 
 ### User Story Format (10 points)
@@ -116,10 +100,10 @@ Summarize all meetings held during this sprint, including:
 
 * Reviewed Sprint 3 requirements and documentation.
 * Tentatively assigned tasks:
-  * Scrum retrospective & backlog refinement - Lucas 
-  * Adding user stories to issues board - Sophie 
-  * Data dictionary and ER diagram - Yingqi 
-  * Due date and sorting & unit tests for CI pipeline - Chehak and Iliyan 
+  * Scrum retrospective & backlog refinement - Lucas
+  * Adding user stories to issues board - Sophie
+  * Data dictionary and ER diagram - Yingqi
+  * Due date and sorting & unit tests for CI pipeline - Chehak and Iliyan
   * Developers section - Caitlin
 
 ### Developers Section in Wiki (10 points)
