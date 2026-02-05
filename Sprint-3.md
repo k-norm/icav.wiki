@@ -1,7 +1,6 @@
 ---
 title: Sprint 3
 ---
-
 # Sprint 3
 
 ## Table of Contents
@@ -18,16 +17,20 @@ title: Sprint 3
 - List all user stories related to the due date and sorting requirement. Include:
   - Links to issue tickets for each user story.
   - Links to any relevant artifacts or code snippets
-    - you can link directly to specific lines of code
+    - You can link directly to specific lines of code
   - Links to unit testing
 - Highlight the decomposition of issues into tasks for each 'layer' of the application stack (e.g. frontend/backend/database/ingester)
+
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
+
+Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
 
 ### Data Ingester (15 points)
 
 - List all user stories related to the writing and testing of the data ingester
   - Links to issue tickets for each user story.
   - Links to any relevant artifacts or code snippets
-    - you can link directly to specific lines of code
+    - You can link directly to specific lines of code
     - Links to unit testing
 - Ensure that there is easy to reach evidence that the ingester is filtering data by updated date
 - Ensure that there is easy to reach information about how the data were transformed to fit the database schema.
@@ -35,16 +38,18 @@ title: Sprint 3
 ### Database Schema and ER Diagram (10 points)
 
 #### Data Dictionary:
-|Column|Type|Semantics|Constraints|
-|---|---|---|---|
-|id|Integer|Unique identifier for each task|Primary Key, Auto-increment|
-|text|String (VARCHAR 255)|Description of the task to be completed|Nullable|
-|due_date|DateTime|The date and time when the task is due|Nullable, format: YYYY-MM-DD HH:MM:SS|
-|status|String (VARCHAR 20)|Current progress status of the task|Default: "not started". Values: "not started", "in progress", "done"|
-|created_date|DateTime|Timestamp when the task was created|Default: current_timestamp|
-|completed|Boolean|Whether the task has been marked complete|Default: false|
+
+| Column | Type | Semantics | Constraints |
+|--------|------|-----------|-------------|
+| id | Integer | Unique identifier for each task | Primary Key, Auto-increment |
+| text | String (VARCHAR 255) | Description of the task to be completed | Nullable |
+| due_date | DateTime | The date and time when the task is due | Nullable, format: YYYY-MM-DD HH:MM:SS |
+| status | String (VARCHAR 20) | Current progress status of the task | Default: "not started". Values: "not started", "in progress", "done" |
+| created_date | DateTime | Timestamp when the task was created | Default: current_timestamp |
+| completed | Boolean | Whether the task has been marked complete | Default: false |
 
 #### ER Diagram:
+
 ```mermaid
 erDiagram
     NOTE {
@@ -60,6 +65,7 @@ erDiagram
 Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/database/scripts/setup.sql)
 
 #### Design Decisions:
+
 1. Single table design - The application stores only TODO items, so one note table is sufficient without additional entities or relationships.
 2. DateTime for dates - Both created_date and due_date use DateTime type for consistency and to allow time-specific deadlines if needed.
 3. Status as string vs boolean - We have both a status field (with three states) and a completed boolean. The status field provides more granular tracking ("not started" → "in progress" → "done"), while completed offers quick boolean checks. Teams may choose to consolidate these in future iterations.
@@ -92,19 +98,33 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
   - correct user story format
     - _As a , I want to , so that ._
 
+1. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
+2. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
+
 ### Meetings Documentation (10 points)
 
-- Summarize all meetings held during this sprint, including:
-- Sprint retrospective with an improvement goal.
-- Scrum meetings with blockers and resolutions noted.
-- Backlog refinement meeting summary.
+Summarize all meetings held during this sprint, including:
 
-- [Sprint 3 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2250)
+* Sprint retrospective with an improvement goal.
+* Scrum meetings with blockers and resolutions noted.
+* Backlog refinement meeting summary.
+
+[Sprint 3 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2250)
+
+**Tuesday, February 3 @ 9-9:30 pm**
+
+* Reviewed Sprint 3 requirements and documentation.
+* Tentatively assigned tasks:
+  * Scrum retrospective & backlog refinement - Lucas 
+  * Adding user stories to issues board - Sophie 
+  * Data dictionary and ER diagram - Yingqi 
+  * Due date and sorting & unit tests for CI pipeline - Chehak and Iliyan 
+  * Developers section - Caitlin
 
 ### Developers Section in Wiki (10 points)
 
 - Link to the Developers section in the wiki:
-- ensure that the section has all the information a new member of your team would need
+- Ensure that the section has all the information a new member of your team would need.
 - Highlight updates made to the section during this sprint.
 
 ---
@@ -190,7 +210,7 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Sprint 3 - Created the wiki page and issues board for this sprint. Added two user stories to the issues board with definitions of done and acceptance criteria. Added meeting notes from meeting on Tuesday.
 
 **Git Activity:**
 
@@ -232,3 +252,4 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
+
