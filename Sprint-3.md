@@ -1,6 +1,7 @@
 ---
 title: Sprint 3
 ---
+
 # Sprint 3
 
 ## Table of Contents
@@ -105,6 +106,73 @@ Summarize all meetings held during this sprint, including:
   * Data dictionary and ER diagram - Yingqi
   * Due date and sorting & unit tests for CI pipeline - Chehak and Iliyan
   * Developers section - Caitlin
+
+**Sprint Retrospective Meeting, Thursday, February 5 @ 1-1:45 pm**
+
+**Notes: **
+
+**What went well:** 
+Meetings: 
+- Clear view of tasks so everyone knew what was up 
+- Very efficient 
+- Good scheduling and time management 
+- Good that we have Tuesday breakdown meeting 
+- Everyone felt heard 
+
+Pipeline: 
+- linters worked 
+- Frontend tests work 
+- Fair work distribution 
+- Because the pipelin auto runs linters, it was helpful to easily debug 
+- Easy for proper indentation and simple syntax errors like that (nice QOL) 
+
+
+Unit Tests: 
+- Frontend unit tests worked well as expected (4 of them) 
+- Unit test development work split was fair 
+
+
+Documentation: 
+- Very well done, well thought out in terms of formatting 
+ 
+
+**Improve: **
+- Add specific due dates to issues 
+
+
+Pipeline: 
+- Even if tests were failing, we could still merge 
+- Add backend tests to work 
+- Remote deploy automatically (implement) (add to backlog) 
+
+User stories: 
+- Better UI 
+
+Unit Tests: 
+- Getting the backend tests implemented through pipeline 
+
+Meeting: 
+- Consistent times for meetings 
+ 
+
+Implementing: 
+
+- unit test go with the developer for the code (for the PR) 
+- break tasks down to smaller child tasks 
+- 9pm Tuesday meetings 
+    - Go over requirements 
+- 9pm Monday meetings - semi optional 
+    - Make sure submission is good 
+    - This week we are doing backlog refinement 
+- Same time Thursday meetings 
+    - Sprint retrospective, then current sprint stuff 
+- FOLLOW BRANCH GUIDELINES (feature/whatever -> see code standards page in wiki) 
+- Tuesday 9pm meeting next week 
+- Refer to code standards before naming stuff 
+- Keep doing videos for checking MRs 
+- Code Review Checklist for every MR 
+- More detailed code review 
+- Give personal feedback on every review 
 
 ### Developers Section in Wiki (10 points)
 
