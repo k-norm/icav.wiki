@@ -2,6 +2,7 @@
 title: Sprint 3
 ---
 
+
 # Sprint 3
 
 ## Table of Contents
@@ -109,9 +110,10 @@ Summarize all meetings held during this sprint, including:
 
 **Sprint Retrospective Meeting, Thursday, February 5 @ 1-1:45 pm**
 
-**Notes: **
+**Notes:**
 
 **What went well:** 
+
 Meetings: 
 - Clear view of tasks so everyone knew what was up 
 - Very efficient 
@@ -136,7 +138,7 @@ Documentation:
 - Very well done, well thought out in terms of formatting 
  
 
-**Improve: **
+**Improve:**
 - Add specific due dates to issues 
 
 
@@ -155,7 +157,7 @@ Meeting:
 - Consistent times for meetings 
  
 
-Implementing: 
+**Implementing:**
 
 - unit test go with the developer for the code (for the PR) 
 - break tasks down to smaller child tasks 
