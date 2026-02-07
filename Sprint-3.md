@@ -1,8 +1,6 @@
 ---
 title: Sprint 3
 ---
-
-
 # Sprint 3
 
 ## Table of Contents
@@ -16,16 +14,76 @@ title: Sprint 3
 
 ### Due Date and Sorting (15 points)
 
-- List all user stories related to the due date and sorting requirement. Include:
-  - Links to issue tickets for each user story.
-  - Links to any relevant artifacts or code snippets
-    - You can link directly to specific lines of code
-  - Links to unit testing
-- Highlight the decomposition of issues into tasks for each 'layer' of the application stack (e.g. frontend/backend/database/ingester)
-
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
 
 Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
+
+#### Implementation Details - [MR!14](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/14)
+
+##### Database Layer
+
+- Added `due_date` (DATE) column to track task deadlines
+- Added `modified_date` (DATETIME) column to track when notes are updated
+- [database/scripts/setup.sql](database/scripts/setup.sql) - Schema with `due_date` and `modified_date`
+
+##### Backend Layer
+
+- **Note Entity:** Added `dueDate` (LocalDate) and `modifiedDate` (Instant) fields
+  - [Note.java](backend/src/main/java/com/example/cis4900/spring/template/notes/models/Note.java#L24-L31)
+- **Service Logic:** Auto-mark past-due notes as completed when fetching all notes
+  - [NotesServiceImpl.java](backend/src/main/java/com/example/cis4900/spring/template/notes/NotesServiceImpl.java#L34-L49)
+
+  ```java
+  @Override
+  public Iterable<Note> allNotes() {
+    Iterable<Note> notes = notesDao.findAll();
+    LocalDate today = LocalDate.now();
+    for (Note n : notes) {
+      if (n.getDueDate() != null && n.getDueDate().isBefore(today) 
+          && (n.getCompleted() == null || !n.getCompleted())) {
+        n.setCompleted(true);
+        n.setStatus("done");
+        n.setModifiedDate(Instant.now());
+        notesDao.save(n);
+      }
+    }
+    return notes;
+  }
+  ```
+- **Unit Tests:** [NotesServiceImplTest.java](backend/src/test/java/com/example/cis4900/spring/template/notes/NotesServiceImplTest.java)
+
+##### Frontend Layer
+
+- **Type Definition:** Added `dueDate?: string` and `modifiedDate?: string` to Note interface
+  - [src/types/Note.ts](frontend/src/types/Note.ts)
+- **UI Components:** Display due date, allow add/edit with Save/Cancel buttons, show modified date
+  - [NoteList.tsx](frontend/src/components/NoteList.tsx#L330-L360)
+- **Sorting:** Sort by due date (ascending/descending) or created date, tasks without due dates go to bottom/top
+  - [NoteList.tsx](frontend/src/components/NoteList.tsx#L245-L270)
+- **Date Helpers:** Parse date-only strings (YYYY-MM-DD) and format for display
+  - [NoteList.tsx](frontend/src/components/NoteList.tsx#L109-L122)
+- **Styling:** CSS for edit/save/cancel buttons and date input
+  - [NoteList.css](frontend/src/components/NoteList.css)
+- **Unit Tests:** [src/**tests**/NoteList.test.tsx](frontend/src/__tests__/NoteList.test.tsx), [DateDisplay.test.tsx](frontend/src/__tests__/DateDisplay.test.tsx), [AddNote.test.tsx](frontend/src/__tests__/AddNote.test.tsx)
+
+#### Test Cases
+
+**Backend Tests:**
+
+- `NotesServiceImplTest.java` - Tests for due date handling and auto-completion:
+  - Verify notes with past due dates are automatically marked as completed
+  - Verify `modifiedDate` is set when notes are updated
+  - Test edge cases (today's date, future dates, null due dates)
+
+**Frontend Tests:**
+
+- `DateDisplay.test.tsx` - Tests for date formatting and display:
+  - Verify due date displays in correct format (e.g., "Feb 10, 2026")
+  - Test "No date" display for tasks without due dates
+  - Verify date parsing handles YYYY-MM-DD format correctly
+- `AddNote.test.tsx` - Tests for adding notes:
+  - Verify new notes can be created with optional due dates
+  - Test form submission with and without due date
 
 ### Database Schema and ER Diagram (10 points)
 
@@ -112,69 +170,73 @@ Summarize all meetings held during this sprint, including:
 
 **Notes:**
 
-**What went well:** 
+**What went well:**
 
-Meetings: 
-- Clear view of tasks so everyone knew what was up 
-- Very efficient 
-- Good scheduling and time management 
-- Good that we have Tuesday breakdown meeting 
-- Everyone felt heard 
+Meetings:
 
-Pipeline: 
-- linters worked 
-- Frontend tests work 
-- Fair work distribution 
-- Because the pipelin auto runs linters, it was helpful to easily debug 
-- Easy for proper indentation and simple syntax errors like that (nice QOL) 
+- Clear view of tasks so everyone knew what was up
+- Very efficient
+- Good scheduling and time management
+- Good that we have Tuesday breakdown meeting
+- Everyone felt heard
 
+Pipeline:
 
-Unit Tests: 
-- Frontend unit tests worked well as expected (4 of them) 
-- Unit test development work split was fair 
+- linters worked
+- Frontend tests work
+- Fair work distribution
+- Because the pipelin auto runs linters, it was helpful to easily debug
+- Easy for proper indentation and simple syntax errors like that (nice QOL)
 
+Unit Tests:
 
-Documentation: 
-- Very well done, well thought out in terms of formatting 
- 
+- Frontend unit tests worked well as expected (4 of them)
+- Unit test development work split was fair
+
+Documentation:
+
+- Very well done, well thought out in terms of formatting
 
 **Improve:**
-- Add specific due dates to issues 
 
+- Add specific due dates to issues
 
-Pipeline: 
-- Even if tests were failing, we could still merge 
-- Add backend tests to work 
-- Remote deploy automatically (implement) (add to backlog) 
+Pipeline:
 
-User stories: 
-- Better UI 
+- Even if tests were failing, we could still merge
+- Add backend tests to work
+- Remote deploy automatically (implement) (add to backlog)
 
-Unit Tests: 
-- Getting the backend tests implemented through pipeline 
+User stories:
 
-Meeting: 
-- Consistent times for meetings 
- 
+- Better UI
+
+Unit Tests:
+
+- Getting the backend tests implemented through pipeline
+
+Meeting:
+
+- Consistent times for meetings
 
 **Implementing:**
 
-- unit test go with the developer for the code (for the PR) 
-- break tasks down to smaller child tasks 
-- 9pm Tuesday meetings 
-    - Go over requirements 
-- 9pm Monday meetings - semi optional 
-    - Make sure submission is good 
-    - This week we are doing backlog refinement 
-- Same time Thursday meetings 
-    - Sprint retrospective, then current sprint stuff 
-- FOLLOW BRANCH GUIDELINES (feature/whatever -> see code standards page in wiki) 
-- Tuesday 9pm meeting next week 
-- Refer to code standards before naming stuff 
-- Keep doing videos for checking MRs 
-- Code Review Checklist for every MR 
-- More detailed code review 
-- Give personal feedback on every review 
+- unit test go with the developer for the code (for the PR)
+- break tasks down to smaller child tasks
+- 9pm Tuesday meetings
+  - Go over requirements
+- 9pm Monday meetings - semi optional
+  - Make sure submission is good
+  - This week we are doing backlog refinement
+- Same time Thursday meetings
+  - Sprint retrospective, then current sprint stuff
+- FOLLOW BRANCH GUIDELINES (feature/whatever -\> see code standards page in wiki)
+- Tuesday 9pm meeting next week
+- Refer to code standards before naming stuff
+- Keep doing videos for checking MRs
+- Code Review Checklist for every MR
+- More detailed code review
+- Give personal feedback on every review
 
 ### Developers Section in Wiki (10 points)
 
@@ -277,12 +339,17 @@ Meeting:
 ### Chehak Chopra
 
 **Code Contributions:**
-
-- [MR](url) - Description
+- [MR!14](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/14) - Added Sorting By Due Date and Display and Select Due Date For Notes Feature
+- **Due Date and Sorting Feature (Backend):** Implemented `modifiedDate` field in Note entity, updated `NotesServiceImpl` to set modification timestamp on updates, and added auto-completion logic for past-due notes
+  - [Note.java](backend/src/main/java/com/example/cis4900/spring/template/notes/models/Note.java) - Added `dueDate` and `modifiedDate` fields
+  - [NotesServiceImpl.java](backend/src/main/java/com/example/cis4900/spring/template/notes/NotesServiceImpl.java) - Auto-mark past-due notes as completed
+- **Backend Unit Tests:** Created comprehensive tests for due date functionality
+  - [NotesServiceImplTest.java](backend/src/test/java/com/example/cis4900/spring/template/notes/NotesServiceImplTest.java) - Tests for auto-completion and timestamp handling
 
 **Wiki Contributions:**
-
-- [WikiPage](url) - Description
+- [Developement](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3#development)
+- Updated Sprint 3 documentation with Due Date and Sorting implementation details
+- Added test case documentation to Sprint 3 wiki
 
 **Git Activity:**
 
