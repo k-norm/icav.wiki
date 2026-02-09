@@ -5,6 +5,7 @@ title: Sprint 3
 
 
 
+
 # Sprint 3
 
 ## Table of Contents
@@ -243,7 +244,7 @@ Meeting:
 
 ### Developers Section in Wiki (10 points)
 
-### Scrum Meetings
+#### Scrum Meetings
 - Here you can take a look at the sprint meetings our team has each week. 
 - 3 meetings: three each week aim to help the team efficiently and effectively complete each sprint.
 - Please note that online meeting times may be adjusted if needed. Any changes will be shared in the team’s Discord channel.
@@ -256,7 +257,7 @@ Meeting:
 
 ##
 
-### Developer Docs:
+#### Developer Docs:
 
 - Below you can find links that redirect you to the appropriate team's documentation for conforming to the team's sprint expectations: 
 
@@ -268,7 +269,7 @@ Meeting:
 
 - The Code Review section provides guidance on how to effectively review a merge request. It includes a checklist to help ensure that the code aligns with the team’s coding standards. Its structure is designed to ensure that key aspects of the code—such as conventions, functionality, documentation, testing, security, and performance—are thoroughly evaluated. Our team values code that not only works, but also reflects a high standard of quality. Therefore, reviewing this checklist before you accept each MR is of utmost importance. 
 
-### How to: User Story Points
+#### How to: User Story Points
 
 - In order for our team to estimate the overall effort of user stories, it is important you know what user story points are and how to assign them.
 - User story points are numerical, relative weights assigned to a user story based on an estimation on the amount of work, complexity, and time needed to complete the user story. 
@@ -411,7 +412,7 @@ Meeting:
 
 **Wiki Contributions:**
 
-- [Developers Section](url) - Wrote about team Saffron's scrum meeting schedule, code standards, code review techniques, and how to effectively craft Fibonacci user story points.
+- [Developers Section](developers-section-in-wiki-(10-points)) - Wrote about team Saffron's scrum meeting schedule, code standards, code review techniques, and how to effectively craft Fibonacci user story points.
 
 **Git Activity:**
 
