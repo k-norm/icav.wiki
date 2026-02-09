@@ -1,13 +1,6 @@
 ---
 title: Sprint 3
 ---
-
-
-
-
-
-
-
 # Sprint 3
 
 ## Table of Contents
@@ -21,10 +14,20 @@ title: Sprint 3
 
 ### Due Date and Sorting (15 points)
 
-Issues: 
+Issues:
 
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
+  * Child tasks:
+    * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/53+
+    * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/52+
+    * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/51+
+    * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/50+
+    * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/48+
+    * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/47+
 * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
+  * Child tasks:
+    * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/54+
+    * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/work_items/46+
 
 #### Implementation Details - [MR!14](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/14)
 
@@ -247,21 +250,22 @@ Meeting:
 ### Developers Section in Wiki (10 points)
 
 #### Scrum Meetings
-- Here you can take a look at the sprint meetings our team has each week. 
+
+- Here you can take a look at the sprint meetings our team has each week.
 - 3 meetings: three each week aim to help the team efficiently and effectively complete each sprint.
 - Please note that online meeting times may be adjusted if needed. Any changes will be shared in the team’s Discord channel.
 
 | Meeting | Date | Location | Details |
-|--------|------|-----------|---------|
-|Sprint submission|Mondays, 9pm|Online| Finalize sprint deliverables before submission|
-|Discuss upcoming sprint|Tuesdays, 9pm|Online|Delegate tasks, update sprint board|
-|Sprint|Thursdays, 1pm|In-person, MAC 149| Team progress check-in, recalibrate any tasks if necessary|
+|---------|------|----------|---------|
+| Sprint submission | Mondays, 9pm | Online | Finalize sprint deliverables before submission |
+| Discuss upcoming sprint | Tuesdays, 9pm | Online | Delegate tasks, update sprint board |
+| Sprint | Thursdays, 1pm | In-person, MAC 149 | Team progress check-in, recalibrate any tasks if necessary |
 
-##
+## 
 
 #### Developer Docs:
 
-- Below you can find links that redirect you to the appropriate team's documentation for conforming to the team's sprint expectations: 
+- Below you can find links that redirect you to the appropriate team's documentation for conforming to the team's sprint expectations:
 
 [Code Standards](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/mint/-/wikis/Code-Standards)
 
@@ -269,26 +273,25 @@ Meeting:
 
 [Code Review](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Review)
 
-- The Code Review section provides guidance on how to effectively review a merge request. It includes a checklist to help ensure that the code aligns with the team’s coding standards. Its structure is designed to ensure that key aspects of the code—such as conventions, functionality, documentation, testing, security, and performance—are thoroughly evaluated. Our team values code that not only works, but also reflects a high standard of quality. Therefore, reviewing this checklist before you accept each MR is of utmost importance. 
+- The Code Review section provides guidance on how to effectively review a merge request. It includes a checklist to help ensure that the code aligns with the team’s coding standards. Its structure is designed to ensure that key aspects of the code—such as conventions, functionality, documentation, testing, security, and performance—are thoroughly evaluated. Our team values code that not only works, but also reflects a high standard of quality. Therefore, reviewing this checklist before you accept each MR is of utmost importance.
 
 #### How to: User Story Points
 
 - In order for our team to estimate the overall effort of user stories, it is important you know what user story points are and how to assign them.
-- User story points are numerical, relative weights assigned to a user story based on an estimation on the amount of work, complexity, and time needed to complete the user story. 
+- User story points are numerical, relative weights assigned to a user story based on an estimation on the amount of work, complexity, and time needed to complete the user story.
 - There are many types of story point techniques, but our team uses the Fibonacci story point guide.
-    - The Fibonacci numbers are: 1, 2, 3, 5, 8, 13, 21, ... (the sum of the previous two numbers)
-    - This technique helps with assigning user stories weights that are not too close together (e.g. deciding whether a user story should be weighted at 6 or 7 story points is harder than deciding between 5 or 8 Fibonacci weights since there is a larger gap and forces the team to really analyze the user story.)
+  - The Fibonacci numbers are: 1, 2, 3, 5, 8, 13, 21, ... (the sum of the previous two numbers)
+  - This technique helps with assigning user stories weights that are not too close together (e.g. deciding whether a user story should be weighted at 6 or 7 story points is harder than deciding between 5 or 8 Fibonacci weights since there is a larger gap and forces the team to really analyze the user story.)
 
-#### Guidelines: 
+#### Guidelines:
 
 - Here are some guidelines you can follow when assigning Fibonacci story points:
-
-    - **Use completed user stories as practice:** Since these are already done, you already know the amount of effort it took to finish and therefore will give you some practice in gauging complexity for future story points. 
-    - **Ensure user stories are broken down and manageable:** Try not to overestimate when creating user stories before assigning story points to them so it can still be achievable for the sprint. 
-    - **Be clear with user story goals:** What absolutely needs to be achieved for the user story to be successfully implemented? 
-    - **Communicate with team members:** Ensure every team member agrees on the story point being assigned. If opinions differ, team members should try to converge. 
-    - **Adjust when necessary:** If the story point assigned seems like it doesn't reflect the work required to complete the user story anymore, recalibrate as a team on what story point best fits.
-    - **Consider your team's velocity:** Considering this metric when assigning story points will help with overestimating user story goals. 
+  - **Use completed user stories as practice:** Since these are already done, you already know the amount of effort it took to finish and therefore will give you some practice in gauging complexity for future story points.
+  - **Ensure user stories are broken down and manageable:** Try not to overestimate when creating user stories before assigning story points to them so it can still be achievable for the sprint.
+  - **Be clear with user story goals:** What absolutely needs to be achieved for the user story to be successfully implemented?
+  - **Communicate with team members:** Ensure every team member agrees on the story point being assigned. If opinions differ, team members should try to converge.
+  - **Adjust when necessary:** If the story point assigned seems like it doesn't reflect the work required to complete the user story anymore, recalibrate as a team on what story point best fits.
+  - **Consider your team's velocity:** Considering this metric when assigning story points will help with overestimating user story goals.
 
 ---
 
