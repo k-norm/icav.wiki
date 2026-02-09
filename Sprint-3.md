@@ -7,6 +7,7 @@ title: Sprint 3
 
 
 
+
 # Sprint 3
 
 ## Table of Contents
@@ -413,7 +414,7 @@ Meeting:
 
 **Wiki Contributions:**
 
-- [Developers Section](#developers-section-in-wiki-(10-points)) - Wrote about team Saffron's scrum meeting schedule, code standards, code review techniques, and how to effectively craft Fibonacci user story points.
+- [Developers Section](#agile-process) - Wrote about team Saffron's scrum meeting schedule, code standards, code review techniques, and how to effectively craft Fibonacci user story points.
 
 **Git Activity:**
 
