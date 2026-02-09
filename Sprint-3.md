@@ -3,13 +3,19 @@
 ## Table of Contents
 
 1. [Development](#development)
+   - [Due Date and Sorting](#due-date-and-sorting)
+   - [Database Schema and ER Diagram](#database-schema-and-er-diagram)
 2. [Technology Use](#technology-use)
+   - [CI Integration](#ci-integration)
 3. [Agile Process](#agile-process)
+   - [User Story Format](#user-story-format)
+   - [Meetings Documentation](#meetings-documentation)
+   - [Developers Section in Wiki](#developers-section-in-wiki) 
 4. [Individual Contributions](#individual-contributions)
 
 ## Development
 
-### Due Date and Sorting (15 points)
+### Due Date and Sorting
 
 Issues:
 
@@ -97,7 +103,7 @@ The attached video below showcases our app's ability to display and sort by due 
 
 ![Screen Recording 2026-02-09 at 5.52.28 PM.mp4](uploads/dc67c6f73dff3ae280c3d23a97826c6d/Screen_Recording_2026-02-09_at_5.52.28_PM.mp4){width="900" height="430"}
 
-### Database Schema and ER Diagram (10 points)
+### Database Schema and ER Diagram
 
 #### Data Dictionary:
 
@@ -148,7 +154,7 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 ## Agile Process
 
-### User Story Format (10 points)
+### User Story Format
 
 - Provide links to your 3 best-written user stories from this sprint
 - We will be looking for:
@@ -163,7 +169,7 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 3. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/4+
 4. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/2+
 
-### Meetings Documentation (10 points)
+### Meetings Documentation
 
 Summarize all meetings held during this sprint, including:
 
@@ -251,7 +257,7 @@ Meeting:
 - More detailed code reviews.
 - Give personal feedback on every review.
 
-### Developers Section in Wiki (10 points)
+### Developers Section in Wiki
 
 #### Scrum Meetings
 
