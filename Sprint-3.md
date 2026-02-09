@@ -145,6 +145,8 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 1. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
 2. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
+3. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/4+
+4. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/2+
 
 ### Meetings Documentation (10 points)
 
@@ -168,9 +170,7 @@ Summarize all meetings held during this sprint, including:
 
 **Sprint Retrospective Meeting, Thursday, February 5 @ 1-1:45 pm**
 
-**Notes:**
-
-**What went well:**
+**What Went Well:**
 
 Meetings:
 
@@ -182,15 +182,15 @@ Meetings:
 
 Pipeline:
 
-- linters worked
+- Linters worked
 - Frontend tests work
 - Fair work distribution
-- Because the pipelin auto runs linters, it was helpful to easily debug
-- Easy for proper indentation and simple syntax errors like that (nice QOL)
+- Because the pipeline auto runs linters, it was helpful to easily debug
+- Easy for proper indentation and simple syntax errors
 
 Unit Tests:
 
-- Frontend unit tests worked well as expected (4 of them)
+- Frontend unit tests worked well as expected
 - Unit test development work split was fair
 
 Documentation:
@@ -205,7 +205,7 @@ Pipeline:
 
 - Even if tests were failing, we could still merge
 - Add backend tests to work
-- Remote deploy automatically (implement) (add to backlog)
+- Remote deploy automatically
 
 User stories:
 
@@ -221,22 +221,20 @@ Meeting:
 
 **Implementing:**
 
-- unit test go with the developer for the code (for the PR)
-- break tasks down to smaller child tasks
-- 9pm Tuesday meetings
-  - Go over requirements
-- 9pm Monday meetings - semi optional
+- Unit test written by the same developer as feature
+- Break tasks down to smaller child tasks
+- 9 pm Tuesday meetings:
+  * Go over requirements
+- 9 pm Monday meetings, semi-optional:
   - Make sure submission is good
   - This week we are doing backlog refinement
-- Same time Thursday meetings
-  - Sprint retrospective, then current sprint stuff
-- FOLLOW BRANCH GUIDELINES (feature/whatever -\> see code standards page in wiki)
-- Tuesday 9pm meeting next week
-- Refer to code standards before naming stuff
-- Keep doing videos for checking MRs
-- Code Review Checklist for every MR
-- More detailed code review
-- Give personal feedback on every review
+- In-lecture Thursday meetings, same time as now:
+  - Sprint retrospective, then we'll go over the current sprint.
+- **Follow branch guidelines** (remember prefixes, e.g., feature/\*. See [Code Standards](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Standards) page.)
+- Keep doing videos for checking MRs.
+- Code Review checklist for every MR.
+- More detailed code reviews.
+- Give personal feedback on every review.
 
 ### Developers Section in Wiki (10 points)
 
@@ -339,6 +337,7 @@ Meeting:
 ### Chehak Chopra
 
 **Code Contributions:**
+
 - [MR!14](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/14) - Added Sorting By Due Date and Display and Select Due Date For Notes Feature
 - **Due Date and Sorting Feature (Backend):** Implemented `modifiedDate` field in Note entity, updated `NotesServiceImpl` to set modification timestamp on updates, and added auto-completion logic for past-due notes
   - [Note.java](backend/src/main/java/com/example/cis4900/spring/template/notes/models/Note.java) - Added `dueDate` and `modifiedDate` fields
@@ -347,6 +346,7 @@ Meeting:
   - [NotesServiceImplTest.java](backend/src/test/java/com/example/cis4900/spring/template/notes/NotesServiceImplTest.java) - Tests for auto-completion and timestamp handling
 
 **Wiki Contributions:**
+
 - [Developement](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3#development)
 - Updated Sprint 3 documentation with Due Date and Sorting implementation details
 - Added test case documentation to Sprint 3 wiki
