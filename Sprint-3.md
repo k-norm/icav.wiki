@@ -1,6 +1,7 @@
 ---
 title: Sprint 3
 ---
+
 # Sprint 3
 
 ## Table of Contents
@@ -108,18 +109,20 @@ Issues:
 | completed | Boolean | Whether the task has been marked complete | Default: false |
 | status | String (VARCHAR 20) | Current progress status of the task | Default: "not started". Values: "not started", "in progress", "done" |
 | due_date | Date | The date when the task is due | Nullable, format: YYYY-MM-DD |
+| modified_date | DateTime | Timestamp when the task was last modified | Nullable |
 
 #### ER Diagram:
-
+ 
 ```mermaid
 erDiagram
     NOTE {
         int id PK
         varchar text
+        date due_date
+        varchar status
         datetime created_date
         boolean completed
-        varchar status
-        date due_date
+        datetime modified_date
     }
 ```
 
@@ -128,9 +131,10 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 #### Design Decisions:
 
 1. **Single table design** - The application stores only TODO items, so one note table is sufficient without additional entities or relationships.
-2. **Date types** - created_date uses DateTime to capture the exact creation timestamp, while due_date uses Date since task deadlines typically only need day-level precision.
+2. **Date types** - `created_date` and `modified_date` use DateTime to capture exact timestamps, while `due_date` uses Date since task deadlines typically only need day-level precision.
 3. **Status as string vs boolean** - We have both a status field (with three states) and a completed boolean. The status field provides more granular tracking ("not started" → "in progress" → "done"), while completed offers quick boolean checks. Teams may choose to consolidate these in future iterations.
 4. **Nullable due_date** - Tasks don't always have deadlines, so due_date allows NULL values.
+5. **Modified tracking** - `modified_date` allows tracking when tasks are updated, useful for sorting by recent activity or syncing with external data sources.
 
 ## Technology Use
 
