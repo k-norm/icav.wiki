@@ -147,6 +147,8 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 </details>
 
+---
+
 ## Technology Use
 
 <details>
@@ -161,6 +163,8 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
   - Ingester
 
 </details>
+
+---
 
 ## Agile Process
 
@@ -284,8 +288,6 @@ Meeting:
 | Discuss upcoming sprint | Tuesdays, 9pm | Online | Delegate tasks, update sprint board |
 | Sprint | Thursdays, 1pm | In-person, MAC 149 | Team progress check-in, recalibrate any tasks if necessary |
 
-## 
-
 #### Developer Docs:
 
 - Below you can find links that redirect you to the appropriate team's documentation for conforming to the team's sprint expectations:
@@ -317,6 +319,8 @@ Meeting:
   - **Consider your team's velocity:** Considering this metric when assigning story points will help with overestimating user story goals.
 
 </details>
+
+---
 
 ## Individual Contributions
 
