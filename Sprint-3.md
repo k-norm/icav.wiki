@@ -318,7 +318,10 @@ Meeting:
 
 **Wiki Contributions:**
 
-- [Sprint 3 - Database Schema and ER Diagram](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3#database-schema-and-er-diagram) - Created Data Dictionary, Create ER Diagram with Mermaid, Write Design Decisions
+- [Sprint 3 - Database Schema and ER Diagram](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3#database-schema-and-er-diagram) - Create Data Dictionary, Create ER Diagram with Mermaid, Write Design Decisions
+  - [Added Database Schema and ER Diagram](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3/diff?version_id=1a2f2b1189648fd4ff072c1abe926883dcee3077)
+  - [Updated Data Dictionary and ER Diagram](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3/diff?version_id=900879108e8a051d266552688c9a1ade3b378b4a)
+  - [Updated Data Dictionary and ER Diagram](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3/diff?version_id=6603732379bb31f0caeb0806db37543e578ef2c7)
 
 **Git Activity:**
 
