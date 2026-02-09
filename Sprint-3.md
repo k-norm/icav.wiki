@@ -2,6 +2,7 @@
 title: Sprint 3
 ---
 
+
 # Sprint 3
 
 ## Table of Contents
@@ -270,9 +271,7 @@ Meeting:
 - In order for our team to estimate the overall effort of user stories, it is important you know what user story points are and how to assign them.
 - User story points are numerical, relative weights asigned to a user story based on an estimation on the amount of work, complexity, and time needed to complete the user story. 
 - There are many types of story point techniques, but our team uses the Fibonacci story point guide.
-
     - The Fibonnaci numbers are: 1, 2, 3, 5, 8, 13, 21, ... (the sum of the previous two numbers)
-
     - This technique helps with assigning user stories weights that are not too close together (e.g. deciding whether a user story should be weighted at 6 or 7 story points is harder than deciding between 5 or 8 Fibonnaci weights since there is a larger gap and forces the team to really analyze the user story.)
 
 #### Guidelines: 
