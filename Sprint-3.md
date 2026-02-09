@@ -144,7 +144,7 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 ## Technology Use
 
-### CI Integration (20)
+### CI Integration
 
 - Link to relevant issue tickets and CI pipeline configuration.
 - Include a link to the CI output showing test coverage during CI runs.
@@ -314,11 +314,11 @@ Meeting:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Sprint 3 - Database Schema and ER Diagram](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3#database-schema-and-er-diagram) - Created Data Dictionary, Create ER Diagram with Mermaid, Write Design Decisions
 
 **Git Activity:**
 
