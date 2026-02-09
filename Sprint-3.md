@@ -206,7 +206,8 @@ Summarize all meetings held during this sprint, including:
   * Due date and sorting & unit tests for CI pipeline - Chehak and Iliyan
   * Developers section - Caitlin
 
-#### Sprint Retrospective Meeting, Thursday, February 5 @ 1-1:45 pm
+#### Thursday, February 5 @ 1-1:45 pm
+##### Sprint Retrospective
 
 **What Went Well:**
 
@@ -274,7 +275,8 @@ Meeting:
 - More detailed code reviews.
 - Give personal feedback on every review.
 
-#### Backlog Refinement & Submission Review, Monday, February 9
+#### Monday, February 9 @ 9 pm
+##### Backlog Refinement & Submission Review
 
 ### Developers Section in Wiki
 
