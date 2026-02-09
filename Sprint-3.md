@@ -14,9 +14,10 @@ title: Sprint 3
 
 ### Due Date and Sorting (15 points)
 
-Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
+Issues: 
 
-Issue: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
 
 #### Implementation Details - [MR!14](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/14)
 
