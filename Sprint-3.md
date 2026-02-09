@@ -3,6 +3,7 @@ title: Sprint 3
 ---
 
 
+
 # Sprint 3
 
 ## Table of Contents
@@ -283,7 +284,7 @@ Meeting:
     - **Be clear with user story goals:** What absolutely needs to be achieved for the user story to be successfully implemented? 
     - **Commmunicate with team members:** Ensure every team member agrees on the story point being assigned. If opinions differ, team members should try to converge. 
     - **Adjust when necessary:** If the story point assigned seems like it doesn't reflect the work required to complete the user story anymore, recaliberate as a team on what story point best fits.
-    -**Consider your team's velocity:** Considering this metric when assigning story points will help with overestimating user story goals. 
+    - **Consider your team's velocity:** Considering this metric when assigning story points will help with overestimating user story goals. 
 
 ---
 
