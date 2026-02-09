@@ -196,7 +196,7 @@ Summarize all meetings held during this sprint, including:
 
 [Sprint 3 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2250)
 
-**Tuesday, February 3 @ 9-9:30 pm**
+#### Tuesday, February 3 @ 9-9:30 pm
 
 * Reviewed Sprint 3 requirements and documentation.
 * Tentatively assigned tasks:
@@ -206,7 +206,7 @@ Summarize all meetings held during this sprint, including:
   * Due date and sorting & unit tests for CI pipeline - Chehak and Iliyan
   * Developers section - Caitlin
 
-**Sprint Retrospective Meeting, Thursday, February 5 @ 1-1:45 pm**
+#### Sprint Retrospective Meeting, Thursday, February 5 @ 1-1:45 pm
 
 **What Went Well:**
 
@@ -245,7 +245,7 @@ Pipeline:
 - Add backend tests to work
 - Remote deploy automatically
 
-User stories:
+User Stories:
 
 - Better UI
 
@@ -273,6 +273,8 @@ Meeting:
 - Code Review checklist for every MR.
 - More detailed code reviews.
 - Give personal feedback on every review.
+
+#### Backlog Refinement & Submission Review, Monday, February 9
 
 ### Developers Section in Wiki
 
