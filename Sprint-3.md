@@ -1,5 +1,3 @@
-
-
 # Sprint 3
 
 ## Table of Contents
@@ -95,6 +93,10 @@ Issues:
   - Verify new notes can be created with optional due dates
   - Test form submission with and without due date
 
+The video below shows three tasks with due dates and demonstrates the ability to sort by due dates.
+
+![Screen Recording 2026-02-09 at 5.52.28 PM.mp4](uploads/dc67c6f73dff3ae280c3d23a97826c6d/Screen_Recording_2026-02-09_at_5.52.28_PM.mp4){width=900 height=430}
+
 ### Database Schema and ER Diagram (10 points)
 
 #### Data Dictionary:
@@ -110,7 +112,7 @@ Issues:
 | modified_date | DateTime | Timestamp when the task was last modified | Nullable |
 
 #### ER Diagram:
- 
+
 ```mermaid
 erDiagram
     NOTE {
@@ -378,7 +380,7 @@ Meeting:
 
 **Wiki Contributions:**
 
-- Sprint 3 - Created the wiki page and issues board for this sprint. Added two user stories to the issues board with definitions of done and acceptance criteria. Added meeting notes from meeting on Tuesday.
+- Sprint 3 - Created the wiki page and issues board for this sprint. Added two user stories to the issues board with definitions of done and acceptance criteria. Added meeting notes from meeting on Tuesday. Added child tasks for implemented user stories. Added video of due date feature.
 
 **Git Activity:**
 
