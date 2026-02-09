@@ -93,9 +93,9 @@ Issues:
   - Verify new notes can be created with optional due dates
   - Test form submission with and without due date
 
-The video below shows three tasks with due dates and demonstrates the ability to sort by due dates.
+The attached video below showcases our app's ability to display and sort by due dates.
 
-![Screen Recording 2026-02-09 at 5.52.28 PM.mp4](uploads/dc67c6f73dff3ae280c3d23a97826c6d/Screen_Recording_2026-02-09_at_5.52.28_PM.mp4){width=900 height=430}
+![Screen Recording 2026-02-09 at 5.52.28 PM.mp4](uploads/dc67c6f73dff3ae280c3d23a97826c6d/Screen_Recording_2026-02-09_at_5.52.28_PM.mp4){width="900" height="430"}
 
 ### Database Schema and ER Diagram (10 points)
 
