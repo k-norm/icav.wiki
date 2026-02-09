@@ -15,6 +15,9 @@
 
 ## Development
 
+<details>
+<summary>Click to expand</summary>
+
 ### Due Date and Sorting
 
 Issues:
@@ -142,7 +145,12 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 4. **Nullable due_date** - Tasks don't always have deadlines, so due_date allows NULL values.
 5. **Modified tracking** - `modified_date` allows tracking when tasks are updated, useful for sorting by recent activity or syncing with external data sources.
 
+</details>
+
 ## Technology Use
+
+<details>
+<summary>Click to expand</summary>
 
 ### CI Integration
 
@@ -152,7 +160,12 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
   - Backend
   - Ingester
 
+</details>
+
 ## Agile Process
+
+<details>
+<summary>Click to expand</summary>
 
 ### User Story Format
 
@@ -303,7 +316,7 @@ Meeting:
   - **Adjust when necessary:** If the story point assigned seems like it doesn't reflect the work required to complete the user story anymore, recalibrate as a team on what story point best fits.
   - **Consider your team's velocity:** Considering this metric when assigning story points will help with overestimating user story goals.
 
----
+</details>
 
 ## Individual Contributions
 
