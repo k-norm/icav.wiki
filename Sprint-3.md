@@ -169,13 +169,11 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 ### CI Integration
 
-- Link to relevant issue ticket: yatdl#49
-- [CI pipeline configuration](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/development/.gitlab-ci.yml?ref_type=heads)
-- Link to the CI output showing test coverage during CI runs:
-  - [Frontend](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/jobs/347599)
-  - ![Screenshot_2026-02-09_at_8.16.10_PM](uploads/f354fa717b64bb6ebf69a7144b8294f3/Screenshot_2026-02-09_at_8.16.10_PM.png){width=823 height=600}
-  - [Backend](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/jobs/347600)
-  - ![Screenshot_2026-02-09_at_8.16.37_PM](uploads/bafd6cdecb44984a065d58d0b5bea986/Screenshot_2026-02-09_at_8.16.37_PM.png){width=832 height=600}
+- Link to relevant issue tickets and CI pipeline configuration.
+- Include a link to the CI output showing test coverage during CI runs.
+  - Frontend
+  - Backend
+  - Ingester
 
 </details>
 
@@ -188,13 +186,24 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 ### User Story Format
 
-- Provide links to your 3 best-written user stories from this sprint
-- We will be looking for:
-  - definitions of done
-  - acceptance criteria
-  - assigned story points
-  - correct user story format
-    - _As a , I want to , so that ._
+- Below is the list of our 3 best written user stories from this sprint:
+
+1. Display Due date for Tasks
+  - Definition of done :
+    - Due date is displayed below the name of the task and next to Created date and modified date.
+    - Due dates are formatted as YYYY-MM-DD.
+    - Due date is sorted in the database.
+    - Backend returns API responses for due date.
+    - Unit tests pass for both frontend and backend.
+
+  - Acceptance Criteria :
+    - Given a task has a due date, when i view the task list, I can clearly see due date next to our created or modified date below the task name.
+    - Given if I view multiple tasks, each with a different due date, then I can clearly see every due date is different and displayed correctly.
+  
+  - Assigned story point: 3
+
+  - Correct user story format:
+    - As a user, I want to see the due date displayed for each task in the list, so that I can track deadlines in the todo list without looking at database.
 
 1. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
 2. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
@@ -394,7 +403,7 @@ Meeting:
 
 **Wiki Contributions:**
 
-- [Sprint3](sprint-3) - Hosted and ran the sprint retrospective meeting. Adjusted the wiki as per the meetings notes. Organized and assigned tasks. Backlog management.
+- [WikiPage](url) - Description
 
 **Git Activity:**
 
