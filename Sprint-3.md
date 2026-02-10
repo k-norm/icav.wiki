@@ -18,6 +18,8 @@
 <details>
 <summary>Click to expand</summary>
 
+Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
+
 ### Due Date and Sorting
 
 Issues:
@@ -174,12 +176,12 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 - Link to the CI output showing test coverage during CI runs:
   - [Frontend](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/jobs/347599)
 
-![Screenshot_2026-02-09_at_8.16.10_PM](uploads/f354fa717b64bb6ebf69a7144b8294f3/Screenshot_2026-02-09_at_8.16.10_PM.png){width="823" height="600"}
+    ![Screenshot_2026-02-09_at_8.16.10_PM](uploads/f354fa717b64bb6ebf69a7144b8294f3/Screenshot_2026-02-09_at_8.16.10_PM.png){width="823" height="600"}
   - [Backend](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/jobs/347600)
 
-![Screenshot_2026-02-09_at_8.16.37_PM](uploads/bafd6cdecb44984a065d58d0b5bea986/Screenshot_2026-02-09_at_8.16.37_PM.png){width="832" height="600"}
+    ![Screenshot_2026-02-09_at_8.16.37_PM](uploads/bafd6cdecb44984a065d58d0b5bea986/Screenshot_2026-02-09_at_8.16.37_PM.png){width="832" height="600"}
   - In the screenshot below we can see that all the tests have been passed and once you open the jobs we can see the test descriptions as well especially in case of front end. If any of these tests failed the merge would be blocked as well. ![image.png](uploads/a71114dad50bcc4d6f96fbcea7515fa0/image.png){width="900" height="502"}
-  - 
+
 </details>
 
 ---
@@ -193,59 +195,20 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 - Below is the list of our 3 best written user stories from this sprint:
 
-1. Display Due date for Tasks in todo list
-  - Definition of done :
-    - Due date is displayed below the name of the task and next to Created date and modified date.
-    - Due dates are displayed and formatted in YYYY-MM-DD format
-    - Due date is sorted in the database.
-    - Backend returns API responses for due date.
-    - Unit tests pass for both frontend and backend.
+1. Display Due date for Tasks
 
-  - Acceptance Criteria :
-    - Given a task has a due date, when i view the task list, I can clearly see due date next to our created or modified date below the task name.
-    - Given if I view multiple tasks, each with a different due date, then I can clearly see every due date is different and displayed correctly.
-  
-  - Assigned story point: 2
-
-  - Correct user story format:
-    - As a user, I want to see the due date displayed for each task in the list, so that I can track deadlines in the todo list without looking at database.
-
-2. Sort tasks by Due date
-  - Definition of done :
-    - Features or controls for sorting is availabe in the UI above the list of tasks.
-    - Sorting can be done by due date both in ascending order and descending order.
-    - Sorting mantains task status and edit functionality.
-    - Works well with all task status "Done", "In-Progress", "Not Started".
-
-  - Acceptance Criteria :
-    - Given I select "Sort by due date in ascending order ", then tasks are shown in list where closest deadlines appears at top (first).
-    - Given I select "Sort by due date in descending order ", then tasks are shown in list where closest deadlines appears at very bottom (last).
-  
-  - Assigned story point: 3
-
-  - Correct user story format:
-    - As a user, I want to sort the tasks by due date, so that I can arrange and organize a proper schedule for my tasks.
-
-3. Modify due date and text 
-  - Definition of done :
-    - "Edit date" and "Edit text" buttons are available for each task.
-    - Dates can be selected from calender interface.
-    - Changes appear immediately and can be seen on todo list without refreshing.
-    - Modifies date and text when save button is clicked .
-    - Works well with all task status "Done", "In-Progress", "Not Started".
-    - If a due date is changed to a past date, it automatically changes corresponding task status to done.
-
-  - Acceptance Criteria :
-    - Given I click "Edit date" button on a task, I can select a new due date.
-    - Given I press "Edit text" button on a task, I can modify task title/description.
-    - Given I press "Save", the changed text and dates will be saved and displayed correctly.
-    - Given I click "Cancel", it cancels the modification.
-    - Given I change due date to past date, status for that particular task is set to "done".
-  
-  - Assigned story point: 5
-
-  - Correct user story format:
-    - As a user, I want to modify due dates and text for each task through UI, so that I can update the context of task and deadlines when plans change.
+- Definition of done :
+  - Due date is displayed below the name of the task and next to Created date and modified date.
+  - Due dates are formatted as YYYY-MM-DD.
+  - Due date is sorted in the database.
+  - Backend returns API responses for due date.
+  - Unit tests pass for both frontend and backend.
+- Acceptance Criteria :
+  - Given a task has a due date, when i view the task list, I can clearly see due date next to our created or modified date below the task name.
+  - Given if I view multiple tasks, each with a different due date, then I can clearly see every due date is different and displayed correctly.
+- Assigned story point: 3
+- Correct user story format:
+  - As a user, I want to see the due date displayed for each task in the list, so that I can track deadlines in the todo list without looking at database.
 
 1. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
 2. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
@@ -299,13 +262,9 @@ Unit Tests:
 - Frontend unit tests worked well as expected
 - Unit test development work split was fair
 
-Documentation:
+Documentation: Very well done, well thought out in terms of formatting.
 
-- Very well done, well thought out in terms of formatting
-
-**Improve:**
-
-- Add specific due dates to issues
+**Improve:** Add specific due dates to issues!
 
 Pipeline:
 
@@ -313,17 +272,7 @@ Pipeline:
 - Add backend tests to work
 - Remote deploy automatically
 
-User Stories:
-
-- Better UI
-
-Unit Tests:
-
-- Getting the backend tests implemented through pipeline
-
-Meeting:
-
-- Consistent times for meetings
+User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipelineMeeting: Ensuring we have consistent times for meetings
 
 **Implementing:**
 
@@ -342,9 +291,13 @@ Meeting:
 - More detailed code reviews.
 - Give personal feedback on every review.
 
-#### Monday, February 9 @ 9 pm
+#### Monday, February 9 @ 9-9:15 pm
 
 ##### Backlog Refinement & Submission Review
+
+- Briefly reviewed items in backlog and fleshed out some existing user stories
+- Updated tags and statuses to reflect current state
+- Link to [Sprint 3 issues board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2250)
 
 ### Developers Section in Wiki
 
@@ -445,7 +398,7 @@ Meeting:
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Sprint3](sprint-3) - Hosted and ran the sprint retrospective meeting. Adjusted the wiki as per the meetings notes. Organized and assigned tasks. Backlog management.
 
 **Git Activity:**
 
@@ -458,11 +411,11 @@ Meeting:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- yatdl!16 - Display coverage in terminal for CI pipeline (Tech Task)
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [CI Integration](#ci-integration) - Added evidence and relevant links
 
 **Git Activity:**
 
