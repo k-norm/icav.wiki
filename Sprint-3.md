@@ -43,7 +43,7 @@ Issues:
 
 - Added `due_date` (DATE) column to track task deadlines
 - Added `modified_date` (DATETIME) column to track when notes are updated
-- [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/database/scripts/setup.sql) - Schema with `due_date` and `modified_date`
+- [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/database/scripts/setup.sql?ref_type=heads) - Schema with `due_date` and `modified_date`
 
 ##### Backend Layer
 
@@ -67,21 +67,21 @@ Issues:
     return notes;
   }
   ```
-- **Unit Tests:** [NotesServiceImplTest.java](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/backend/src/test/java/com/example/cis4900/spring/template/notes/NotesServiceImplTest.java)
+- **Unit Tests:** [NotesServiceImplTest.java](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/backend/src/test/java/com/example/cis4900/spring/template/notes/NotesServiceImplTest.java?ref_type=heads)
 
 ##### Frontend Layer
 
 - **Type Definition:** Added `dueDate?: string` and `modifiedDate?: string` to Note interface
-  - [src/types/Note.ts](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/types/Note.ts)
+  - [src/types/Note.ts](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/types/Note.ts?ref_type=heads)
 - **UI Components:** Display due date, allow add/edit with Save/Cancel buttons, show modified date
-  - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx)
+  - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx?ref_type=heads)
 - **Sorting:** Sort by due date (ascending/descending) or created date, tasks without due dates go to bottom/top
-  - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx)
+  - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx?ref_type=heads)
 - **Date Helpers:** Parse date-only strings (YYYY-MM-DD) and format for display
-  - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx)
+  - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx?ref_type=heads)
 - **Styling:** CSS for edit/save/cancel buttons and date input
-  - [NoteList.css](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.css)
-- **Unit Tests:** [DateDisplay.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/DateDisplay.test.tsx), [AddNote.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/AddNote.test.tsx)
+  - [NoteList.css](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.css?ref_type=heads)
+- **Unit Tests:** [src/**tests**/NoteList.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/NoteList.test.tsx?ref_type=heads), [DateDisplay.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/DateDisplay.test.tsx?ref_type=heads), [AddNote.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/AddNote.test.tsx?ref_type=heads)
 
 #### Test Cases
 
@@ -262,9 +262,7 @@ Pipeline:
 - Add backend tests to work
 - Remote deploy automatically
 
-User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipeline
-
-Meeting: Ensuring we have consistent times for meetings
+User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipelineMeeting: Ensuring we have consistent times for meetings
 
 **Implementing:**
 
@@ -369,12 +367,11 @@ Meeting: Ensuring we have consistent times for meetings
 
 **Code Contributions:**
 
-- N/A
+- [MR](url) - Description
 
 **Wiki Contributions:**
 
-- [User story - Modification of due date and text](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3/diff?version_id=d6189ea58b75dc0a04fadd1ca61b04ba0ce6e48c) - I created and linked a new user story issue for modifying due dates and text into the Agile Process section
-- Reviewed the entire wiki as a big picture to make sure it follows proper formatting and there are no errors.
+- [WikiPage](url) - Description
 
 **Git Activity:**
 
@@ -387,7 +384,7 @@ Meeting: Ensuring we have consistent times for meetings
 
 **Code Contributions:**
 
-- N/A
+- [MR](url) - Description
 
 **Wiki Contributions:**
 
@@ -421,7 +418,7 @@ Meeting: Ensuring we have consistent times for meetings
 
 **Code Contributions:**
 
-- N/A
+- [MR](url) - Description
 
 **Wiki Contributions:**
 
@@ -440,10 +437,10 @@ Meeting: Ensuring we have consistent times for meetings
 
 - [MR!14](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/14) - Added Sorting By Due Date and Display and Select Due Date For Notes Feature
 - **Due Date and Sorting Feature (Backend):** Implemented `modifiedDate` field in Note entity, updated `NotesServiceImpl` to set modification timestamp on updates, and added auto-completion logic for past-due notes
-  - `Note.java` - Added `dueDate` and `modifiedDate` fields
-  - `NotesServiceImpl.java` - Auto-mark past-due notes as completed
+  - [Note.java](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/backend/src/main/java/com/example/cis4900/spring/template/notes/models/Note.java?ref_type=heads) - Added `dueDate` and `modifiedDate` fields
+  - [NotesServiceImpl.java](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/backend/src/main/java/com/example/cis4900/spring/template/notes/NotesServiceImpl.java?ref_type=heads) - Auto-mark past-due notes as completed
 - **Backend Unit Tests:** Created comprehensive tests for due date functionality
-  - `NotesServiceImplTest.java` - Tests for auto-completion and timestamp handling
+  - [NotesServiceImplTest.java](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/backend/src/test/java/com/example/cis4900/spring/template/notes/NotesServiceImplTest.java?ref_type=heads) - Tests for auto-completion and timestamp handling
 
 **Wiki Contributions:**
 
@@ -462,7 +459,7 @@ Meeting: Ensuring we have consistent times for meetings
 
 **Code Contributions:**
 
-- N/A
+- [MR](url) - Description
 
 **Wiki Contributions:**
 
