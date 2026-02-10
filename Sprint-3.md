@@ -10,7 +10,7 @@
 3. [Agile Process](#agile-process)
    - [User Story Format](#user-story-format)
    - [Meetings Documentation](#meetings-documentation)
-   - [Developers Section in Wiki](#developers-section-in-wiki) 
+   - [Developers Section in Wiki](#developers-section-in-wiki)
 4. [Individual Contributions](#individual-contributions)
 
 ## Development
@@ -102,6 +102,18 @@ Issues:
   - Verify new notes can be created with optional due dates
   - Test form submission with and without due date
 
+The video below shows the functionality of adding a note and setting a due date for it as well.
+
+![Screen Recording 2026-02-09 at 7.11.53 PM.mov](uploads/5d8f7b045d13cc00e0e4a755981812eb/Screen_Recording_2026-02-09_at_7.11.53_PM.mov)
+
+The attached video shows the modify date and text feature. I can change the original date and the text for the note. If I change the date to a passed date, it automatically changes status to done.
+
+![Screen Recording 2026-02-09 at 7.45.02 PM.mov](uploads/d60a4d6b83b6ec5f7cdb676b608b16c8/Screen_Recording_2026-02-09_at_7.45.02_PM.mov)
+
+The attached video shows the sort by feature where user can sort it in ascending and descending order or can be filtered by created date.
+
+![Screen Recording 2026-02-09 at 7.53.28 PM.mov](uploads/62ddaf040411e48eccb85fa983cf814e/Screen_Recording_2026-02-09_at_7.53.28_PM.mov)
+
 The attached video below showcases our app's ability to display and sort by due dates.
 
 ![Screen Recording 2026-02-09 at 5.52.28 PM.mp4](uploads/dc67c6f73dff3ae280c3d23a97826c6d/Screen_Recording_2026-02-09_at_5.52.28_PM.mp4){width="900" height="430"}
@@ -119,6 +131,7 @@ The attached video below showcases our app's ability to display and sort by due 
 | status | String (VARCHAR 20) | Current progress status of the task | Default: "not started". Values: "not started", "in progress", "done" |
 | due_date | Date | The date when the task is due | Nullable, format: YYYY-MM-DD |
 | modified_date | DateTime | Timestamp when the task was last modified | Nullable |
+
 
 #### ER Diagram:
 
@@ -207,6 +220,7 @@ Summarize all meetings held during this sprint, including:
   * Developers section - Caitlin
 
 #### Thursday, February 5 @ 1-1:45 pm
+
 ##### Sprint Retrospective
 
 **What Went Well:**
@@ -276,6 +290,7 @@ Meeting:
 - Give personal feedback on every review.
 
 #### Monday, February 9 @ 9 pm
+
 ##### Backlog Refinement & Submission Review
 
 ### Developers Section in Wiki
@@ -291,6 +306,7 @@ Meeting:
 | Sprint submission | Mondays, 9pm | Online | Finalize sprint deliverables before submission |
 | Discuss upcoming sprint | Tuesdays, 9pm | Online | Delegate tasks, update sprint board |
 | Sprint | Thursdays, 1pm | In-person, MAC 149 | Team progress check-in, recalibrate any tasks if necessary |
+
 
 #### Developer Docs:
 
@@ -376,7 +392,7 @@ Meeting:
 
 **Wiki Contributions:**
 
-- [Sprint3](sprint-3) - Hosted and ran the sprint retrospective meeting. Adjusted the wiki as per the meetings notes. Organized and assigned tasks. Backlog management.
+- [WikiPage](url) - Description
 
 **Git Activity:**
 
