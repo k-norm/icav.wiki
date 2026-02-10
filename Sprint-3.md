@@ -81,7 +81,7 @@ Issues:
   - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx?ref_type=heads)
 - **Styling:** CSS for edit/save/cancel buttons and date input
   - [NoteList.css](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.css?ref_type=heads)
-- **Unit Tests:** [src/**tests**/NoteList.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/NoteList.test.tsx?ref_type=heads), [DateDisplay.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/DateDisplay.test.tsx?ref_type=heads), [AddNote.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/AddNote.test.tsx?ref_type=heads)
+- **Unit Tests:** [NoteList.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/NoteList.test.tsx?ref_type=heads), [DateDisplay.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/DateDisplay.test.tsx?ref_type=heads), [AddNote.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/AddNote.test.tsx?ref_type=heads)
 
 #### Test Cases
 
@@ -295,7 +295,6 @@ Meeting: Ensuring we have consistent times for meetings.
 
 #### Scrum Meetings
 
-- Here you can take a look at the sprint meetings our team has each week.
 - 3 meetings: three each week aim to help the team efficiently and effectively complete each sprint.
 - Please note that online meeting times may be adjusted if needed. Any changes will be shared in the team’s Discord channel.
 
@@ -308,15 +307,15 @@ Meeting: Ensuring we have consistent times for meetings.
 
 #### Developer Docs:
 
-- Below you can find links that redirect you to the appropriate team's documentation for conforming to the team's sprint expectations:
+- Below you can find links that redirect you to the appropriate documentation for conforming to the team's sprint expectations:
 
 [Code Standards](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/mint/-/wikis/Code-Standards)
 
-- The Code Standards section contains everything you need to contribute effectively to the team’s repository. It provides a well-organized overview of our coding conventions, Git practices (such as branching and merge requests), project build instructions, linter usage, and more. As a new developer, we strongly encourage you to review this section and refer back to it whenever needed.
+- The Code Standards section contains everything you need to contribute effectively to the team’s repository. It provides a well-organized overview of our coding conventions, Git practices (such as branching and merge requests), project build instructions, linter usage, etc.
 
 [Code Review](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Review)
 
-- The Code Review section provides guidance on how to effectively review a merge request. It includes a checklist to help ensure that the code aligns with the team’s coding standards. Its structure is designed to ensure that key aspects of the code—such as conventions, functionality, documentation, testing, security, and performance—are thoroughly evaluated. Our team values code that not only works, but also reflects a high standard of quality. Therefore, reviewing this checklist before you accept each MR is of utmost importance.
+- The Code Review section provides guidance on how to effectively review a merge request. It includes a checklist to help ensure that the code aligns with the team’s coding standards. Its structure is designed to ensure that key aspects of the code—such as conventions, functionality, documentation, testing, security, and performance—are thoroughly evaluated.
 
 #### How to: User Story Points
 
@@ -333,8 +332,6 @@ Meeting: Ensuring we have consistent times for meetings.
   - **Ensure user stories are broken down and manageable:** Try not to overestimate when creating user stories before assigning story points to them so it can still be achievable for the sprint.
   - **Be clear with user story goals:** What absolutely needs to be achieved for the user story to be successfully implemented?
   - **Communicate with team members:** Ensure every team member agrees on the story point being assigned. If opinions differ, team members should try to converge.
-  - **Adjust when necessary:** If the story point assigned seems like it doesn't reflect the work required to complete the user story anymore, recalibrate as a team on what story point best fits.
-  - **Consider your team's velocity:** Considering this metric when assigning story points will help with overestimating user story goals.
 
 </details>
 
