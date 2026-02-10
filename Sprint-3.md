@@ -201,8 +201,9 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 1. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
 2. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
-3. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/4+
-4. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/2+
+3. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/55+
+4. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/4+
+5. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/2+
 
 ### Meetings Documentation
 
