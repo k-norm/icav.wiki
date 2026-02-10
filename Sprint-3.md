@@ -195,20 +195,53 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 
 - Below is the list of our 3 best written user stories from this sprint:
 
-1. Display Due date for Tasks
+1. Display Due date for Tasks in todo list
 
 - Definition of done :
   - Due date is displayed below the name of the task and next to Created date and modified date.
-  - Due dates are formatted as YYYY-MM-DD.
+  - Due dates are displayed and formatted in YYYY-MM-DD format
   - Due date is sorted in the database.
   - Backend returns API responses for due date.
   - Unit tests pass for both frontend and backend.
 - Acceptance Criteria :
   - Given a task has a due date, when i view the task list, I can clearly see due date next to our created or modified date below the task name.
   - Given if I view multiple tasks, each with a different due date, then I can clearly see every due date is different and displayed correctly.
-- Assigned story point: 3
+- Assigned story point: 2
 - Correct user story format:
   - As a user, I want to see the due date displayed for each task in the list, so that I can track deadlines in the todo list without looking at database.
+
+2. Sort tasks by Due date
+
+- Definition of done :
+  - Features or controls for sorting is availabe in the UI above the list of tasks.
+  - Sorting can be done by due date both in ascending order and descending order.
+  - Sorting mantains task status and edit functionality.
+  - Works well with all task status "Done", "In-Progress", "Not Started".
+- Acceptance Criteria :
+  - Given I select "Sort by due date in ascending order ", then tasks are shown in list where closest deadlines appears at top (first).
+  - Given I select "Sort by due date in descending order ", then tasks are shown in list where closest deadlines appears at very bottom (last).
+- Assigned story point: 3
+- Correct user story format:
+  - As a user, I want to sort the tasks by due date, so that I can arrange and organize a proper schedule for my tasks.
+
+3. Modify due date and text
+
+- Definition of done :
+  - "Edit date" and "Edit text" buttons are available for each task.
+  - Dates can be selected from calender interface.
+  - Changes appear immediately and can be seen on todo list without refreshing.
+  - Modifies date and text when save button is clicked .
+  - Works well with all task status "Done", "In-Progress", "Not Started".
+  - If a due date is changed to a past date, it automatically changes corresponding task status to done.
+- Acceptance Criteria :
+  - Given I click "Edit date" button on a task, I can select a new due date.
+  - Given I press "Edit text" button on a task, I can modify task title/description.
+  - Given I press "Save", the changed text and dates will be saved and displayed correctly.
+  - Given I click "Cancel", it cancels the modification.
+  - Given I change due date to past date, status for that particular task is set to "done".
+- Assigned story point: 5
+- Correct user story format:
+  - As a user, I want to modify due dates and text for each task through UI, so that I can update the context of task and deadlines when plans change.
 
 1. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/39+
 2. https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/issues/40+
