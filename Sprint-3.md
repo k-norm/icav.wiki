@@ -262,13 +262,9 @@ Unit Tests:
 - Frontend unit tests worked well as expected
 - Unit test development work split was fair
 
-Documentation:
+Documentation: Very well done, well thought out in terms of formatting.
 
-- Very well done, well thought out in terms of formatting
-
-**Improve:**
-
-- Add specific due dates to issues
+**Improve:** Add specific due dates to issues!
 
 Pipeline:
 
@@ -276,17 +272,7 @@ Pipeline:
 - Add backend tests to work
 - Remote deploy automatically
 
-User Stories:
-
-- Better UI
-
-Unit Tests:
-
-- Getting the backend tests implemented through pipeline
-
-Meeting:
-
-- Consistent times for meetings
+User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipelineMeeting: Ensuring we have consistent times for meetings
 
 **Implementing:**
 
@@ -310,7 +296,7 @@ Meeting:
 ##### Backlog Refinement & Submission Review
 
 - Briefly reviewed items in backlog and fleshed out some existing user stories
-- Updated tags and statues to reflect current state
+- Updated tags and statuses to reflect current state
 - Link to [Sprint 3 issues board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2250)
 
 ### Developers Section in Wiki
