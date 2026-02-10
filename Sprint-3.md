@@ -48,9 +48,7 @@ Issues:
 ##### Backend Layer
 
 - **Note Entity:** Added `dueDate` (LocalDate) and `modifiedDate` (Instant) fields
-  - [Note.java](backend/src/main/java/com/example/cis4900/spring/template/notes/models/Note.java#L24-L31)
 - **Service Logic:** Auto-mark past-due notes as completed when fetching all notes
-  - [NotesServiceImpl.java](backend/src/main/java/com/example/cis4900/spring/template/notes/NotesServiceImpl.java#L34-L49)
 
   ```java
   @Override
@@ -263,9 +261,7 @@ Pipeline:
 - Add backend tests to work
 - Remote deploy automatically
 
-User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipeline
-
-Meeting: Ensuring we have consistent times for meetings
+User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipelineMeeting: Ensuring we have consistent times for meetings
 
 **Implementing:**
 
