@@ -394,7 +394,7 @@ Meeting:
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Sprint3](sprint-3) - Hosted and ran the sprint retrospective meeting. Adjusted the wiki as per the meetings notes. Organized and assigned tasks. Backlog management.
 
 **Git Activity:**
 
