@@ -18,6 +18,8 @@
 <details>
 <summary>Click to expand</summary>
 
+Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
+
 ### Due Date and Sorting
 
 Issues:
@@ -173,9 +175,11 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 - [CI pipeline configuration](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/development/.gitlab-ci.yml?ref_type=heads)
 - Link to the CI output showing test coverage during CI runs:
   - [Frontend](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/jobs/347599)
-  - ![Screenshot_2026-02-09_at_8.16.10_PM](uploads/f354fa717b64bb6ebf69a7144b8294f3/Screenshot_2026-02-09_at_8.16.10_PM.png){width="823" height="600"}
+
+    ![Screenshot_2026-02-09_at_8.16.10_PM](uploads/f354fa717b64bb6ebf69a7144b8294f3/Screenshot_2026-02-09_at_8.16.10_PM.png){width="823" height="600"}
   - [Backend](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/jobs/347600)
-  - ![Screenshot_2026-02-09_at_8.16.37_PM](uploads/bafd6cdecb44984a065d58d0b5bea986/Screenshot_2026-02-09_at_8.16.37_PM.png){width="832" height="600"}
+
+    ![Screenshot_2026-02-09_at_8.16.37_PM](uploads/bafd6cdecb44984a065d58d0b5bea986/Screenshot_2026-02-09_at_8.16.37_PM.png){width="832" height="600"}
 
 </details>
 
