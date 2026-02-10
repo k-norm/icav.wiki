@@ -43,7 +43,7 @@ Issues:
 
 - Added `due_date` (DATE) column to track task deadlines
 - Added `modified_date` (DATETIME) column to track when notes are updated
-- [database/scripts/setup.sql](database/scripts/setup.sql) - Schema with `due_date` and `modified_date`
+- [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/database/scripts/setup.sql) - Schema with `due_date` and `modified_date`
 
 ##### Backend Layer
 
@@ -67,21 +67,21 @@ Issues:
     return notes;
   }
   ```
-- **Unit Tests:** [NotesServiceImplTest.java](backend/src/test/java/com/example/cis4900/spring/template/notes/NotesServiceImplTest.java)
+- **Unit Tests:** [NotesServiceImplTest.java](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/backend/src/main/java/com/example/cis4900/spring/template/notes/NotesServiceImpl.java)
 
 ##### Frontend Layer
 
 - **Type Definition:** Added `dueDate?: string` and `modifiedDate?: string` to Note interface
-  - [src/types/Note.ts](frontend/src/types/Note.ts)
+  - [src/types/Note.ts](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/types/Note.ts)
 - **UI Components:** Display due date, allow add/edit with Save/Cancel buttons, show modified date
-  - [NoteList.tsx](frontend/src/components/NoteList.tsx#L330-L360)
+  - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx)
 - **Sorting:** Sort by due date (ascending/descending) or created date, tasks without due dates go to bottom/top
-  - [NoteList.tsx](frontend/src/components/NoteList.tsx#L245-L270)
+  - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx)
 - **Date Helpers:** Parse date-only strings (YYYY-MM-DD) and format for display
-  - [NoteList.tsx](frontend/src/components/NoteList.tsx#L109-L122)
+  - [NoteList.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.tsx)
 - **Styling:** CSS for edit/save/cancel buttons and date input
-  - [NoteList.css](frontend/src/components/NoteList.css)
-- **Unit Tests:** [src/**tests**/NoteList.test.tsx](frontend/src/__tests__/NoteList.test.tsx), [DateDisplay.test.tsx](frontend/src/__tests__/DateDisplay.test.tsx), [AddNote.test.tsx](frontend/src/__tests__/AddNote.test.tsx)
+  - [NoteList.css](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/components/NoteList.css)
+- **Unit Tests:** [DateDisplay.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/DateDisplay.test.tsx), [AddNote.test.tsx](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/frontend/src/__tests__/AddNote.test.tsx)
 
 #### Test Cases
 
@@ -373,7 +373,6 @@ User Stories: We could implement better UI.Unit Tests: Getting the backend tests
 
 - [User story - Modification of due date and text](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3/diff?version_id=d6189ea58b75dc0a04fadd1ca61b04ba0ce6e48c) - Created and linked a new user story issue for modifying due dates and text into the Agile Process section
 - Reviewed the entire wiki as a big picture to make sure it follows proper formatting and there are no errors.
-- [Individual contribution]()
 
 **Git Activity:**
 
@@ -386,7 +385,7 @@ User Stories: We could implement better UI.Unit Tests: Getting the backend tests
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
@@ -420,7 +419,7 @@ User Stories: We could implement better UI.Unit Tests: Getting the backend tests
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
@@ -439,10 +438,10 @@ User Stories: We could implement better UI.Unit Tests: Getting the backend tests
 
 - [MR!14](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/merge_requests/14) - Added Sorting By Due Date and Display and Select Due Date For Notes Feature
 - **Due Date and Sorting Feature (Backend):** Implemented `modifiedDate` field in Note entity, updated `NotesServiceImpl` to set modification timestamp on updates, and added auto-completion logic for past-due notes
-  - [Note.java](backend/src/main/java/com/example/cis4900/spring/template/notes/models/Note.java) - Added `dueDate` and `modifiedDate` fields
-  - [NotesServiceImpl.java](backend/src/main/java/com/example/cis4900/spring/template/notes/NotesServiceImpl.java) - Auto-mark past-due notes as completed
+  - `Note.java` - Added `dueDate` and `modifiedDate` fields
+  - `NotesServiceImpl.java` - Auto-mark past-due notes as completed
 - **Backend Unit Tests:** Created comprehensive tests for due date functionality
-  - [NotesServiceImplTest.java](backend/src/test/java/com/example/cis4900/spring/template/notes/NotesServiceImplTest.java) - Tests for auto-completion and timestamp handling
+  - `NotesServiceImplTest.java` - Tests for auto-completion and timestamp handling
 
 **Wiki Contributions:**
 
@@ -461,7 +460,7 @@ User Stories: We could implement better UI.Unit Tests: Getting the backend tests
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
