@@ -18,8 +18,6 @@
 <details>
 <summary>Click to expand</summary>
 
-Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
-
 ### Due Date and Sorting
 
 Issues:
@@ -175,15 +173,13 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
 - [CI pipeline configuration](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/development/.gitlab-ci.yml?ref_type=heads)
 - Link to the CI output showing test coverage during CI runs:
   - [Frontend](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/jobs/347599)
-
-    ![Screenshot_2026-02-09_at_8.16.10_PM](uploads/f354fa717b64bb6ebf69a7144b8294f3/Screenshot_2026-02-09_at_8.16.10_PM.png){width="823" height="600"}
+  - ![Screenshot_2026-02-09_at_8.16.10_PM](uploads/f354fa717b64bb6ebf69a7144b8294f3/Screenshot_2026-02-09_at_8.16.10_PM.png){width="823" height="600"}
   - [Backend](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/jobs/347600)
-
-    ![Screenshot_2026-02-09_at_8.16.37_PM](uploads/bafd6cdecb44984a065d58d0b5bea986/Screenshot_2026-02-09_at_8.16.37_PM.png){width="832" height="600"}
+  - ![Screenshot_2026-02-09_at_8.16.37_PM](uploads/bafd6cdecb44984a065d58d0b5bea986/Screenshot_2026-02-09_at_8.16.37_PM.png){width="832" height="600"}
+  - In the screenshot below we can see that all the tests have been passed and once you open the jobs we can see the test descriptions as well especially in case of front end. If any of these tests failed the merge would be blocked as well.
+  - ![image.png](uploads/a71114dad50bcc4d6f96fbcea7515fa0/image.png){width="900" height="502"}
 
 </details>
-
----
 
 ## Agile Process
 
@@ -304,13 +300,9 @@ Meeting:
 - More detailed code reviews.
 - Give personal feedback on every review.
 
-#### Monday, February 9 @ 9-9:15 pm
+#### Monday, February 9 @ 9 pm
 
 ##### Backlog Refinement & Submission Review
-
-- Briefly reviewed items in backlog and fleshed out some existing user stories
-- Updated tags and statues to reflect current state
-- Link to [Sprint 3 issues board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2250)
 
 ### Developers Section in Wiki
 
