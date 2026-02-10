@@ -416,11 +416,11 @@ Meeting:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- yatdl!16 - Display coverage in terminal for CI pipeline (Tech Task)
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [CI Integration](#ci-integration) - Added evidence and relevant links
 
 **Git Activity:**
 
