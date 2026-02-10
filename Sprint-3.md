@@ -263,7 +263,9 @@ Pipeline:
 - Add backend tests to work
 - Remote deploy automatically
 
-User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipelineMeeting: Ensuring we have consistent times for meetings
+User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipeline
+
+Meeting: Ensuring we have consistent times for meetings
 
 **Implementing:**
 
