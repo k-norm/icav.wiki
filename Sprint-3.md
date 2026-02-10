@@ -67,7 +67,7 @@ Issues:
     return notes;
   }
   ```
-- **Unit Tests:** [NotesServiceImplTest.java](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/backend/src/main/java/com/example/cis4900/spring/template/notes/NotesServiceImpl.java)
+- **Unit Tests:** [NotesServiceImplTest.java](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/blob/main/backend/src/test/java/com/example/cis4900/spring/template/notes/NotesServiceImplTest.java)
 
 ##### Frontend Layer
 
@@ -262,7 +262,9 @@ Pipeline:
 - Add backend tests to work
 - Remote deploy automatically
 
-User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipelineMeeting: Ensuring we have consistent times for meetings
+User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipeline
+
+Meeting: Ensuring we have consistent times for meetings
 
 **Implementing:**
 
