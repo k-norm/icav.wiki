@@ -180,6 +180,7 @@ Link to setup.sql: [database/scripts/setup.sql](https://gitlab.socs.uoguelph.ca/
   - [Backend](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl/-/jobs/347600)
 
     ![Screenshot_2026-02-09_at_8.16.37_PM](uploads/bafd6cdecb44984a065d58d0b5bea986/Screenshot_2026-02-09_at_8.16.37_PM.png){width="832" height="600"}
+  - In the screenshot below we can see that all the tests have been passed and once you open the jobs we can see the test descriptions as well especially in case of front end. If any of these tests failed the merge would be blocked as well. ![image.png](uploads/a71114dad50bcc4d6f96fbcea7515fa0/image.png){width="900" height="502"}
 
 </details>
 
