@@ -262,7 +262,9 @@ Pipeline:
 - Add backend tests to work
 - Remote deploy automatically
 
-User Stories: We could implement better UI.Unit Tests: Getting the backend tests implemented through pipelineMeeting: Ensuring we have consistent times for meetings
+User Stories: We could implement better UI.
+
+Meeting: Ensuring we have consistent times for meetings.
 
 **Implementing:**
 
@@ -367,11 +369,12 @@ User Stories: We could implement better UI.Unit Tests: Getting the backend tests
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [User story - Modification of due date and text](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-3/diff?version_id=d6189ea58b75dc0a04fadd1ca61b04ba0ce6e48c) - I created and linked a new user story issue for modifying due dates and text into the Agile Process section
+- Reviewed the entire wiki as a big picture to make sure it follows proper formatting and there are no errors.
 
 **Git Activity:**
 
@@ -384,11 +387,11 @@ User Stories: We could implement better UI.Unit Tests: Getting the backend tests
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [Sprint3](sprint-3) - Hosted and ran the sprint retrospective meeting. Adjusted the wiki as per the meetings notes. Organized and assigned tasks. Backlog management.
+- [Sprint 3](sprint-3) - Hosted and ran the sprint retrospective meeting. Adjusted the wiki as per the meetings notes. Organized and assigned tasks. Backlog management.
 
 **Git Activity:**
 
@@ -418,7 +421,7 @@ User Stories: We could implement better UI.Unit Tests: Getting the backend tests
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
@@ -459,7 +462,7 @@ User Stories: We could implement better UI.Unit Tests: Getting the backend tests
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
