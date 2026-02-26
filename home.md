@@ -1,5 +1,4 @@
-
-## Team Saffron
+# Team Saffron
 
 - Caitlin Christopoulos
 - Chehak Chopra
@@ -9,19 +8,33 @@
 - Sophie Hoogeveen
 - Yingqi Xu
 
+---
+
+## Project
+
+**ICAV — Infrastructure Condition & Accessibility Visualizer**
+
+ICAV is a web application that helps infrastructure policy analysts explore the physical condition and accessibility of publicly owned culture, recreation, and sport facilities across Canada. It combines two Statistics Canada datasets to surface regional disparities and support evidence-based investment decisions.
+
+The application is built with a React/TypeScript frontend, Spring Boot backend, MariaDB database, and deployed via Docker Compose.
+
 ### Product Pitch
 
-**YetAnotherToDoList: To Boldly Go Where Everyone Has Gone Before!**
+> _To be added by Lucas — see the [Product Info](/Product-Info) wiki page for the full project description, persona, and pitch._
 
-Introducing YetAnotherToDoList: the world’s first app that lets you remember things by… writing them down! Powered by breakthrough Checkbox™ technology and cloud-synced procrastination, YetAnotherToDoList helps you capture groceries, projects, and mild existential dread in elegant lists you’ll heroically ignore.
+---
 
 ## Developer Resources
 
-- [Coding Conventions](Code-Standards)
-- [Team Communication](Communication-and-Conflict-Resolution)
-- [Development Tools](Development-Tools)
-- [Languages and Third Party Libraries](Langages-and-Libraries)
-- [Background Knowledge resources](Required-Domain-Knowledge)
+- [Coding Conventions](/Code-Standards)
+- [Team Communication](/Communication-and-Conflict-Resolution)
+- [Development Tools](/Development-Tools)
+- [Languages and Third Party Libraries](/Languages-and-Libraries)
+- [Background Knowledge Resources](/Required-Domain-Knowledge)
+- [Docker Setup Instructions](/Docker-Setup-Instructions)
+- [Code Review Checklist](/Code-Review)
+
+---
 
 ## Scrum
 
