@@ -1,6 +1,7 @@
 ## Required Links
 
 - Provide a link to the scrum board for this sprint. Include explanation if you wish.
+- (Sprint 4 Scrum board)[https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2301]
 - Provide links to at least three merge requests as proof of  code reviews. Include explanation if you wish.
 	- one
 	- two
