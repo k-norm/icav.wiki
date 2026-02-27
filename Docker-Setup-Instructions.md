@@ -1,39 +1,49 @@
 # Docker Development Setup
 
 ## Overview
-This project follows a 3-tier architecture, with each tier corresponding to a separate docker container.
-- **Frontend** (React + TS) Running on https://localhost:3000
-- **Backend** (Spring Boot API) Running on https://localhost:8080
+
+This project follows a 3-tier architecture, with each tier corresponding to a separate Docker container.
+
+- **Frontend** (React + TypeScript) — running on http://localhost:3000
+- **Backend** (Spring Boot API) — running on http://localhost:8080
 - **Database** (MariaDB with init SQL)
-- **Swag** (nginx + Let's Encrypt) Production reverse proxy
-- **Compose Files** compose.yaml for development, compose.deploy.yaml for production
+- **Swag** (nginx + Let's Encrypt) — production reverse proxy
+
+**Compose Files:** `compose.yaml` for development, `compose.deploy.yaml` for production
+
+---
 
 ## 1. Prerequisites
-Ensure that both the following are installed.
+
+Ensure that both of the following are installed:
+
 - [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-- Git
+- [Git](https://git-scm.com/downloads)
+
+---
 
 ## 2. Installation Process
 
 ### Initialize Git in the repository of your choosing
-```
-git init  
+```bash
+git init
 git config user.name <username>
 git config user.email <uofg email>
 ```
 
 ### Clone the Git repository
-```
-git clone https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/yatdl.git
-```
-
-### Change Directory into the Cloned Repo
-```
-cd yatdl
+```bash
+git clone https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav.git
 ```
 
-### Build the docker containers
-In your terminal, run
+### Change directory into the cloned repo
+```bash
+cd icav
 ```
+
+### Build the Docker containers
+
+In your terminal, run:
+```bash
 docker compose up --build
 ```
