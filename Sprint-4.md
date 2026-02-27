@@ -20,7 +20,9 @@ At this point in the semester you should understand the kind of information we n
 
 ## Development (40 points)
 
-. **Project Description and Pitch (5 points)**
+**Project Description and Pitch (5 points)**
+
+- See the [Product Info](/Product-Info) page for the full persona, product description, and project pitch.
 
  **Epics (15 points)**
  
@@ -59,10 +61,11 @@ At this point in the semester you should understand the kind of information we n
 
 - [Communication and Conflict Resolution](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Communication-and-Conflict-Resolution) — Rewrote conflict resolution section with full technical and non-technical dispute strategy
 - [Required Domain Knowledge](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Required-Domain-Knowledge) — Added Data Visualization and Infrastructure & Accessibility Data sections
-- [Home](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/home) — Replaced YATDL content with ICAV project description
+- [Home](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/home) — Replaced YATDL content with ICAV project description, Updated product pitch with link to Product Info page
 - [Languages and Libraries](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Languages-and-Libraries) — Added visualization libraries section; updated CI status
 - [Docker Setup Instructions](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Docker-Setup-Instructions) — Updated repo URL and project overview for ICAV
 - [Development Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Development-Tools) — Updated volume name and repo references for ICAV
+- [Product Info](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Product-Info) — Created product info page with persona, product description, and project pitch
 
 **Git Activity:**
 
