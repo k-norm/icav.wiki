@@ -20,7 +20,7 @@ The application is built with a React/TypeScript frontend, Spring Boot backend, 
 
 ### Product Pitch
 
-> _To be added by Lucas — see the [Product Info](/Product-Info) wiki page for the full project description, persona, and pitch._
+See the [Product Info](/Product-Info) wiki page for the full project description, persona, and pitch.
 
 ---
 
