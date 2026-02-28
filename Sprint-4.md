@@ -1,11 +1,10 @@
 ## Required Links
 
-- Provide a link to the scrum board for this sprint. Include explanation if you wish.
 - [Sprint 4 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2301)
-- Provide links to at least three merge requests as proof of  code reviews. Include explanation if you wish.
-	- one
-	- two
-	- three
+- Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
+  - one
+  - two
+  - three
 - Provide a link to the commits page. Include explanation if you wish.
 - Provide a link to the branches page. Include explanation if you wish.
 - Provide a link to the **burndown chart** for this sprint. Include explanation if you wish.
@@ -13,36 +12,45 @@
   - Productivity metrics. Include explanation if you wish.
   - Contribution metrics. Include explanation if you wish.
 
-
-# Information and Links for Sprint 4 requirements
-
-At this point in the semester you should understand the kind of information we need to grade your work.   Include anything in the headings that will make it easier for the TAs to grade your work.   Make sure it is obvious what is behind each link so that the TA knows which links to click to grade their part of the submission.
-
 ## Development (40 points)
 
 **Project Description and Pitch (5 points)**
 
 - See the [Product Info](/Product-Info) page for the full persona, product description, and project pitch.
 
- **Epics (15 points)**
- 
- **User Stories (20 points)**
-  
+**Epics (15 points)**
+
+1. [Data Visualization](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics?sort=health_status_desc&state=opened&first_page_size=20&show=eyJpaWQiOiIyIiwiZnVsbF9wYXRoIjoiY2lzMzc2MHcyNi9zYWZmcm9uIiwiaWQiOjMzODY0fQ%3D%3D)
+
+Provide structured visual representations of facility condition and accessibility data to deliver a clear, high-level overview of infrastructure trends. This epic focuses on transforming the Statistics Canada datasets into intuitive charts and graphs that highlight overall patterns, proportions, and disparities across provinces and territories.
+
+2. [Customization and Comparative Analysis](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics?sort=health_status_desc&state=opened&first_page_size=20&show=eyJpaWQiOiIzIiwiZnVsbF9wYXRoIjoiY2lzMzc2MHcyNi9zYWZmcm9uIiwiaWQiOjMzODY1fQ%3D%3D)
+
+Enable users to filter, compare, and dynamically adjust how data is displayed across regions and metrics. This epic supports deeper analytical exploration by allowing users to isolate specific areas of interest and benchmark regions against one another to inform funding and planning decisions.
+
+3. [Styling and Export Tools](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics?sort=health_status_desc&state=opened&first_page_size=20&show=eyJpaWQiOiI0IiwiZnVsbF9wYXRoIjoiY2lzMzc2MHcyNi9zYWZmcm9uIiwiaWQiOjMzODY2fQ%3D%3D)
+
+Allow users to modify visual presentation elements (font, colour scheme, etc.) and export charts in professional formats (.png, .pdf, etc.) suitable for reporting. This epic supports communication needs by enabling cosmetic adjustments and downloadable outputs that can be shared with stakeholders or incorporated into executive presentations.
+
+4. [Geospatial Mapping](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics?sort=health_status_desc&state=opened&first_page_size=20&show=eyJpaWQiOiI1IiwiZnVsbF9wYXRoIjoiY2lzMzc2MHcyNi9zYWZmcm9uIiwiaWQiOjMzODY3fQ%3D%3D)
+
+Present facility condition and accessibility data through an interactive geographic map to reveal spatial trends and regional disparities. This epic enhances insight by allowing users to view infrastructure data in a geographic context, strengthening equity-based planning and decision-making.
+
+**User Stories (20 points)**
 
 ## Technology Use (30 points)
 
- **Placeholder App Deployment (15 points)**
+**Placeholder App Deployment (15 points)**
 
- **Project Infrastructure (15 points)** 
-
+**Project Infrastructure (15 points)**
 
 ## Agile Process (30 points)
 
- **Conflict Resolution Strategy (10 points)**
+**Conflict Resolution Strategy (10 points)**
 
-. **Wiki Completion (15 points)**  
+. **Wiki Completion (15 points)**
 
- **Sprint Meetings (5 points)**  
+**Sprint Meetings (5 points)**
 
 ---
 
@@ -175,3 +183,4 @@ At this point in the semester you should understand the kind of information we n
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
+
