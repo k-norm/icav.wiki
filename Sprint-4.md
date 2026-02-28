@@ -5,8 +5,8 @@
   - one
   - two
   - three
-- Provide a link to the commits page. Include explanation if you wish.
-- Provide a link to the branches page. Include explanation if you wish.
+- [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
+- [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
 - Provide a link to the **burndown chart** for this sprint. Include explanation if you wish.
 - Provide a link to the **GitLab analytics dashboard**:
   - Productivity metrics. Include explanation if you wish.
