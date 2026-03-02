@@ -182,7 +182,7 @@ Present facility condition and accessibility data through an interactive geograp
 
 **Wiki Contributions:**
 
-- [User Stories](url): Created User Stories #3 and #4 (Stacked Bar Chart, Scatter Plot), defined acceptance criteria and story points, and linked stories to Data Visualization epic. 
+- [Development - User Stories](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-4): Created User Stories #3 and #4 (Stacked Bar Chart, Scatter Plot), defined acceptance criteria and story points, and linked stories to Data Visualization epic. 
 
 **Git Activity:**
 
