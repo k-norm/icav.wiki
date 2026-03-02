@@ -149,7 +149,7 @@ sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm)
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Product Info](product-info) - Created the persona, the pitch, and the product description (Yingqi compiled it to the wiki). Led every meeting as the Scrum Master
 
 **Git Activity:**
 
