@@ -62,3 +62,4 @@ Non-technical disputes include concerns about workload distribution, missed resp
 - Feedback should be specific and about the work, not the person.
 - All conflicts and resolutions that affect sprint work are documented in the meeting log.
 - The Scrum Master is responsible for monitoring team dynamics and initiating conflict resolution conversations when needed.
+- Any conflicts which resolve in a tie will be decided by the project manager
