@@ -61,50 +61,38 @@ Present facility condition and accessibility data through an interactive geograp
 
 **Meeting Feb 26**
 
-During this meeting, our team decided on a project (project #3) as well as divided the work.
+During this meeting, our team decided on a project (project 3) as well as divided the work.
 
 Notes:
-Tasks we need to assign: 
 
-Persona creation (Lucas) Due Friday 4pm 
+Persona creation (Lucas) Due Friday 4pm: 
 
-Representing ideal ocnsumer of our project 
-
-need to create a pitch that outlines problem, target users, and scope to investors 
+- Representing ideal consumer of our project 
+- need to create a pitch that outlines problem, target users, and scope to investors 
 
 Product description 
 
 Epics (Sophie) 
 
-3 epics – maybe one person does a singular epic 
-
-prioritize these (product owner responsibility) 
-
-make relevant to the project 
+- 3 epics – maybe one person does a singular epic 
+- prioritize these (product owner responsibility) 
+- make relevant to the project 
 
 User Stories (Caitlin) 
-
-Break down HIGHEST PRIORITY epic into actionable user stories w criteria of finished 
-
-Highest two user stories must have story points assigned to them 
+- Break down HIGHEST PRIORITY epic into actionable user stories w criteria of finished 
+- Highest two user stories must have story points assigned to them 
 
 Technology (Chehak repository setup, Keiran Deployment) 
+- Create a placeholder app using Docker Compose, including splash page with the pitch developed earlier (Chehak) 
+- Create the pipeline as well with both linters and unit testing for all code containers but not the database (kieran) 
+- Define two milestones for project (mid and end of semester) (Sophie) 
+- Ensure that branch naming convention is set up on gitlaband enforced through gitlab templates (kieran) 
 
-Create a placeholder app using Docker Compose, including splash page with the pitch developed earlier (Chehak) 
+Agile Process (Lucas)
+- Make a conflict resolution strategy (sophie is tiebreaker) 
+- Wiki completion (Yingqi) 
 
-Create the pipeline as well with both linters and unit testing for all code containers but not the database (kieran) 
-
-Define two milestones for project (mid and end of semester) (Sophie) 
-
-Ensure that branch naming convention is set up on gitlaband enforced through gitlab templates (kieran) 
-
-Agile Process (preferably I should take this section) ME 
-
-Make a conflict resolution strategy (sophie tiebreaker) 
-
-Wiki completion (Yingqi) 
-
-sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm 
+sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm)
 
 ---
 
