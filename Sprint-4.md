@@ -94,6 +94,11 @@ Agile Process (Lucas)
 
 sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm)
 
+**Backlog Refinement Meeting, Mar 2**
+- determined the most important user stories to work on in the coming weeks
+- discussed the story point assignment
+- made sure the user stories were robust and easy to understand
+
 ---
 
 ## Individual Contributions
