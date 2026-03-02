@@ -38,6 +38,13 @@ Present facility condition and accessibility data through an interactive geograp
 
 **User Stories (20 points)**
 
+- The following user stories were based on the parent epic, Data Visualization, as our team feels this epic directly aims to solve Kimberly's pain point.
+- Criteria descriptions, story points (weights), and the remaining requirements per the sprint 4 doc are all provided within their respective user story issue on the issue board.
+
+1. [Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3)
+
+2. [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4)
+
 ## Technology Use (30 points)
 
 **Placeholder App Deployment (15 points)**
