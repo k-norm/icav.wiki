@@ -178,11 +178,11 @@ Present facility condition and accessibility data through an interactive geograp
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [User Stories](url): Created User Stories #3 and #4 (Stacked Bar Chart, Scatter Plot), defined acceptance criteria and story points, and linked stories to Data Visualization epic. 
 
 **Git Activity:**
 
