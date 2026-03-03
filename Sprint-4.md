@@ -207,11 +207,8 @@ Must have a _backlog refinement meeting on Monday at 6 pm._
 
 **Code Contributions:**
 
-- [MR](url) - Description
-
-**Wiki Contributions:**
-
-- [WikiPage](url) - Description
+- Set up branch naming
+- Set up merge request approval rules
 
 **Git Activity:**
 
