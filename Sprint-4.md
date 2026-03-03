@@ -1,10 +1,6 @@
 ## Required Links
 
 - [Sprint 4 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2301)
-- Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
-  - one
-  - two
-  - three
 - [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
 - [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
 - [Burndown chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/cadences/165/iterations/3001)
@@ -49,19 +45,15 @@ Present facility condition and accessibility data through an interactive geograp
 
 **Placeholder App Deployment (15 points)**
 
-- We scaffolded a multi-container application using Docker Compose.
-  The stack includes:
-  - `frontend` – Node/Express placeholder serving a splash page with the
-    product pitch on port **3000**.
-  - `backend` – Spring Boot service exposing a `/health` endpoint on port
-    **8080**.
+- We scaffolded a multi-container application using Docker Compose. The stack includes:
+  - `frontend` – Node/Express placeholder serving a splash page with the product pitch on port **3000**.
+  - `backend` – Spring Boot service exposing a `/health` endpoint on port **8080**.
   - `db` – MariaDB 11 container seeded via `database/init/01-init.sql`.
 
-  Each component has its own `Dockerfile` and minimal code to satisfy the
-  deployment requirement.  Running `docker compose build` followed by
-  `docker compose up` brings the entire app online.
+  Each component has its own `Dockerfile` and minimal code to satisfy the deployment requirement. Running `docker compose build` followed by `docker compose up` brings the entire app online.
 
   Example startup snippet from `frontend/server.js`:
+
   ```js
   const express = require('express');
   const app = express();
@@ -70,69 +62,68 @@ Present facility condition and accessibility data through an interactive geograp
   ```
 
 **Project Infrastructure (15 points)**
-- Created a new GitLab repository (`icav`) under the `cis3760w26/saffron`
-  subgroup and pushed the initial scaffold from the local workspace.
-- Configured GitLab CI with a top‑level `.gitlab-ci.yml` that defines `lint`
-  and `test` stages for both the frontend and backend containers.  This
-  ensures quality checks run on every branch.
-- Enforced branch naming conventions, merge request approvals, and custom
-  issue/MR templates via GitLab settings (documentation added to `README.md`).
-- Defined two project milestones (mid-semester and end-of-semester) to track
-  progress and enable burndown charts.
-- Maintained group-wide documentation (wiki pages) consistent with earlier
-  sprints; updated content to reflect the ICAV tech stack and process.
+
+- Created a new GitLab repository (`icav`) under the `cis3760w26/saffron` subgroup and pushed the initial scaffold from the local workspace.
+- Configured GitLab CI with a top‑level `.gitlab-ci.yml` that defines `lint` and `test` stages for both the frontend and backend containers. This ensures quality checks run on every branch.
+- Enforced branch naming conventions, merge request approvals, and custom issue/MR templates via GitLab settings (documentation added to `README.md`).
+- Defined two project milestones (mid-semester and end-of-semester) to track progress and enable burndown charts.
+- Maintained group-wide documentation (wiki pages) consistent with earlier sprints; updated content to reflect the ICAV tech stack and process.
+
+**Milestones**
+
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/milestones/1#tab-issues
+* https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/milestones/2#tab-issues
 
 ## Agile Process (30 points)
 
 **Conflict Resolution Strategy (10 points)**
 
-. **Wiki Completion (15 points)**
+* See https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Communication-and-Conflict-Resolution for our conflict resolution strategy.
 
 **Sprint Meetings (5 points)**
 
-**Meeting Feb 26**
+**Sprint Meeting, Thurs., Feb. 26 @ 1 - 2:20 pm**
 
-During this meeting, our team decided on a project (project 3) as well as divided the work.
+During this meeting, our team decided on a project topic (Project 3) as well as divided the work.
 
 Notes:
 
-Persona creation (Lucas) Due Friday 4pm:
+Persona creation (Lucas) due Friday 4pm:
 
 - Representing ideal consumer of our project
-- need to create a pitch that outlines problem, target users, and scope to investors
-
-Product description
+- Need to create a pitch that outlines problem, target users, and scope to investors
+- Product description
 
 Epics (Sophie)
 
 - 3 epics – maybe one person does a singular epic
-- prioritize these (product owner responsibility)
-- make relevant to the project
+- Prioritize these (Product Owner responsibility)
+- Make them relevant to the project
 
 User Stories (Caitlin)
 
-- Break down HIGHEST PRIORITY epic into actionable user stories w criteria of finished
+- Break down highest priority epic into actionable user stories w/ acceptance criteria
 - Highest two user stories must have story points assigned to them
 
-Technology (Chehak repository setup, Keiran Deployment)
+Technology (Chehak – repository setup, Kieran – deployment)
 
 - Create a placeholder app using Docker Compose, including splash page with the pitch developed earlier (Chehak)
-- Create the pipeline as well with both linters and unit testing for all code containers but not the database (kieran)
-- Define two milestones for project (mid and end of semester) (Sophie)
-- Ensure that branch naming convention is set up on gitlaband enforced through gitlab templates (kieran)
+- Create the pipeline as well with both linters and unit testing for all code containers but not the database (Kieran)
+- Create two milestones for project (mid- and end-of-semester) (Sophie)
+- Ensure that branch naming convention is set up on GitLab and enforced through GitLab templates (Kieran)
 
 Agile Process (Lucas)
 
-- Make a conflict resolution strategy (sophie is tiebreaker)
+- Make a conflict resolution strategy
 - Wiki completion (Yingqi)
 
-sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm)
+Must have a _backlog refinement meeting on Monday at 6 pm._
 
-**Backlog Refinement Meeting, Mar 2**
+**Backlog Refinement, Mon., Mar. 2 @ 6 - 6:15 pm**
 
-- determined the most important user stories to work on in the coming weeks
-- discussed the story point assignment
-- made sure the user stories were robust and easy to understand
+- Determined the most important user stories to work on in the coming weeks
+- Discussed the story point assignment
+- Made sure the user stories were robust and easy to understand
 
 ---
 
@@ -219,11 +210,11 @@ sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm)
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Created the epics and added them to the Sprint 4 wiki page as well. Created mid- and end-of-semester milestones. Added required links. 
 
 **Git Activity:**
 
@@ -236,23 +227,19 @@ sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm)
 
 **Code Contributions:**
 
-- Initialized the repository scaffold with frontend, backend, database,
-  Docker Compose configuration, and CI pipeline.
+- Initialized the repository scaffold with frontend, backend, database, Docker Compose configuration, and CI pipeline.
 - Developed placeholder services:
   - `frontend/server.js` express app for splash page
   - Spring Boot `IcavApplication` with `/health` endpoint
 - Wrote and mounted MariaDB init script (`database/init/01-init.sql`).
 - Configured Dockerfiles for both containers and fixed Mac/ARM64 image issue.
 - Committed all initial code and pushed to GitLab.
-
 - [Commit](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commit/1a0587da9033a4a91ed34906829808cb77a25cea) - Add database folder with init scripts and fix backend Dockerfile for Mac/ARM64 compatibility
 
-
 **Wiki Contributions:**
-- Added technology use explanations and setup instructions to this wiki page.
-- Documented GitLab settings, branch rules, templates, and CI details in
-  `README.md` and wiki.
 
+- Added technology use explanations and setup instructions to this wiki page.
+- Documented GitLab settings, branch rules, templates, and CI details in `README.md` and wiki.
 - [Technology Use](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-4) - Initial Repository Setup and Placeholder App Deployement
 
 **Git Activity:**
