@@ -209,6 +209,7 @@ Must have a _backlog refinement meeting on Monday at 6 pm._
 
 - Set up branch naming
 - Set up merge request approval rules
+- Deployed splash page
 
 **Git Activity:**
 
