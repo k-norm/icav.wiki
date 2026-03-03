@@ -7,10 +7,11 @@
   - three
 - [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
 - [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
-- Provide a link to the **burndown chart** for this sprint. Include explanation if you wish.
-- Provide a link to the **GitLab analytics dashboard**:
-  - Productivity metrics. Include explanation if you wish.
-  - Contribution metrics. Include explanation if you wish.
+- [Burndown chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/cadences/165/iterations/3001)
+- Provide a link to the **GitLab **[**analytics dashboard**](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/dashboards):
+  - [Productivity metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/productivity_analytics?group_id=cis3760w26/saffron&merged_after=2026-01-31T00:00:00Z&merged_before=2026-03-02T23:59:59Z)
+  - [Contribution metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics)
+- Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
 
 ## Development (40 points)
 
@@ -42,7 +43,6 @@ Present facility condition and accessibility data through an interactive geograp
 - Criteria descriptions, story points (weights), and the remaining requirements per the sprint 4 doc are all provided within their respective user story issue on the issue board.
 
 1. [Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3)
-
 2. [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4)
 
 ## Technology Use (30 points)
@@ -65,36 +65,40 @@ During this meeting, our team decided on a project (project 3) as well as divide
 
 Notes:
 
-Persona creation (Lucas) Due Friday 4pm: 
+Persona creation (Lucas) Due Friday 4pm:
 
-- Representing ideal consumer of our project 
-- need to create a pitch that outlines problem, target users, and scope to investors 
+- Representing ideal consumer of our project
+- need to create a pitch that outlines problem, target users, and scope to investors
 
-Product description 
+Product description
 
-Epics (Sophie) 
+Epics (Sophie)
 
-- 3 epics – maybe one person does a singular epic 
-- prioritize these (product owner responsibility) 
-- make relevant to the project 
+- 3 epics – maybe one person does a singular epic
+- prioritize these (product owner responsibility)
+- make relevant to the project
 
-User Stories (Caitlin) 
-- Break down HIGHEST PRIORITY epic into actionable user stories w criteria of finished 
-- Highest two user stories must have story points assigned to them 
+User Stories (Caitlin)
 
-Technology (Chehak repository setup, Keiran Deployment) 
-- Create a placeholder app using Docker Compose, including splash page with the pitch developed earlier (Chehak) 
-- Create the pipeline as well with both linters and unit testing for all code containers but not the database (kieran) 
-- Define two milestones for project (mid and end of semester) (Sophie) 
-- Ensure that branch naming convention is set up on gitlaband enforced through gitlab templates (kieran) 
+- Break down HIGHEST PRIORITY epic into actionable user stories w criteria of finished
+- Highest two user stories must have story points assigned to them
+
+Technology (Chehak repository setup, Keiran Deployment)
+
+- Create a placeholder app using Docker Compose, including splash page with the pitch developed earlier (Chehak)
+- Create the pipeline as well with both linters and unit testing for all code containers but not the database (kieran)
+- Define two milestones for project (mid and end of semester) (Sophie)
+- Ensure that branch naming convention is set up on gitlaband enforced through gitlab templates (kieran)
 
 Agile Process (Lucas)
-- Make a conflict resolution strategy (sophie is tiebreaker) 
-- Wiki completion (Yingqi) 
+
+- Make a conflict resolution strategy (sophie is tiebreaker)
+- Wiki completion (Yingqi)
 
 sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm)
 
 **Backlog Refinement Meeting, Mar 2**
+
 - determined the most important user stories to work on in the coming weeks
 - discussed the story point assignment
 - made sure the user stories were robust and easy to understand
@@ -222,7 +226,7 @@ sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm)
 
 **Wiki Contributions:**
 
-- [Development - User Stories](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-4): Created User Stories #3 and #4 (Stacked Bar Chart, Scatter Plot), defined acceptance criteria and story points, and linked stories to Data Visualization epic. 
+- [Development - User Stories](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-4): Created User Stories #3 and #4 (Stacked Bar Chart, Scatter Plot), defined acceptance criteria and story points, and linked stories to Data Visualization epic.
 
 **Git Activity:**
 
