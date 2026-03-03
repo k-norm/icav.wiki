@@ -129,6 +129,21 @@ Must have a _backlog refinement meeting on Monday at 6 pm._
 - Discussed the story point assignment
 - Made sure the user stories were robust and easy to understand
 
+## Scrum Process
+
+<details>
+<summary>Click to expand</summary>
+
+### Roles and Responsibilities
+
+- List the roles assigned to team members for this sprint (Scrum Master, Product Owner Representative, Developers).
+
+| Role | Team member |
+|------|-------------|
+| Scrum Master | Lucas |
+| Product Owner Representative | Sophie |
+| Developers | Chehak, Caitlin, Kieran, Yingqi, Iliyan |
+
 ---
 
 ## Individual Contributions
