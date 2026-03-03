@@ -68,9 +68,10 @@ Present facility condition and accessibility data through an interactive geograp
 - Enforced branch naming conventions, merge request approvals, and custom issue/MR templates via GitLab settings (documentation added to `README.md`).
 - Defined two project milestones (mid-semester and end-of-semester) to track progress and enable burndown charts.
 - Maintained group-wide documentation (wiki pages) consistent with earlier sprints; updated content to reflect the ICAV tech stack and process.
-- ![image.png](uploads/0411b84f739fbe3dbb2a8af9f900f4c4/image.png){width="900" height="536"}
 
-  ![demo.mp4](uploads/0b2635ba0d1da29309daf06818cb811e/demo.mp4)
+![image.png](uploads/0411b84f739fbe3dbb2a8af9f900f4c4/image.png){width="900" height="536"}
+
+![demo.mp4](uploads/0b2635ba0d1da29309daf06818cb811e/demo.mp4)
 
 **Milestones**
 
