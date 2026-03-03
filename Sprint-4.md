@@ -49,7 +49,38 @@ Present facility condition and accessibility data through an interactive geograp
 
 **Placeholder App Deployment (15 points)**
 
+- We scaffolded a multi-container application using Docker Compose.
+  The stack includes:
+  - `frontend` – Node/Express placeholder serving a splash page with the
+    product pitch on port **3000**.
+  - `backend` – Spring Boot service exposing a `/health` endpoint on port
+    **8080**.
+  - `db` – MariaDB 11 container seeded via `database/init/01-init.sql`.
+
+  Each component has its own `Dockerfile` and minimal code to satisfy the
+  deployment requirement.  Running `docker compose build` followed by
+  `docker compose up` brings the entire app online.
+
+  Example startup snippet from `frontend/server.js`:
+  ```js
+  const express = require('express');
+  const app = express();
+  app.get('/', (req,res)=> res.send('<h1>ICAV Project</h1>'));
+  app.listen(3000);
+  ```
+
 **Project Infrastructure (15 points)**
+- Created a new GitLab repository (`icav`) under the `cis3760w26/saffron`
+  subgroup and pushed the initial scaffold from the local workspace.
+- Configured GitLab CI with a top‑level `.gitlab-ci.yml` that defines `lint`
+  and `test` stages for both the frontend and backend containers.  This
+  ensures quality checks run on every branch.
+- Enforced branch naming conventions, merge request approvals, and custom
+  issue/MR templates via GitLab settings (documentation added to `README.md`).
+- Defined two project milestones (mid-semester and end-of-semester) to track
+  progress and enable burndown charts.
+- Maintained group-wide documentation (wiki pages) consistent with earlier
+  sprints; updated content to reflect the ICAV tech stack and process.
 
 ## Agile Process (30 points)
 
@@ -201,15 +232,91 @@ sprint meeting notes, MUST HAVE BACKLOG REFINEMENT MEETING (Monday 6pm)
 
 ---
 
+### My Contributions
+
+**Code Contributions:**
+
+- Initialized the repository structure, including `frontend/`, `backend/`, and top‑level configuration files (`docker-compose.yml`, `.gitlab-ci.yml`, `.gitignore`). Example snippet from the backend Dockerfile:
+
+```dockerfile
+FROM gradle:7.6.4-jdk17 AS build
+WORKDIR /home/gradle/project
+COPY . .
+RUN gradle build -x test --no-daemon
+
+FROM eclipse-temurin:17-jre
+WORKDIR /app
+COPY --from=build /home/gradle/project/build/libs/*.jar app.jar
+EXPOSE 8080
+ENTRYPOINT ["java","-jar","app.jar"]
+```
+
+- Created and configured the placeholder Express server in `frontend/server.js`:
+
+```js
+app.get('/', (req, res) => {
+  res.send('<h1>ICAV Project</h1><p>Placeholder splash page</p>');
+});
+```
+
+- Added database initialization logic under `database/init/01-init.sql` and wired it into `docker-compose.yml`:
+
+```yaml
+volumes:
+  - db_data:/var/lib/mysql
+  - ./database/init:/docker-entrypoint-initdb.d
+```
+
+- Set up CI pipeline with lint/test jobs for both containers:
+
+```yaml
+stages:
+  - lint
+  - test
+lint_frontend:
+  image: node:18
+  script:
+    - cd frontend
+    - npm install
+    - npm run lint
+```
+
+- Resolved Mac/ARM64 build failure by switching the runtime base image from `eclipse-temurin:17-jre-alpine` to `eclipse-temurin:17-jre`.
+
+**Wiki Contributions:**
+
+- Updated this `Wiki.md` file to document setup steps, required links, and the full list of deliverables.
+- Added description of Docker and CI scaffolding in README and wiki pages.
+
+**Git Activity:**
+
+- [Commits by me](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main?author=Your%20Name)
+- [User Activity](https://gitlab.socs.uoguelph.ca/users/yourusername/activity) for @yourusername
+
+---
+
 ### Chehak Chopra
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- Initialized the repository scaffold with frontend, backend, database,
+  Docker Compose configuration, and CI pipeline.
+- Developed placeholder services:
+  - `frontend/server.js` express app for splash page
+  - Spring Boot `IcavApplication` with `/health` endpoint
+- Wrote and mounted MariaDB init script (`database/init/01-init.sql`).
+- Configured Dockerfiles for both containers and fixed Mac/ARM64 image issue.
+- Committed all initial code and pushed to GitLab.
+
+- [Commit](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commit/1a0587da9033a4a91ed34906829808cb77a25cea) - Add database folder with init scripts and fix backend Dockerfile for Mac/ARM64 compatibility
+
 
 **Wiki Contributions:**
+- Added technology use explanations and setup instructions to this wiki page.
+- Documented GitLab settings, branch rules, templates, and CI details in
+  `README.md` and wiki.
 
-- [WikiPage](url) - Description
+- [Technology Use](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-4) - Initial Repository Setup and Placeholder App Deployement
 
 **Git Activity:**
 
