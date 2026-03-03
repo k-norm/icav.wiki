@@ -163,12 +163,11 @@ Must have a _backlog refinement meeting on Monday at 6 pm._
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
-
+- [Additional user story 1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1) and [Additional user story 2](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/2) - I created additional user stories beyond thi=e highest priority epic and added them to issue board to make sure our large team has enough work for future sprints.
 **Git Activity:**
 
 - [Commits by Iliyan](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main?author=Iliyan%20Momin)
