@@ -1,6 +1,7 @@
 ---
 title: Development Tools
 ---
+
 # Saffron Development Tools and Environment Setup
 
 This document outlines the development tools and environment setup required for the Saffron project.
@@ -28,7 +29,7 @@ These are the most commonly used commands for daily development:
 | `docker compose up` | Start all containers without rebuilding |
 | `docker compose down` | Stop and remove all containers |
 | `docker compose down -v` | Stop containers and remove volumes (full reset) |
-| `docker volume rm icav_mariadb_data` | Remove database volume (reset database to initial state) |
+| `docker volume rm icav_db_data` | Remove database volume (reset database to initial state) |
 | `docker compose logs -f` | Follow logs from all containers |
 | `docker compose logs -f backend` | Follow logs from backend only |
 
@@ -39,7 +40,7 @@ docker compose up --build
 
 # If you need to reset everything (including database)
 docker compose down
-docker volume rm icav_mariadb_data
+docker volume rm icav_db_data
 docker compose up --build
 
 # Quick restart without rebuild
