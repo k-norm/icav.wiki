@@ -2,6 +2,7 @@
 title: Development Tools
 ---
 
+
 # Saffron Development Tools and Environment Setup
 
 This document outlines the development tools and environment setup required for the Saffron project.
@@ -159,7 +160,7 @@ npm run lint    # Run ESLint
 
 Connect to MariaDB container:
 ```bash
-docker compose exec database mysql -u root -p
+docker compose exec db mysql -u root -p
 ```
 
 _(Default password is defined in `compose.yaml`)_
