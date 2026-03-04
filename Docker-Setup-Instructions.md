@@ -9,7 +9,7 @@ This project follows a 3-tier architecture, with each tier corresponding to a se
 - **Database** (MariaDB with init SQL)
 - **Swag** (nginx + Let's Encrypt) — production reverse proxy
 
-**Compose Files:** `compose.yaml` for development, `compose.deploy.yaml` for production
+**Compose Files:** `docker-compose.yml` for development, `compose.deploy.yaml` for production
 
 ---
 
