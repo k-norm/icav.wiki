@@ -3,6 +3,7 @@ title: Development Tools
 ---
 
 
+
 # Saffron Development Tools and Environment Setup
 
 This document outlines the development tools and environment setup required for the Saffron project.
@@ -71,7 +72,6 @@ Download: https://code.visualstudio.com/
 ### Alternative IDEs
 
 - IntelliJ IDEA — for Java/Spring Boot development
-- WebStorm — for React/TypeScript development
 
 ---
 
@@ -129,7 +129,7 @@ Gradle — build automation and dependency management
 ./gradlew check       # Run linters
 ```
 
-### Frontend (React/TypeScript)
+### Frontend (Node.js/Express)
 
 npm — package management
 ```bash
@@ -153,7 +153,6 @@ npm run lint    # Run ESLint
 ### Frontend Debugging
 
 - Browser Developer Tools (F12)
-- React Developer Tools browser extension
 - Check logs: `docker compose logs -f frontend`
 
 ### Database Access
