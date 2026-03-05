@@ -1,0 +1,92 @@
+# System Design
+
+This page documents the system architecture, database design, and RESTful API for the ICAV application. It is updated each sprint as the design evolves.
+
+## Table of Contents
+
+- [Architecture](#architecture)
+- [Database Design](#database-design)
+- [RESTful API](#restful-api)
+
+---
+
+## Architecture
+
+ICAV is a containerized, 3-tier web application orchestrated with Docker Compose. The system consists of three containers:
+
+| Container | Technology | Port | Role |
+|-----------|------------|------|------|
+| Frontend | Node.js / Express | 3000 | Serves HTML pages and SVG visualizations; fetches data from the backend API |
+| Backend | Spring Boot (Java 17) | 8080 | REST API layer; queries the database and returns JSON |
+| Database | MariaDB 11 | 3306 | Stores facility condition data; seeded from Statistics Canada dataset at container startup |
+
+Statistics Canada dataset (Table 34-10-0180-01) is loaded into the database via an SQL initialization script (`database/init/01-init.sql`) when the database container first starts. There is no live data ingestion at runtime.
+
+### Architecture Diagram
+
+> **Note:** GitLab's Mermaid renderer is currently on version 10.7 and does not support `architecture-beta` diagrams (requires v11+). The Mermaid code is provided below for reference, and a rendered screenshot is included beneath it. Rendered using [mermaid.live](https://mermaid.live).
+```
+
+```
+
+_Rendered architecture diagram:_
+
+[Screenshot — rendered the Mermaid code above at mermaid.live]
+
+---
+
+## Database Design
+
+### ER Diagram
+
+The current schema contains a single table, `FACILITY_CONDITION_DATA`, which stores the physical condition ratings of publicly owned culture, recreation, and sport facilities by province. Data is sourced from Statistics Canada Table 34-10-0180-01.
+```mermaid
+erDiagram
+  FACILITY_CONDITION_DATA {
+    int id PK
+    varchar province
+    int excellent
+    int good
+    int fair
+    int poor
+    timestamp created_at
+  }
+```
+
+> A database view `facility_condition_stats` is derived from this table at query time and adds computed percentage columns. It is not a stored table and has no separate ER representation.
+
+### Data Dictionary
+
+**Table: `facility_condition_data`**
+
+| Column | Type | Semantics | Constraints |
+|--------|------|-----------|-------------|
+| id | INT | Unique identifier for each province record | Primary Key, Auto-increment |
+| province | VARCHAR(100) | Name of the Canadian province or territory | NOT NULL |
+| excellent | INT | Count of facilities rated Excellent | DEFAULT 0 |
+| good | INT | Count of facilities rated Good | DEFAULT 0 |
+| fair | INT | Count of facilities rated Fair | DEFAULT 0 |
+| poor | INT | Count of facilities rated Poor | DEFAULT 0 |
+| created_at | TIMESTAMP | Timestamp when the record was inserted | DEFAULT current_timestamp |
+
+**Derived view: `facility_condition_stats`**
+
+This view extends `facility_condition_data` with the following computed columns. It is queried by the `/api/facilities/stats` endpoint.
+
+| Column | Type | Semantics |
+|--------|------|-----------|
+| total_facilities | INT | Sum of excellent + good + fair + poor for the province |
+| excellent_percent | DOUBLE | Percentage of facilities rated Excellent, rounded to 2 decimal places |
+| good_percent | DOUBLE | Percentage of facilities rated Good, rounded to 2 decimal places |
+| fair_percent | DOUBLE | Percentage of facilities rated Fair, rounded to 2 decimal places |
+| poor_percent | DOUBLE | Percentage of facilities rated Poor, rounded to 2 decimal places |
+
+---
+
+## RESTful API
+
+The backend exposes a REST API following CRUD principles. The base URL for all endpoints is `/api/facilities`. This table is updated each sprint as new endpoints are implemented.
+
+| HTTP Verb | CRUD operation | Endpoint | Purpose of Endpoint | User Story Title and Link | Sprint Implemented |
+|-----------|----------------|----------|---------------------|---------------------------|--------------------|
+|  |  |  |  |  |  |
