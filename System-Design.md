@@ -26,12 +26,22 @@ Statistics Canada dataset (Table 34-10-0180-01) is loaded into the database via 
 
 > **Note:** GitLab's Mermaid renderer is currently on version 10.7 and does not support `architecture-beta` diagrams (requires v11+). The Mermaid code is provided below for reference, and a rendered screenshot is included beneath it. Rendered using [mermaid.live](https://mermaid.live).
 ```
+architecture-beta
+  group icav(cloud)[ICAV Docker Compose]
 
+  service browser(internet)[User Browser]
+  service frontend(server)[Frontend Node Express port 3000] in icav
+  service backend(server)[Backend Spring Boot port 8080] in icav
+  service db(database)[Database MariaDB port 3306] in icav
+
+  browser:R --> L:frontend
+  frontend:R --> L:backend
+  backend:B --> T:db
 ```
 
 _Rendered architecture diagram:_
 
-[Screenshot — rendered the Mermaid code above at mermaid.live]
+![ICAV_Architecture_Diagram](uploads/1e9517a083c8906b23cd089d0885180c/ICAV_Architecture_Diagram.png){width=900 height=586}
 
 ---
 
