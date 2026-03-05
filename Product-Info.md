@@ -22,7 +22,7 @@
 
 ICAV is a data dashboard and visualization tool that provides users like Kimberly with easily digestible charts and maps for those who are less data-literate.
 
-The application is built on MariaDB, Spring Boot, and TypeScript/React. It ingests public Statistics Canada data on publicly owned culture, recreation, and sport facilities, processes it, and outputs interactive visualizations. Planned visualizations include stacked bar charts detailing facility conditions by province, and bubble scatter plots size-encoded by accessibility score and poor condition rating.
+The application is built on MariaDB, Spring Boot, and Node.js/Express. It ingests public Statistics Canada data on publicly owned culture, recreation, and sport facilities, processes it, and outputs interactive visualizations. Planned visualizations include stacked bar charts detailing facility conditions by province, and bubble scatter plots size-encoded by accessibility score and poor condition rating.
 
 ---
 
