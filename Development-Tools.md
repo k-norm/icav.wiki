@@ -4,6 +4,7 @@ title: Development Tools
 
 
 
+
 # Saffron Development Tools and Environment Setup
 
 This document outlines the development tools and environment setup required for the Saffron project.
@@ -49,8 +50,6 @@ docker compose up --build
 docker compose down
 docker compose up
 ```
-
-> _Note: The exact volume name will be confirmed once the compose.yaml is committed to the ICAV repo._
 
 ---
 
