@@ -1,6 +1,7 @@
 ---
 title: Languages and Libraries
 ---
+
 # Saffron Project Languages and Libraries
 
 ## Table of Contents
@@ -17,8 +18,7 @@ title: Languages and Libraries
 | Layer | Language | Purpose |
 |-------|----------|---------|
 | Backend | Java 17 | Server-side application logic |
-| Frontend | TypeScript | Type-safe JavaScript for UI logic |
-| Frontend | JavaScript | Runtime language (compiled from TypeScript) |
+| Frontend | JavaScript | Runtime language for UI and server logic |
 | Frontend | HTML/CSS | Page structure and styling |
 | Database | SQL | Database queries and schema |
 
@@ -43,21 +43,15 @@ title: Languages and Libraries
 
 | Library | Version | Purpose | Documentation |
 |---------|---------|---------|---------------|
-| React | 17.0.2 | UI component library | [React Docs](https://react.dev/) |
-| TypeScript | 4.3.2 | Type-safe JavaScript | [TypeScript Docs](https://www.typescriptlang.org/docs/) |
-| React Scripts | 5.0.1 | Build tooling (Create React App) | [CRA Docs](https://create-react-app.dev/) |
-| ESLint | 8.48.0 | Code linting | [ESLint Docs](https://eslint.org/docs/latest/) |
-| Prettier | 3.0.3 | Code formatting | [Prettier Docs](https://prettier.io/docs/en/) |
+| Express | 4.18.2 | Web server framework | [Express Docs](https://expressjs.com/) |
+| ESLint | 8.44.0 | Code linting | [ESLint Docs](https://eslint.org/docs/latest/) |
+| Jest | 29.6.1 | Unit testing | [Jest Docs](https://jestjs.io/) |
+| Supertest | 6.3.3 | HTTP endpoint testing | [Supertest Docs](https://github.com/ladjs/supertest) |
+| Nodemon | 2.0.22 | Dev server auto-restart | [Nodemon Docs](https://nodemon.io/) |
 
 ### Visualization Libraries
 
-> _Specific libraries will be confirmed once the placeholder app is committed. The following are the planned candidates based on project requirements._
-
-| Library | Purpose | Documentation |
-|---------|---------|---------------|
-| ECharts (echarts-for-react) | Bar, scatter, heatmap, radar, bubble charts | [ECharts Docs](https://echarts.apache.org/en/index.html) |
-| Chart.js (react-chartjs-2) | Lightweight bar and line charts | [Chart.js Docs](https://www.chartjs.org/docs/latest/) |
-| Leaflet | Interactive maps (if geographic overlays required) | [Leaflet Docs](https://leafletjs.com/) |
+No visualization library is currently in use. Charts are rendered using plain SVG via the browser's built-in JavaScript SVG API. This section will be updated when a library is adopted.
 
 ---
 
