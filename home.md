@@ -16,7 +16,7 @@
 
 ICAV is a web application that helps infrastructure policy analysts explore the physical condition and accessibility of publicly owned culture, recreation, and sport facilities across Canada. It combines two Statistics Canada datasets to surface regional disparities and support evidence-based investment decisions.
 
-The application is built with a React/TypeScript frontend, Spring Boot backend, MariaDB database, and deployed via Docker Compose.
+The application is built with a Node.js/Express frontend, Spring Boot backend, MariaDB database, and deployed via Docker Compose.
 
 ### Product Pitch
 
@@ -33,6 +33,7 @@ See the [Product Info](/Product-Info) wiki page for the full project description
 - [Background Knowledge Resources](/Required-Domain-Knowledge)
 - [Docker Setup Instructions](/Docker-Setup-Instructions)
 - [Code Review Checklist](/Code-Review)
+- [System Design](/System-Design)
 
 ---
 
