@@ -2,7 +2,7 @@
 
 - [Sprint 5 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2345)
 - Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
-  - one
+  - [Merge Request 4](!4) Used code checklist to review MR. Did not have unit tests, but after conversing with team I accepted since tests were being made. If tests fail will unaccept.
   - two
   - three
 - [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
@@ -44,6 +44,33 @@ Use this template for your table
 ### User story composition (25)
 
 ### Agile Meetings (5)
+
+**MAR 5**
+***Sprint Retrospective***
+What went well: 
+
+- Everything was assigned good 
+- additional user stories 
+- Planning was good 
+- Clear idea of what topic and everyone came prepared 
+- detailed user stories 
+- Wiki was updated very well and efficiently 
+- Consistent with the wiki 
+- got the user stories from the highest priority epic so it is well structured 
+ 
+
+What could be improved: 
+
+- Could have started earlier, left a little late (Thursday) 
+- Some of the work depends on others, so try to coordinate earlier (last week it was a special case) 
+
+
+New implementations: 
+
+- Tuesday 9pm product backlog meeting and current sprint meeting
+
+***General Meeting***
+![image](uploads/5e74c79aea2723e1f90e2c318fbcb6ec/image.png){width=718 height=572} 
 
 ---
 
