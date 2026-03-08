@@ -46,7 +46,9 @@ Use this template for your table
 ### Agile Meetings (5)
 
 **MAR 5**
-***Sprint Retrospective***
+
+**Sprint Retrospective**
+
 What went well: 
 
 - Everything was assigned good 
@@ -69,7 +71,8 @@ New implementations:
 
 - Tuesday 9pm product backlog meeting and current sprint meeting
 
-***General Meeting***
+**General Meeting**
+
 ![image](uploads/5e74c79aea2723e1f90e2c318fbcb6ec/image.png){width=718 height=572} 
 
 ---
