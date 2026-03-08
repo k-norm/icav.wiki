@@ -29,7 +29,7 @@ Use this template for your table
 
 | HTTP Verb | CRUD operation | Endpoint | Purpose of Endpoint | User Story Title and Link | Sprint Implemented |
 |-----------|----------------|----------|---------------------|---------------------------|--------------------|
-|  |  |  |  |  |  |
+| GET | Read | /api/facilities/condition | GET endpoint to retrieve facility condition data by province | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
 
 ### User Story (25)
 
