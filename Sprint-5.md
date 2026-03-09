@@ -235,11 +235,11 @@ New implementations:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- [!6 Backend Tests for Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/6) - Implemented backend unit tests that use mocks to fake the database. Also fixed the issue with the yml file not being able to parse the files. 
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- User story: Backend tests
 
 **Git Activity:**
 
