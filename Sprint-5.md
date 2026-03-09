@@ -72,9 +72,7 @@ Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.htm
    - Required minimum test coverage: **30%**  
    - Actual coverage achieved: **64%**  
    - Since the service is small, high coverage was achieved with minimal tests.
-
-
----
+![Screenshot_2026-03-09_at_1.03.06_PM](uploads/368d7c21010d1740d5d036ddeadfece0/Screenshot_2026-03-09_at_1.03.06_PM.png){width=900 height=154}
 </details>
 
 ## Technology Use (10)
