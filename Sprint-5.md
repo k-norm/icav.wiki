@@ -32,6 +32,51 @@
 
 ### User Story (25)
 
+<details>
+<summary>Unit Tests</summary>
+
+#### Frontend Tests
+
+
+#### Backend Tests
+
+**How to Run:**
+```bash
+cd backend
+gradle test
+```
+Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.html
+
+**Purpose:**  
+   Test `FacilityConditionService` logic without connecting to a real database.
+
+**Mocks Used:**  
+   - `@Mock FacilityConditionRepository` – creates a fake repository to control test data.  
+   - `@InjectMocks FacilityConditionService` – creates the real service but injects the mocked repository.
+
+**Initialization:**  
+   - `MockitoAnnotations.openMocks(this)` – activates mocks and performs injection.
+
+**Test Setup:**  
+   - Create sample test data:
+     ```java
+     FacilityConditionData data = new FacilityConditionData("Ontario", 100, 50, 30, 20);
+     ```
+   - Define mock behavior:
+     ```java
+     when(facilityConditionRepository.findAllByOrderByProvinceAsc())
+         .thenReturn(List.of(data));
+     ```
+
+**Coverage Notes:**  
+   - Required minimum test coverage: **30%**  
+   - Actual coverage achieved: **64%**  
+   - Since the service is small, high coverage was achieved with minimal tests.
+
+
+---
+</details>
+
 ## Technology Use (10)
 
 ### Containers (5)
