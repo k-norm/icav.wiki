@@ -9,6 +9,6 @@ Our app is hosted on [https://saffron-site.socs.uoguelph.ca/](https://saffron-si
 1. Verify deployment by visiting the website.
 
 ## More info
-- If changes have been made to the database structure it must be reset. Use `sudo docker rm [db]` to remove the database or `sudo docker compose down --volumes` to stop all containers and remove the database.
+- If changes have been made to the database structure it must be reset. Use `sudo docker rm icav_db_data` to remove the database or `sudo docker compose down --volumes` to stop all containers and remove the database.
 - To check how much space docker is using: `sudo docker system df`.
 - 
