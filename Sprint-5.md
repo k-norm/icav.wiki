@@ -30,6 +30,299 @@
 | GET | Read | /api/facilities/condition | GET endpoint to retrieve facility condition data by province | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
 | GET | Read | /api/facilities/stats | GET endpoint to retrieve facility condition statistics with percentages | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
 
+### Implementation Details (10)
+
+#### Bar Chart, Table, and Statistics Features
+
+This section documents the implementation of the facility condition visualization features: stacked bar chart, data table, and statistics dashboard.
+
+##### Database Schema and Data Model
+
+**Facility Condition Data Table:**
+
+```sql
+CREATE TABLE facility_condition_data (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    province VARCHAR(255) NOT NULL,
+    excellent INT NOT NULL,
+    good INT NOT NULL,
+    fair INT NOT NULL,
+    poor INT NOT NULL
+);
+```
+
+**Sample Data:**
+
+```sql
+INSERT INTO facility_condition_data (province, excellent, good, fair, poor) VALUES
+('Ontario', 850, 720, 480, 150),
+('Quebec', 780, 650, 420, 130),
+('British Columbia', 620, 550, 380, 120);
+-- ... additional provinces
+```
+
+**Statistics View:**
+
+```sql
+CREATE VIEW facility_condition_stats AS
+SELECT
+    province,
+    excellent,
+    good,
+    fair,
+    poor,
+    (excellent + good + fair + poor) as total_facilities,
+    ROUND((excellent / (excellent + good + fair + poor)) * 100, 2) as excellent_percent,
+    ROUND((good / (excellent + good + fair + poor)) * 100, 2) as good_percent,
+    ROUND((fair / (excellent + good + fair + poor)) * 100, 2) as fair_percent,
+    ROUND((poor / (excellent + good + fair + poor)) * 100, 2) as poor_percent
+FROM facility_condition_data;
+```
+
+##### Backend Implementation
+
+**JPA Entity:**
+
+```java
+@Entity
+@Table(name = "facility_condition_data")
+public class FacilityConditionData {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+
+    @Column(nullable = false)
+    private String province;
+
+    @Column(nullable = false)
+    private int excellent;
+
+    @Column(nullable = false)
+    private int good;
+
+    @Column(nullable = false)
+    private int fair;
+
+    @Column(nullable = false)
+    private int poor;
+
+    // Getters and setters...
+}
+```
+
+**Repository Layer:**
+
+```java
+@Repository
+public interface FacilityConditionRepository extends JpaRepository<FacilityConditionData, Long> {
+    List<FacilityConditionData> findAllByOrderByProvinceAsc();
+}
+```
+
+**Service Layer:**
+
+```java
+@Service
+public class FacilityConditionService {
+
+    @Autowired
+    private FacilityConditionRepository repository;
+
+    public List<FacilityConditionData> getFacilityConditionByProvince() {
+        return repository.findAllByOrderByProvinceAsc();
+    }
+
+    public List<FacilityConditionStats> getFacilityConditionStats() {
+        return repository.findAllByOrderByProvinceAsc().stream()
+            .map(this::calculateStats)
+            .collect(Collectors.toList());
+    }
+
+    private FacilityConditionStats calculateStats(FacilityConditionData data) {
+        int total = data.getExcellent() + data.getGood() + data.getFair() + data.getPoor();
+        return new FacilityConditionStats(
+            data.getProvince(),
+            data.getExcellent(), data.getGood(), data.getFair(), data.getPoor(),
+            total,
+            Math.round((data.getExcellent() * 100.0f) / total * 100) / 100.0f,
+            Math.round((data.getGood() * 100.0f) / total * 100) / 100.0f,
+            Math.round((data.getFair() * 100.0f) / total * 100) / 100.0f,
+            Math.round((data.getPoor() * 100.0f) / total * 100) / 100.0f
+        );
+    }
+}
+```
+
+**Controller Layer:**
+
+```java
+@RestController
+@RequestMapping("/api/facilities")
+public class FacilityConditionController {
+
+    @Autowired
+    private FacilityConditionService service;
+
+    @GetMapping("/condition")
+    public List<FacilityConditionData> getFacilityCondition() {
+        return service.getFacilityConditionByProvince();
+    }
+
+    @GetMapping("/stats")
+    public List<FacilityConditionStats> getFacilityConditionStats() {
+        return service.getFacilityConditionStats();
+    }
+}
+```
+
+##### Frontend Implementation
+
+**Bar Chart Visualization (SVG):**
+
+```javascript
+function renderChart(data) {
+    const chartContainer = document.getElementById('chart');
+    // SVG dimensions and setup...
+    const margin = { top: 20, right: 20, bottom: 160, left: 60 };
+    const width = chartContainer.clientWidth - margin.left - margin.right;
+    const height = 500 - margin.top - margin.bottom;
+
+    // Create SVG
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('width', chartContainer.clientWidth);
+    svg.setAttribute('height', margin.top + height + margin.bottom);
+
+    // Colors for stacked bars
+    const colors = {
+        excellent: '#8884d8',
+        good: '#82ca9d',
+        fair: '#ffc658',
+        poor: '#ff8042'
+    };
+
+    // Render stacked bars for each province
+    data.forEach((d, i) => {
+        const x = i * barSpacing + (barSpacing - barWidth) / 2;
+        let y = height;
+
+        const segments = [
+            { value: d.excellent, color: colors.excellent, label: 'Excellent' },
+            { value: d.good, color: colors.good, label: 'Good' },
+            { value: d.fair, color: colors.fair, label: 'Fair' },
+            { value: d.poor, color: colors.poor, label: 'Poor' }
+        ];
+
+        segments.forEach(seg => {
+            const segHeight = seg.value * scale;
+            const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+            rect.setAttribute('x', x);
+            rect.setAttribute('y', y - segHeight);
+            rect.setAttribute('width', barWidth);
+            rect.setAttribute('height', segHeight);
+            rect.setAttribute('fill', seg.color);
+            rect.setAttribute('stroke', 'white');
+            rect.setAttribute('stroke-width', '1');
+            g.appendChild(rect);
+            y -= segHeight;
+        });
+    });
+}
+```
+
+**Data Table Implementation:**
+
+```javascript
+function renderTable(data) {
+    const container = document.getElementById('table-container');
+    let html = '<table>';
+    html += '<thead><tr>';
+    html += '<th>Province</th><th>Excellent</th><th>Good</th><th>Fair</th><th>Poor</th><th>Total</th>';
+    html += '</tr></thead><tbody>';
+
+    data.forEach(d => {
+        const total = d.excellent + d.good + d.fair + d.poor;
+        html += '<tr>';
+        html += '<td>' + d.province + '</td>';
+        html += '<td>' + d.excellent.toLocaleString() + '</td>';
+        html += '<td>' + d.good.toLocaleString() + '</td>';
+        html += '<td>' + d.fair.toLocaleString() + '</td>';
+        html += '<td>' + d.poor.toLocaleString() + '</td>';
+        html += '<td><strong>' + total.toLocaleString() + '</strong></td>';
+        html += '</tr>';
+    });
+
+    html += '</tbody></table>';
+    container.innerHTML = html;
+}
+```
+
+**Statistics Dashboard:**
+
+```javascript
+function renderStats(data) {
+    const container = document.getElementById('stats-container');
+    let html = '<table>';
+    html += '<thead>';
+    html += '<tr>';
+    html += '<th class="province-cell">Province</th>';
+    html += '<th>Excellent (Count)</th><th>Excellent (%)</th>';
+    html += '<th>Good (Count)</th><th>Good (%)</th>';
+    html += '<th>Fair (Count)</th><th>Fair (%)</th>';
+    html += '<th>Poor (Count)</th><th>Poor (%)</th>';
+    html += '<th>Total</th>';
+    html += '</tr></thead><tbody>';
+
+    data.forEach(d => {
+        html += '<tr>';
+        html += '<td class="province-cell">' + d.province + '</td>';
+        html += '<td>' + d.excellent.toLocaleString() + '</td>';
+        html += '<td>' + d.excellent_percent.toFixed(2) + '%</td>';
+        // ... additional columns for good, fair, poor
+        html += '<td><strong>' + d.total_facilities.toLocaleString() + '</strong></td>';
+        html += '</tr>';
+    });
+
+    html += '</tbody></table>';
+    container.innerHTML = html;
+}
+```
+
+##### Key Features Implemented
+
+1. **Stacked Bar Chart:**
+   - SVG-based visualization with hover effects
+   - Color-coded segments (Excellent: purple, Good: green, Fair: yellow, Poor: red)
+   - Staggered province labels to prevent overlap
+   - Interactive tooltips showing segment values
+2. **Data Table:**
+   - Clean HTML table with province-wise facility counts
+   - Number formatting with commas for readability
+   - Highlighted total column
+   - Responsive design with alternating row colors
+3. **Statistics Dashboard:**
+   - Comprehensive table showing both counts and percentages
+   - Overall summary section with national aggregates
+   - Facility condition category definitions
+   - Professional styling with proper spacing and typography
+
+##### API Endpoints
+
+- `GET /api/facilities/condition` - Raw facility condition data by province
+- `GET /api/facilities/stats` - Processed statistics with percentage calculations
+
+##### Frontend Routes
+
+- `/chart/condition` - Interactive stacked bar chart
+- `/table/condition` - Data table view
+- `/stats/condition` - Statistics dashboard with percentages
+
+##### Technologies Used
+
+- **Backend:** Spring Boot 3.2.2, Spring Data JPA, MariaDB
+- **Frontend:** Node.js/Express, Vanilla JavaScript, SVG for charts
+- **Database:** MariaDB 11 with initialization scripts
+- **Containerization:** Docker Compose for development and deployment
+
 ### User Story (25)
 
 <details>
@@ -37,42 +330,49 @@
 
 #### Frontend Tests
 
-
 #### Backend Tests
 
 **How to Run:**
+
 ```bash
 cd backend
 gradle test
 ```
+
 Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.html
 
-**Purpose:**  
-   Test `FacilityConditionService` logic without connecting to a real database.
+**Purpose:**\
+Test `FacilityConditionService` logic without connecting to a real database.
 
-**Mocks Used:**  
-   - `@Mock FacilityConditionRepository` – creates a fake repository to control test data.  
-   - `@InjectMocks FacilityConditionService` – creates the real service but injects the mocked repository.
+**Mocks Used:**
 
-**Initialization:**  
-   - `MockitoAnnotations.openMocks(this)` – activates mocks and performs injection.
+- `@Mock FacilityConditionRepository` – creates a fake repository to control test data.
+- `@InjectMocks FacilityConditionService` – creates the real service but injects the mocked repository.
 
-**Test Setup:**  
-   - Create sample test data:
-     ```java
-     FacilityConditionData data = new FacilityConditionData("Ontario", 100, 50, 30, 20);
-     ```
-   - Define mock behavior:
-     ```java
-     when(facilityConditionRepository.findAllByOrderByProvinceAsc())
-         .thenReturn(List.of(data));
-     ```
+**Initialization:**
 
-**Coverage Notes:**  
-   - Required minimum test coverage: **30%**  
-   - Actual coverage achieved: **64%**  
-   - Since the service is small, high coverage was achieved with minimal tests.
-![Screenshot_2026-03-09_at_1.49.20_PM](uploads/e5e0bd2b01b0c67e4bde9fe6af95f1c1/Screenshot_2026-03-09_at_1.49.20_PM.png){width=900 height=198}
+- `MockitoAnnotations.openMocks(this)` – activates mocks and performs injection.
+
+**Test Setup:**
+
+- Create sample test data:
+
+  ```java
+  FacilityConditionData data = new FacilityConditionData("Ontario", 100, 50, 30, 20);
+  ```
+- Define mock behavior:
+
+  ```java
+  when(facilityConditionRepository.findAllByOrderByProvinceAsc())
+      .thenReturn(List.of(data));
+  ```
+
+**Coverage Notes:**
+
+- Required minimum test coverage: **30%**
+- Actual coverage achieved: **64%**
+- Since the service is small, high coverage was achieved with minimal tests. ![Screenshot_2026-03-09_at_1.49.20_PM](uploads/e5e0bd2b01b0c67e4bde9fe6af95f1c1/Screenshot_2026-03-09_at_1.49.20_PM.png){width="900" height="198"}
+
 </details>
 
 ## Technology Use (10)
@@ -91,31 +391,29 @@ Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.htm
 
 **Sprint Retrospective**
 
-What went well: 
+What went well:
 
-- Everything was assigned good 
-- additional user stories 
-- Planning was good 
-- Clear idea of what topic and everyone came prepared 
-- detailed user stories 
-- Wiki was updated very well and efficiently 
-- Consistent with the wiki 
-- got the user stories from the highest priority epic so it is well structured 
- 
+- Everything was assigned good
+- additional user stories
+- Planning was good
+- Clear idea of what topic and everyone came prepared
+- detailed user stories
+- Wiki was updated very well and efficiently
+- Consistent with the wiki
+- got the user stories from the highest priority epic so it is well structured
 
-What could be improved: 
+What could be improved:
 
-- Could have started earlier, left a little late (Thursday) 
-- Some of the work depends on others, so try to coordinate earlier (last week it was a special case) 
+- Could have started earlier, left a little late (Thursday)
+- Some of the work depends on others, so try to coordinate earlier (last week it was a special case)
 
-
-New implementations: 
+New implementations:
 
 - Tuesday 9pm product backlog meeting and current sprint meeting
 
 **General Meeting**
 
-![image](uploads/5e74c79aea2723e1f90e2c318fbcb6ec/image.png){width=718 height=572} 
+![image](uploads/5e74c79aea2723e1f90e2c318fbcb6ec/image.png){width="718" height="572"}
 
 ---
 
@@ -218,15 +516,20 @@ New implementations:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- [Stacked Bar Chart Implementation](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) - Implemented interactive SVG-based stacked bar chart visualization showing facility condition data by province with color-coded segments (Excellent: purple, Good: green, Fair: yellow, Poor: red)
+- [Data Table View](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) - Created clean HTML table displaying facility condition counts by province with proper number formatting and responsive design
+- [Statistics Dashboard](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) - Built comprehensive statistics page with percentage calculations, facility condition category definitions, and overall summary aggregations
+- [Database Integration](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) - Migrated from hardcoded data to MariaDB database with JPA entities, repository pattern, and service layer calculations
+- [Deployment Configuration](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/7) - Created production-ready docker-compose file for deployment with proper MariaDB configuration and service dependencies
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Implementation Details Documentation](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/wikis/Wiki) - Added comprehensive technical documentation covering database schema, backend implementation (JPA/Service/Controller), frontend visualizations, and API endpoints with code snippets
+- [System Design Updates](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/wikis/Wiki) - Updated RESTful API table with new endpoints and implementation details
 
 **Git Activity:**
 
-- [Commits by Chehak](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main?author=Chehak%20Chopra)
+- [Commits by Chehak](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/feature/stacked-bar-chart-and-stats?author=Chehak%20Chopra)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/choprac/activity) for @choprac
 
 ---
@@ -235,7 +538,7 @@ New implementations:
 
 **Code Contributions:**
 
-- [!6 Backend Tests for Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/6) - Implemented backend unit tests that use mocks to fake the database. Also fixed the issue with the yml file not being able to parse the files. 
+- [!6 Backend Tests for Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/6) - Implemented backend unit tests that use mocks to fake the database. Also fixed the issue with the yml file not being able to parse the files.
 
 **Wiki Contributions:**
 
@@ -247,3 +550,4 @@ New implementations:
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
+
