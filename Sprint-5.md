@@ -546,12 +546,12 @@ New implementations:
 ### Lucas Scott
 
 **Code Contributions:**
+- [MR 4](!4) - Reviewed the merge request for submission
 
-- [MR](url) - Description
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Added meeting notes on this page for the multiple meetings we had
 
 **Git Activity:**
 
