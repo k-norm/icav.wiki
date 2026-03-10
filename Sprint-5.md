@@ -28,6 +28,8 @@
 
 ### User Story (25)
 
+Below screen recording shows the visual representation of(stacked bar graph) the facility condition statistics by province. 
+
 ![Screen Recording 2026-03-09 at 8.26.02 PM.mp4](uploads/a271e63e0394621f14468fa562c6704f/Screen_Recording_2026-03-09_at_8.26.02_PM.mp4)
 
 ### Implementation Details
