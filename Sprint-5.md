@@ -28,7 +28,7 @@
 
 ### User Story (25)
 
-Below screen recording shows the visual representation of(stacked bar graph) the facility condition statistics by province. 
+Below screen recording shows the visual representation of(stacked bar graph) the facility condition statistics by province.
 
 ![Screen Recording 2026-03-09 at 8.26.02 PM.mp4](uploads/a271e63e0394621f14468fa562c6704f/Screen_Recording_2026-03-09_at_8.26.02_PM.mp4)
 
@@ -375,7 +375,13 @@ Test `FacilityConditionService` logic without connecting to a real database.
 - Actual coverage achieved: **64%**
 - Since the service is small, high coverage was achieved with minimal tests. ![Screenshot_2026-03-09_at_1.49.20_PM](uploads/e5e0bd2b01b0c67e4bde9fe6af95f1c1/Screenshot_2026-03-09_at_1.49.20_PM.png){width="900" height="198"}
 
+#### **Pipeline  -** 
+
+Below screenshot is proof that our pipeline passes for both linters and tests. The merge will fail if any of the tests or linters fail.
 </details>
+
+
+![image.png](uploads/f65fdc2220d3c3545e895bb707ada4b8/image.png){width=900 height=538}
 
 ## Technology Use (10)
 
