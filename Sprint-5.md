@@ -529,11 +529,12 @@ New implementations:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Worked on the RESTful service description and filled out the required endpoints in the table format in RESTful service definition section. 
+- Reviewed merge requests to make sure the code follows proper coding standards and it works properly.
 
 **Git Activity:**
 
