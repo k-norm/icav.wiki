@@ -8,7 +8,7 @@
 - [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
 - [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
 - [Burndown chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/cadences/165/iterations/3001)
-- Provide a link to the GitLab [**analytics dashboard**](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/dashboards):
+- Provide a link to the GitLab [analytics dashboard](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/dashboards):
   * [Productivity metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/productivity_analytics?group_id=cis3760w26/saffron&merged_after=2026-01-31T00:00:00Z&merged_before=2026-03-02T23:59:59Z)
   * [Contribution metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics)
 - Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
@@ -396,11 +396,12 @@ Test `FacilityConditionService` logic without connecting to a real database.
 #### **Pipeline**
 
 Below screenshot is proof that our pipeline passes for both linters and tests. The merge will fail if any of the tests or linters fail.
+
+Check this [link](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/241401) and open tests to know more on code coverage and test suites.
+
 </details>
 
 ![image.png](uploads/f65fdc2220d3c3545e895bb707ada4b8/image.png){width="900" height="538"}
-
-## 
 
 ![image.png](uploads/87d53d3b6223a1e40b8ad1d8a3972e64/image.png){width="900" height="552"}
 
@@ -413,6 +414,8 @@ All containers (frontend, backend and database) are running.
 ![image.png](uploads/c675f9c6998381ae38fc6535700f835f/image.png){width="900" height="552"}
 
 ### Deployment (5)
+
+---
 
 ## Scrum process (30)
 
