@@ -379,7 +379,7 @@ Test `FacilityConditionService` logic without connecting to a real database.
 
 Below screenshot is proof that our pipeline passes for both linters and tests. The merge will fail if any of the tests or linters fail.
 
-[pipeline information](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/241401).
+[pipeline information](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/241401). - check link and open tests to know more on code coverage and test suites.
 
 </details>
 
