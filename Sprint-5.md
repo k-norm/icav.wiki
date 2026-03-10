@@ -399,11 +399,9 @@ Below screenshot is proof that our pipeline passes for both linters and tests. T
 
 Check this [link](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/241401) and open tests to know more on code coverage and test suites.
 
+![image.png](/groups/cis3760w26/saffron/-/wikis/uploads/f65fdc2220d3c3545e895bb707ada4b8/image.png){width="900" height="538"}![image.png](/groups/cis3760w26/saffron/-/wikis/uploads/87d53d3b6223a1e40b8ad1d8a3972e64/image.png){width="900" height="552"}
+
 </details>
-
-![image.png](uploads/f65fdc2220d3c3545e895bb707ada4b8/image.png){width="900" height="538"}
-
-![image.png](uploads/87d53d3b6223a1e40b8ad1d8a3972e64/image.png){width="900" height="552"}
 
 ## Technology Use (10)
 
@@ -421,7 +419,41 @@ All containers (frontend, backend and database) are running.
 
 ### User story composition (25)
 
+<details>
+<summary>
+
+cis3760w26/saffron/icav#3+
+
+</summary>
+As a Parks and Recreation Manager, I want to view a stacked bar chart showing facility condition mix (Excellent, Good, Fair, Poor) by province or territory so that I can quickly compare infrastructure quality across regions.
+
+## Definition of Done
+
+**1. Acceptance Criteria:**
+
+* [ ] Chart displays the expected condition categories: Excellent, Good, Fair, Poor
+* [ ] Data is grouped by province/territory.
+* [ ] Uses the provided dataset(s) for the chart.
+
+**2. Code Quality:**
+
+* [ ] Code is reviewed and approved by one other team member.
+* [ ] Code adheres to the project's coding standards and guidelines.
+* [ ] Unit tests are written for all new code.
+* [ ] No linting or static analysis errors.
+
+**3. Testing:**
+
+* [ ] All unit tests pass.
+* [ ] Manual testing is performed and documented.
+
+**4. Deployment:**
+
+* [ ] The feature is merged to development, then to main. From there, it's deployed to the team server.
+
 ### Agile Meetings (5)
+
+</details>
 
 **Thursday, March 5 @ 1 - 2:20 pm**
 
