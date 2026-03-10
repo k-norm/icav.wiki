@@ -30,7 +30,11 @@
 | GET | Read | /api/facilities/condition | GET endpoint to retrieve facility condition data by province | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
 | GET | Read | /api/facilities/stats | GET endpoint to retrieve facility condition statistics with percentages | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
 
-### Implementation Details (10)
+### 
+
+### User Story (25)
+
+### Implementation Details 
 
 #### Bar Chart, Table, and Statistics Features
 
@@ -319,11 +323,11 @@ function renderStats(data) {
 ##### Technologies Used
 
 - **Backend:** Spring Boot 3.2.2, Spring Data JPA, MariaDB
-- **Frontend:** Node.js/Express, Vanilla JavaScript, SVG for charts
+- **Frontend:** Node.js/Express, JavaScript, SVG for charts
 - **Database:** MariaDB 11 with initialization scripts
 - **Containerization:** Docker Compose for development and deployment
 
-### User Story (25)
+### 
 
 <details>
 <summary>Unit Tests</summary>
