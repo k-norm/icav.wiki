@@ -29,6 +29,7 @@ See the [Product Info](/Product-Info) wiki page for the full project description
 - [Coding Conventions](/Code-Standards)
 - [Team Communication](/Communication-and-Conflict-Resolution)
 - [Development Tools](/Development-Tools)
+- [Deployment Instructions](/Deployment-Instructions)
 - [Languages and Third Party Libraries](/Languages-and-Libraries)
 - [Background Knowledge Resources](/Required-Domain-Knowledge)
 - [Docker Setup Instructions](/Docker-Setup-Instructions)
