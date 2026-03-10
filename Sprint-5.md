@@ -534,7 +534,6 @@ New implementations:
 **Wiki Contributions:**
 
 - [RESTful service table: Row 1](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-5/diff?version_id=78df57c6edd0bce8d443c0d0225a07219a6dc441) and [RESTful service table: Row 2](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-5/diff?version_id=b5a9f48490a891b5d6aa6b4df63f9bd9e059e4a8)- Worked on the RESTful service description and filled out the required endpoints in the table format in RESTful service definition section. 
-- Reviewed merge requests to make sure the code follows proper coding standards and it works properly.
 
 **Git Activity:**
 
