@@ -377,6 +377,10 @@ Test `FacilityConditionService` logic without connecting to a real database.
 
 ### Containers (5)
 
+All containers ( frontend, backend and database) are running.
+
+![image.png](uploads/c675f9c6998381ae38fc6535700f835f/image.png){width=900 height=552}
+
 ### Deployment (5)
 
 ## Scrum process (30)
