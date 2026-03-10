@@ -17,11 +17,7 @@
 
 ## Development (60)
 
-### System Design (35)
-
-#### Architecture (15)
-
-#### Database Design (10)
+* See https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design for system design, architecture, and database design.
 
 #### RESTful service definition (10)
 
@@ -30,11 +26,9 @@
 | GET | Read | /api/facilities/condition | GET endpoint to retrieve facility condition data by province | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
 | GET | Read | /api/facilities/stats | GET endpoint to retrieve facility condition statistics with percentages | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
 
-### 
-
 ### User Story (25)
 
-### Implementation Details 
+### Implementation Details
 
 #### Bar Chart, Table, and Statistics Features
 
