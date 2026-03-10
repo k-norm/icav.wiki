@@ -2,9 +2,9 @@
 
 - [Sprint 5 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2345)
 - Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
-  - [Merge Request 4](!4) Used code checklist to review MR. Did not have unit tests, but after conversing with team I accepted since tests were being made. If tests fail will unaccept.
-  - [Merge Request 5](!5) Used code checklist. This merge appends test cases to Merge Request 4
-  - three
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/5+
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/6+
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/7+
 - [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
 - [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
 - [Burndown chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/cadences/165/iterations/3001)
@@ -12,6 +12,8 @@
   * [Productivity metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/productivity_analytics?group_id=cis3760w26/saffron&merged_after=2026-01-31T00:00:00Z&merged_before=2026-03-02T23:59:59Z)
   * [Contribution metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics)
 - Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
+
+---
 
 # Information and Links for Sprint 5 requirements
 
@@ -28,7 +30,7 @@
 
 ### User Story (25)
 
-Below screen recording shows the visual representation of(stacked bar graph) the facility condition statistics by province.
+Below screen recording shows the visual representation (stacked bar graph) of the facility condition statistics by province.
 
 ![Screen Recording 2026-03-09 at 8.26.02 PM.mp4](uploads/a271e63e0394621f14468fa562c6704f/Screen_Recording_2026-03-09_at_8.26.02_PM.mp4)
 
@@ -325,12 +327,28 @@ function renderStats(data) {
 - **Database:** MariaDB 11 with initialization scripts
 - **Containerization:** Docker Compose for development and deployment
 
-### 
+#### Unit Tests
 
 <details>
-<summary>Unit Tests</summary>
+<summary></summary>
 
 #### Frontend Tests
+
+Frontend unit tests cover bar rendering logic, condition colour mapping, and API error handling. Tests are written in Jest using `@jest-environment node`.
+
+**How to Run:**
+
+```bash
+cd frontend 
+npm install
+npm test
+```
+
+**To View Coverage**: `npm test -- --coverage --coverageReporters=text`
+
+The current coverage is \~35.71%.
+
+![Screenshot 2026-03-09 at 9.06.24 PM.png](uploads/18ed843228fa52dca904b388375562bc/Screenshot_2026-03-09_at_9.06.24_PM.png){width="643" height="284"}
 
 #### Backend Tests
 
@@ -375,12 +393,9 @@ Test `FacilityConditionService` logic without connecting to a real database.
 - Actual coverage achieved: **64%**
 - Since the service is small, high coverage was achieved with minimal tests. ![Screenshot_2026-03-09_at_1.49.20_PM](uploads/e5e0bd2b01b0c67e4bde9fe6af95f1c1/Screenshot_2026-03-09_at_1.49.20_PM.png){width="900" height="198"}
 
-#### **Pipeline -**
+#### **Pipeline**
 
 Below screenshot is proof that our pipeline passes for both linters and tests. The merge will fail if any of the tests or linters fail.
-
-[pipeline information](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/241401). - check link and open tests to know more on code coverage and test suites.
-
 </details>
 
 ![image.png](uploads/f65fdc2220d3c3545e895bb707ada4b8/image.png){width="900" height="538"}
@@ -393,7 +408,7 @@ Below screenshot is proof that our pipeline passes for both linters and tests. T
 
 ### Containers (5)
 
-All containers ( frontend, backend and database) are running.
+All containers (frontend, backend and database) are running.
 
 ![image.png](uploads/c675f9c6998381ae38fc6535700f835f/image.png){width="900" height="552"}
 
@@ -405,29 +420,29 @@ All containers ( frontend, backend and database) are running.
 
 ### Agile Meetings (5)
 
-**MAR 5**
+**Thursday, March 5 @ 1 - 2:20 pm**
 
 **Sprint Retrospective**
 
 What went well:
 
-- Everything was assigned good
-- additional user stories
-- Planning was good
-- Clear idea of what topic and everyone came prepared
-- detailed user stories
+- Everything was assigned well
+- Included additional user stories
+- Planning was good and thorough
+- Clear idea of what topic we wanted and everyone came prepared
+- The user stories were detailed
 - Wiki was updated very well and efficiently
-- Consistent with the wiki
-- got the user stories from the highest priority epic so it is well structured
+- Consistent use of the wiki
+- Got the user stories from the highest priority epic, so it is well structured
 
 What could be improved:
 
-- Could have started earlier, left a little late (Thursday)
-- Some of the work depends on others, so try to coordinate earlier (last week it was a special case)
+- Could have started earlier, left it a little late (Thursday)
+- Some of the work depends on others, so try to coordinate earlier. (Last week was a special case.)
 
 New implementations:
 
-- Tuesday 9pm product backlog meeting and current sprint meeting
+- Tuesday 9 pm product backlog meeting and current sprint meeting.
 
 **General Meeting**
 
@@ -517,11 +532,11 @@ New implementations:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/5 - Wrote frontend unit tests for the StackedBarChart component.
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Created the initial Sprint 5 wiki page and issues board. Documented frontend unit test implementation.
 
 **Git Activity:**
 
