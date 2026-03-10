@@ -424,6 +424,7 @@ All containers (frontend, backend and database) are running.
 ![image.png](uploads/c675f9c6998381ae38fc6535700f835f/image.png){width="900" height="552"}
 
 ### Deployment (5)
+[Deployment wiki page](/Deployment-Instructions)
 
 ---
 
@@ -567,7 +568,7 @@ New implementations:
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Deployment Instructions](/Deployment-Instructions) - Wiki for how to deploy
 
 **Git Activity:**
 
