@@ -7,7 +7,6 @@ This project follows a 3-tier architecture, with each tier corresponding to a se
 - **Frontend** (Node.js/Express) — running on http://localhost:3000
 - **Backend** (Spring Boot API) — running on http://localhost:8080
 - **Database** (MariaDB with init SQL)
-- **Swag** (nginx + Let's Encrypt) — production reverse proxy
 
 **Compose Files:** `docker-compose.yml` for development, `compose.deploy.yaml` for production
 
