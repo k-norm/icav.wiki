@@ -34,7 +34,12 @@ Below screen recording shows the visual representation (stacked bar graph) of th
 
 ![Screen Recording 2026-03-09 at 8.26.02 PM.mp4](uploads/a271e63e0394621f14468fa562c6704f/Screen_Recording_2026-03-09_at_8.26.02_PM.mp4)
 
+<details>
+<summary>
+
 ### Implementation Details
+
+</summary>
 
 #### Bar Chart, Table, and Statistics Features
 
@@ -327,6 +332,9 @@ function renderStats(data) {
 - **Database:** MariaDB 11 with initialization scripts
 - **Containerization:** Docker Compose for development and deployment
 
+</details>
+
+
 <details>
 <summary>
 
@@ -405,7 +413,7 @@ Check this [link](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipe
 
 </details>
 
-\---
+---
 
 ## Technology Use (10)
 
@@ -429,7 +437,8 @@ All containers (frontend, backend and database) are running.
 cis3760w26/saffron/icav#3+
 
 </summary>
-As a Parks and Recreation Manager, I want to view a stacked bar chart showing facility condition mix (Excellent, Good, Fair, Poor) by province or territory so that I can quickly compare infrastructure quality across regions.
+
+ As a Parks and Recreation Manager, I want to view a stacked bar chart showing facility condition mix (Excellent, Good, Fair, Poor) by province or territory so that I can quickly compare infrastructure quality across regions.
 
 #### Definition of Done
 
