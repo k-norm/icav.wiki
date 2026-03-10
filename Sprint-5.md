@@ -28,6 +28,8 @@
 
 ### User Story (25)
 
+![Screen Recording 2026-03-09 at 8.26.02 PM.mp4](uploads/a271e63e0394621f14468fa562c6704f/Screen_Recording_2026-03-09_at_8.26.02_PM.mp4)
+
 ### Implementation Details
 
 #### Bar Chart, Table, and Statistics Features
@@ -379,7 +381,7 @@ Test `FacilityConditionService` logic without connecting to a real database.
 
 All containers ( frontend, backend and database) are running.
 
-![image.png](uploads/c675f9c6998381ae38fc6535700f835f/image.png){width=900 height=552}
+![image.png](uploads/c675f9c6998381ae38fc6535700f835f/image.png){width="900" height="552"}
 
 ### Deployment (5)
 
