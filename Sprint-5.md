@@ -327,10 +327,12 @@ function renderStats(data) {
 - **Database:** MariaDB 11 with initialization scripts
 - **Containerization:** Docker Compose for development and deployment
 
+<details>
+<summary>
+
 #### Unit Tests
 
-<details>
-<summary></summary>
+</summary>
 
 #### Frontend Tests
 
@@ -403,6 +405,8 @@ Check this [link](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipe
 
 </details>
 
+\---
+
 ## Technology Use (10)
 
 ### Containers (5)
@@ -425,8 +429,7 @@ All containers (frontend, backend and database) are running.
 cis3760w26/saffron/icav#3+
 
 </summary>
-
- As a Parks and Recreation Manager, I want to view a stacked bar chart showing facility condition mix (Excellent, Good, Fair, Poor) by province or territory so that I can quickly compare infrastructure quality across regions.
+As a Parks and Recreation Manager, I want to view a stacked bar chart showing facility condition mix (Excellent, Good, Fair, Poor) by province or territory so that I can quickly compare infrastructure quality across regions.
 
 #### Definition of Done
 
