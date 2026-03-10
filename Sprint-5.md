@@ -425,9 +425,10 @@ All containers (frontend, backend and database) are running.
 cis3760w26/saffron/icav#3+
 
 </summary>
-As a Parks and Recreation Manager, I want to view a stacked bar chart showing facility condition mix (Excellent, Good, Fair, Poor) by province or territory so that I can quickly compare infrastructure quality across regions.
 
-## Definition of Done
+ As a Parks and Recreation Manager, I want to view a stacked bar chart showing facility condition mix (Excellent, Good, Fair, Poor) by province or territory so that I can quickly compare infrastructure quality across regions.
+
+#### Definition of Done
 
 **1. Acceptance Criteria:**
 
@@ -451,9 +452,9 @@ As a Parks and Recreation Manager, I want to view a stacked bar chart showing fa
 
 * [ ] The feature is merged to development, then to main. From there, it's deployed to the team server.
 
-### Agile Meetings (5)
-
 </details>
+
+### Agile Meetings (5)
 
 **Thursday, March 5 @ 1 - 2:20 pm**
 
