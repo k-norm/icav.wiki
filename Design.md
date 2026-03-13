@@ -1,0 +1,130 @@
+# Design
+
+This page documents the object-oriented design of the ICAV system, including UML class diagrams and sequence diagrams for the backend (Spring Boot) and frontend (Node.js/Express) components.
+
+---
+
+## Class Diagrams
+
+Diagrams show public (+) methods only; private attributes are excluded for consistency across both diagrams.
+
+Classes marked `<<planned>>` represent the scatter plot user story (Sprint 6), which has not yet been implemented.
+
+### Backend class diagram — Spring Boot
+
+[View codebase on main branch](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/tree/main/backend/src/main/java/ca/uoguelph/socs/cis3760/icav)
+```mermaid
+classDiagram
+    class IcavApplication {
+        +main(String[] args) void
+        +health() String
+    }
+    class FacilityConditionController {
+        +getFacilityCondition() ResponseEntity
+        +getFacilityConditionStats() ResponseEntity
+    }
+    class FacilityConditionService {
+        +getFacilityConditionByProvince() List
+        +getFacilityConditionStats() List
+    }
+    class FacilityConditionRepository {
+        <<interface>>
+        +findAllByOrderByProvinceAsc() List
+    }
+    class JpaRepository {
+        <<interface>>
+    }
+    class FacilityConditionData {
+        +FacilityConditionData()
+        +FacilityConditionData(String, int, int, int, int)
+        +getProvince() String
+        +setProvince(String) void
+        +getExcellent() int
+        +setExcellent(int) void
+        +getGood() int
+        +setGood(int) void
+        +getFair() int
+        +setFair(int) void
+        +getPoor() int
+        +setPoor(int) void
+    }
+    class FacilityConditionStats {
+        +FacilityConditionStats()
+        +FacilityConditionStats(String, int, int, int, int, int, double, double, double, double)
+        +getProvince() String
+        +setProvince(String) void
+        +getExcellent() int
+        +setExcellent(int) void
+        +getGood() int
+        +setGood(int) void
+        +getFair() int
+        +setFair(int) void
+        +getPoor() int
+        +setPoor(int) void
+        +getTotalFacilities() int
+        +setTotalFacilities(int) void
+        +getExcellentPercent() double
+        +setExcellentPercent(double) void
+        +getGoodPercent() double
+        +setGoodPercent(double) void
+        +getFairPercent() double
+        +setFairPercent(double) void
+        +getPoorPercent() double
+        +setPoorPercent(double) void
+    }
+    class ScatterPlotController {
+        <<planned>>
+        +getScatterPlotData() ResponseEntity
+    }
+    JpaRepository <|.. FacilityConditionRepository
+    FacilityConditionController ..> FacilityConditionService
+    FacilityConditionService ..> FacilityConditionRepository
+    FacilityConditionRepository --> FacilityConditionData
+    FacilityConditionService ..> FacilityConditionStats
+    ScatterPlotController ..> FacilityConditionService
+```
+
+### Frontend class diagram — Node.js/Express
+
+[View codebase on main branch](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/tree/main/frontend)
+
+The frontend is implemented as Node.js/Express modules rather than TypeScript classes. The diagram represents the module structure, with each module file as a class and its exported functions as methods.
+
+`StackedBarChart` is an unused component confirmed for removal in a future MR. `ScatterPlotView` is a planned module for the Sprint 6 scatter plot user story.
+```mermaid
+classDiagram
+    class IcavServer {
+        <<module>>
+        +proxyApiRequests(req, res) void
+        +renderHome(req, res) void
+        +renderConditionTable(req, res) void
+        +renderConditionChart(req, res) void
+        +renderConditionStats(req, res) void
+    }
+    class StackedBarChart {
+        <<deprecated>>
+        +StackedBarChart() ReactElement
+        +getTotal(d) number
+        +getMaxTotal(data) number
+        +getScale(data, height) number
+        +getSegments(d) Array
+        +getBarHeights(d, scale) Array
+    }
+    class ScatterPlotView {
+        <<planned>>
+        +renderScatterPlot(req, res) void
+    }
+    IcavServer ..> ScatterPlotView : planned
+```
+
+---
+
+## Sequence Diagrams
+
+### Backend sequence diagram — most complex method
+
+*To be added.*
+
+### Frontend sequence diagram — most complex method
+
+*To be added.*
