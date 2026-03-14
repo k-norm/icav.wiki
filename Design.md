@@ -22,17 +22,16 @@ classDiagram
     class FacilityConditionController {
         +getFacilityCondition() ResponseEntity
         +getFacilityConditionStats() ResponseEntity
+        +getFacilityScatterData() ResponseEntity
     }
     class FacilityConditionService {
         +getFacilityConditionByProvince() List
         +getFacilityConditionStats() List
+        +getFacilityScatterData() List
     }
     class FacilityConditionRepository {
         <<interface>>
         +findAllByOrderByProvinceAsc() List
-    }
-    class JpaRepository {
-        <<interface>>
     }
     class FacilityConditionData {
         +FacilityConditionData()
@@ -72,16 +71,71 @@ classDiagram
         +getPoorPercent() double
         +setPoorPercent(double) void
     }
-    class ScatterPlotController {
-        <<planned>>
-        +getScatterPlotData() ResponseEntity
+    class FacilityScatterData {
+        +FacilityScatterData()
+        +FacilityScatterData(String, double, double, int)
+        +getProvince() String
+        +setProvince(String) void
+        +getAccessiblePercent() double
+        +setAccessiblePercent(double) void
+        +getPoorConditionPercent() double
+        +setPoorConditionPercent(double) void
+        +getTotalFacilities() int
+        +setTotalFacilities(int) void
+    }
+    class FacilityAccessibilityController {
+        +getFacilityAccessibility() ResponseEntity
+        +getFacilityAccessibilityStats() ResponseEntity
+    }
+    class FacilityAccessibilityService {
+        +getFacilityAccessibilityByProvince() List
+        +getFacilityAccessibilityStats() List
+    }
+    class FacilityAccessibilityRepository {
+        <<interface>>
+        +findAllByOrderByProvinceAsc() List
+    }
+    class FacilityAccessibilityData {
+        +FacilityAccessibilityData()
+        +FacilityAccessibilityData(String, int, int)
+        +getProvince() String
+        +setProvince(String) void
+        +getAccessible() int
+        +setAccessible(int) void
+        +getNotAccessible() int
+        +setNotAccessible(int) void
+        +getTotal() int
+        +getAccessiblePercent() double
+    }
+    class FacilityAccessibilityStats {
+        +FacilityAccessibilityStats()
+        +FacilityAccessibilityStats(String, int, int, int, double)
+        +getProvince() String
+        +setProvince(String) void
+        +getAccessible() int
+        +setAccessible(int) void
+        +getNotAccessible() int
+        +setNotAccessible(int) void
+        +getTotalFacilities() int
+        +setTotalFacilities(int) void
+        +getAccessiblePercent() double
+        +setAccessiblePercent(double) void
+    }
+    class JpaRepository {
+        <<interface>>
     }
     JpaRepository <|.. FacilityConditionRepository
+    JpaRepository <|.. FacilityAccessibilityRepository
     FacilityConditionController ..> FacilityConditionService
+    FacilityAccessibilityController ..> FacilityAccessibilityService
     FacilityConditionService ..> FacilityConditionRepository
+    FacilityConditionService ..> FacilityAccessibilityRepository
+    FacilityAccessibilityService ..> FacilityAccessibilityRepository
     FacilityConditionRepository --> FacilityConditionData
+    FacilityAccessibilityRepository --> FacilityAccessibilityData
     FacilityConditionService ..> FacilityConditionStats
-    ScatterPlotController ..> FacilityConditionService
+    FacilityConditionService ..> FacilityScatterData
+    FacilityAccessibilityService ..> FacilityAccessibilityStats
 ```
 
 ### Frontend class diagram — Node.js/Express
