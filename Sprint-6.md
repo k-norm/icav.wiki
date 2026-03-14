@@ -16,9 +16,11 @@
 
 ### UML Class Diagrams(18)
 
+Class diagrams for the backend (Spring Boot) and frontend (Node.js/Express) are documented on the [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) wiki page.
 
 ### UML Sequence Diagrams(12)
-  
+
+Sequence diagrams for the most complex methods in the frontend and backend are documented on the [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) wiki page.
   
 ## Scrum process (30)
 
