@@ -2,6 +2,7 @@
 title: Languages and Libraries
 ---
 
+
 # Saffron Project Languages and Libraries
 
 ## Table of Contents
@@ -70,5 +71,4 @@ No visualization library is currently in use. Charts are rendered using plain SV
 |------------|---------|---------------|
 | Docker | Containerization | [Docker Docs](https://docs.docker.com/) |
 | Docker Compose | Multi-container orchestration | [Compose Docs](https://docs.docker.com/compose/) |
-| SWAG | Reverse proxy (production) | [SWAG Docs](https://docs.linuxserver.io/general/swag/) |
 | GitLab CI | Continuous integration | [GitLab CI Docs](https://docs.gitlab.com/ee/ci/) |
