@@ -35,6 +35,7 @@ See the [Product Info](/Product-Info) wiki page for the full project description
 - [Docker Setup Instructions](/Docker-Setup-Instructions)
 - [Code Review Checklist](/Code-Review)
 - [System Design](/System-Design)
+- [Design](/Design)
 
 ---
 
