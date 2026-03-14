@@ -77,7 +77,8 @@ Sequence diagrams for the most complex methods in the frontend and backend are d
 
 **Wiki Contributions:**
 
-- [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) - Created the Design wiki page; wrote UML class diagrams for the backend (Spring Boot) and frontend (Node.js/Express) using Mermaid `classDiagram`
+- [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) - Created the Design wiki page; wrote UML class diagrams for the backend (Spring Boot) and frontend (Node.js/Express) using Mermaid `classDiagram`; updated backend diagram to reflect Chehak's scatter plot implementation
+- [System Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design) - Updated ER Diagram and Data Dictionary to include `facility_accessibility_data` table and `facility_accessibility_stats` view; updated architecture description to reference both Statistics Canada datasets
 
 **Git Activity:**
 
