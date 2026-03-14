@@ -20,7 +20,7 @@ ICAV is a containerized, 3-tier web application orchestrated with Docker Compose
 | Backend | Spring Boot (Java 17) | 8080 | REST API layer; queries the database and returns JSON |
 | Database | MariaDB 11 | 3306 | Stores facility condition data; seeded from Statistics Canada dataset at container startup |
 
-Statistics Canada dataset (Table 34-10-0180-01) is loaded into the database via an SQL initialization script (`database/init/01-init.sql`) when the database container first starts. There is no live data ingestion at runtime.
+Two Statistics Canada datasets are loaded into the database via an SQL initialization script (`database/init/01-init.sql`) when the database container first starts: Table 34-10-0180-01 (facility condition data) and Table 34-10-0191-01 (facility accessibility data). There is no live data ingestion at runtime.
 
 ### Architecture Diagram
 
@@ -49,10 +49,10 @@ _Rendered architecture diagram:_
 
 ### ER Diagram
 
-The current schema contains a single table, `FACILITY_CONDITION_DATA`, which stores the physical condition ratings of publicly owned culture, recreation, and sport facilities by province. Data is sourced from Statistics Canada Table 34-10-0180-01.
+The schema contains two tables. `FACILITY_CONDITION_DATA` stores physical condition ratings by province (Statistics Canada Table 34-10-0180-01). `FACILITY_ACCESSIBILITY_DATA` stores accessibility counts by province (Statistics Canada Table 34-10-0191-01).
 ```mermaid
 erDiagram
-  FACILITY_CONDITION_DATA {
+FACILITY_CONDITION_DATA {
     int id PK
     varchar province
     int excellent
@@ -60,10 +60,18 @@ erDiagram
     int fair
     int poor
     timestamp created_at
-  }
+}
+
+FACILITY_ACCESSIBILITY_DATA {
+    int id PK
+    varchar province
+    int accessible
+    int not_accessible
+    timestamp created_at
+}
 ```
 
-> A database view `facility_condition_stats` is derived from this table at query time and adds computed percentage columns. It is not a stored table and has no separate ER representation.
+> Two database views are derived from these tables at query time. `facility_condition_stats` extends `FACILITY_CONDITION_DATA` with computed percentage columns. `facility_accessibility_stats` extends `FACILITY_ACCESSIBILITY_DATA` with computed percentage columns. Neither is a stored table and neither has a separate ER representation.
 
 ### Data Dictionary
 
@@ -90,6 +98,25 @@ This view extends `facility_condition_data` with the following computed columns.
 | good_percent | DOUBLE | Percentage of facilities rated Good, rounded to 2 decimal places |
 | fair_percent | DOUBLE | Percentage of facilities rated Fair, rounded to 2 decimal places |
 | poor_percent | DOUBLE | Percentage of facilities rated Poor, rounded to 2 decimal places |
+
+**Table: `facility_accessibility_data`**
+
+| Column | Type | Semantics | Constraints |
+|--------|------|-----------|-------------|
+| id | INT | Unique identifier for each province record | Primary Key, Auto-increment |
+| province | VARCHAR(100) | Name of the Canadian province or territory | NOT NULL |
+| accessible | INT | Count of facilities rated as accessible | DEFAULT 0 |
+| not_accessible | INT | Count of facilities rated as not accessible | DEFAULT 0 |
+| created_at | TIMESTAMP | Timestamp when the record was inserted | DEFAULT current_timestamp |
+
+**Derived view: `facility_accessibility_stats`**
+
+This view extends `facility_accessibility_data` with the following computed columns. It is queried by the `/api/facilities/accessibility/stats` endpoint.
+
+| Column | Type | Semantics |
+|--------|------|-----------|
+| total_facilities | INT | Sum of accessible + not_accessible for the province |
+| accessible_percent | DOUBLE | Percentage of facilities rated accessible, rounded to 2 decimal places |
 
 ---
 
