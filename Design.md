@@ -181,7 +181,7 @@ classDiagram
 
 ### Frontend sequence diagram — StackedBarChart.js
 
-'''mermaid
+```mermaid
 sequenceDiagram
     autonumber
     actor User as Browser / DOM
@@ -206,6 +206,6 @@ sequenceDiagram
     Note over React: State change triggers re-render
     
     React->>User: Renders final Table/Chart elements
-'''
+```
 
 *To be added.*
