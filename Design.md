@@ -177,6 +177,38 @@ classDiagram
 
 ### Backend sequence diagram — most complex method
 
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Client as Express Proxy Server
+    participant Controller as FacilityConditionController
+    participant Service as FacilityConditionService
+    participant CondRepo as FacilityConditionRepository
+    participant AccRepo as FacilityAccessibilityRepository
+    participant DB as Database
+
+    Client->>Controller: GET /api/facilities/scatter
+    Controller->>Service: getFacilityScatterData()
+    
+    Service->>CondRepo: findAllByOrderByProvinceAsc()
+    CondRepo->>DB: Query condition records
+    DB-->>CondRepo: Return ResultSet
+    CondRepo-->>Service: List<FacilityConditionData>
+    
+    Service->>AccRepo: findAllByOrderByProvinceAsc()
+    AccRepo->>DB: Query accessibility records
+    DB-->>AccRepo: Return ResultSet
+    AccRepo-->>Service: List<FacilityAccessibilityData>
+    
+    Note over Service: Map condition & accessibility data by province
+    Note over Service: Filter for matching provinces
+    Note over Service: Calculate poor% and accessible%
+    Note over Service: Create FacilityScatterData DTOs
+    
+    Service-->>Controller: List<FacilityScatterData>
+    Controller-->>Client: ResponseEntity.ok(data) (JSON Response)
+```
+
 *To be added.*
 
 ### Frontend sequence diagram — StackedBarChart.js
