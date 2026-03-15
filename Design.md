@@ -181,6 +181,8 @@ classDiagram
 
 ### Frontend sequence diagram — StackedBarChart.js
 
+This sequence diagram showcases the method StackedBarChart. It details the interactions within the method. The code this diagram is made for can be found [here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/frontend/components/StackedBarChart.js)
+
 ```mermaid
 sequenceDiagram
     autonumber
