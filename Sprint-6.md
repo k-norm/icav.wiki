@@ -112,7 +112,8 @@ Sequence diagrams for the most complex methods in the frontend and backend are d
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) - Added two sequence diagrams, one detailing the most complex frontend method and the other the most complex backend method.
+- [Meeting Notes](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-6?edit=true) - As the SCRUM master, I added all the meeting notes to the Sprint 6 document.
 
 **Git Activity:**
 
