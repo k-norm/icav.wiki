@@ -48,7 +48,7 @@ Product Owner - Sophie
 
 Developers - Chehak, Yingqi, Kieran, Caitlin, Iliyan
 
-**Sprint Stand Up Meeting Notes - March 12**
+**Sprint Stand Up/Planning Meeting Notes - March 12**
 
 Chosen User Story: [Scatter Plot](cis3760w26/saffron/icav#4)
 
@@ -84,6 +84,12 @@ New implementations:
 - Make sure to adhere to deadlines, and finish earlier 
 - Everyone participating in the merge requests so they are accepted faster 
 
+**Backlog Refinement - Mar 10**
+
+- Broke chosen user story into 4 components, being the RESTful task, deployment task, implementation task, as well as unit test task.
+- Went through remaining user stories and reviewed the purpose and complexity of the user stories
+- Created acceptance criteria for remaining user stories to ensure smooth transition for next weeks sprint
+
  Documentation for:
 -  Sprint Planning
 -  Stand up
@@ -94,7 +100,7 @@ New implementations:
 
 ## Required Links
 
-- Provide a link to the scrum board for this sprint. Include explanation if you wish.
+- [Issue Board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2367)
 - Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
 	- one
 	- two
