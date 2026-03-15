@@ -179,6 +179,33 @@ classDiagram
 
 *To be added.*
 
-### Frontend sequence diagram — most complex method
+### Frontend sequence diagram — StackedBarChart.js
+
+'''mermaid
+sequenceDiagram
+    autonumber
+    actor User as Browser / DOM
+    participant React as StackedBarChart (React)
+    participant Proxy as Express Server (server.js)
+    participant Backend as Spring Boot (Backend)
+
+    User->>React: Mounts Component
+    React->>User: Renders Loading State (UI)
+    React->>React: useEffect() triggers on mount
+    
+    React->>Proxy: GET /api/facilities/condition
+    Note over Proxy: Proxy middleware intercepts request
+    Proxy->>Backend: GET http://backend:8080/facilities/condition
+    
+    Backend-->>Proxy: Returns Facility Data (JSON)
+    Note over Proxy: Copies headers & formats response
+    Proxy-->>React: Forwards JSON Response
+    
+    React->>React: res.json()
+    React->>React: setData(data) & setLoading(false)
+    Note over React: State change triggers re-render
+    
+    React->>User: Renders final Table/Chart elements
+'''
 
 *To be added.*
