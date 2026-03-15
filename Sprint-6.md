@@ -43,7 +43,9 @@ Sequence diagrams for the most complex methods in the frontend and backend are d
 **ROLES**
 
 Scrum Master - Lucas
+
 Product Owner - Sophie
+
 Developers - Chehak, Yingqi, Kieran, Caitlin, Iliyan
 
 **Sprint Stand Up Meeting Notes - March 12**
@@ -57,6 +59,30 @@ Chosen User Story: [Scatter Plot](cis3760w26/saffron/icav#4)
 Notes:
 - everything due 12pm Monday so deployment can be fixed 
 - Keep commenting within the gitlab 
+
+**Sprint Retrospective - Mar 10**
+
+What went well: 
+
+- everyone was present 
+- distributed work perfectly 
+- everyone helped when needed (good communication) 
+- Documented wiki very well 
+- Everyone did their part on time and by the due date set 
+- user story was vertical slice and relationship was clearly documented in wiki 
+ 
+
+What could be improved: 
+
+- Finishing earlier so we don't have to last minute deploy (technical portion) 
+- Staying on top of merge requests (do them faster) 
+ 
+
+New implementations: 
+
+- add stubs to the pipeline so the pipeline won't fail 
+- Make sure to adhere to deadlines, and finish earlier 
+- Everyone participating in the merge requests so they are accepted faster 
 
  Documentation for:
 -  Sprint Planning
