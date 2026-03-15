@@ -208,4 +208,3 @@ sequenceDiagram
     React->>User: Renders final Table/Chart elements
 ```
 
-*To be added.*
