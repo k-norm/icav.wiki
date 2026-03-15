@@ -164,7 +164,6 @@ classDiagram
         +getSegments(d) Array
         +getBarHeights(d, scale) Array
     }
-    IcavServer ..> StackedBarChart
 ```
 
 ---
