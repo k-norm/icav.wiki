@@ -177,7 +177,7 @@ classDiagram
 
 ### Backend sequence diagram — FacilityConditionService.java
 
-This sequence diagram maps out the . Code can be found [here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/backend/src/main/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionService.java#L71)
+This sequence diagram showcases the getFacilityScatterData() method. It details the interactions within the backend, showing how the service layer fetches, merges, and calculates data from multiple database repositories. Code can be found [here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/backend/src/main/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionService.java#L71)
 
 ```mermaid
 sequenceDiagram
