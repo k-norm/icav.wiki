@@ -8,8 +8,6 @@ This page documents the object-oriented design of the ICAV system, including UML
 
 Diagrams show public (+) methods only; private attributes are excluded for consistency across both diagrams.
 
-Classes marked `<<planned>>` represent the scatter plot user story (Sprint 6), which has not yet been implemented.
-
 ### Backend class diagram — Spring Boot
 
 [View codebase on main branch](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/tree/main/backend/src/main/java/ca/uoguelph/socs/cis3760/icav)
