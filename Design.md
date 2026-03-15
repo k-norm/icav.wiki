@@ -177,7 +177,7 @@ classDiagram
 
 ### Backend sequence diagram — FacilityConditionService.java
 
-This sequence diagram maps out the . Code can be found [here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/backend/src/main/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionService.java)
+This sequence diagram maps out the . Code can be found [here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/backend/src/main/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionService.java#L71)
 
 ```mermaid
 sequenceDiagram
@@ -211,7 +211,6 @@ sequenceDiagram
     Controller-->>Client: ResponseEntity.ok(data) (JSON Response)
 ```
 
-*To be added.*
 
 ### Frontend sequence diagram — StackedBarChart.js
 
