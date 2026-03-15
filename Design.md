@@ -144,7 +144,8 @@ classDiagram
 
 The frontend is implemented as Node.js/Express modules rather than TypeScript classes. The diagram represents the module structure, with each module file as a class and its exported functions as methods.
 
-`StackedBarChart` is an unused component confirmed for removal in a future MR. `ScatterPlotView` is a planned module for the Sprint 6 scatter plot user story.
+`StackedBarChart` is a React component used for data visualization. The scatter plot route is implemented directly within `IcavServer` alongside the other routes.
+
 ```mermaid
 classDiagram
     class IcavServer {
@@ -154,9 +155,10 @@ classDiagram
         +renderConditionTable(req, res) void
         +renderConditionChart(req, res) void
         +renderConditionStats(req, res) void
+        +renderScatterPlot(req, res) void
     }
     class StackedBarChart {
-        <<deprecated>>
+        <<module>>
         +StackedBarChart() ReactElement
         +getTotal(d) number
         +getMaxTotal(data) number
@@ -164,11 +166,7 @@ classDiagram
         +getSegments(d) Array
         +getBarHeights(d, scale) Array
     }
-    class ScatterPlotView {
-        <<planned>>
-        +renderScatterPlot(req, res) void
-    }
-    IcavServer ..> ScatterPlotView : planned
+    IcavServer ..> StackedBarChart
 ```
 
 ---
