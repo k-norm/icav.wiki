@@ -40,6 +40,24 @@ Sequence diagrams for the most complex methods in the frontend and backend are d
 
 ### Agile Meetings (10)
  
+**ROLES**
+
+Scrum Master - Lucas
+Product Owner - Sophie
+Developers - Chehak, Yingqi, Kieran, Caitlin, Iliyan
+
+**Sprint Stand Up Meeting Notes - March 12**
+
+Chosen User Story: [Scatter Plot](cis3760w26/saffron/icav#4)
+
+![image](uploads/851810e8c119058340a40d03dc91c91e/image.png){width=654 height=399}
+
+![image](uploads/13406f809f9dafb96487b15b9f31289f/image.png){width=657 height=410}
+
+Notes:
+- everything due 12pm Monday so deployment can be fixed 
+- Keep commenting within the gitlab 
+
  Documentation for:
 -  Sprint Planning
 -  Stand up
