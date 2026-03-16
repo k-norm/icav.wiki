@@ -2,6 +2,24 @@
 
 ##   User Story (40)
 
+#### Backend Tests
+
+**How to Run:**
+
+```bash
+cd backend
+./gradlew test
+```
+
+Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.html
+
+**Coverage Notes:**
+
+- Required minimum test coverage: **40%**
+- Actual coverage achieved: **71%**
+- Since the service is small, high coverage was achieved with minimal tests. !
+![Screenshot_2026-03-16_at_6.42.52_PM](uploads/b1a5bbcb9855aa8ac1ba87e05966e143/Screenshot_2026-03-16_at_6.42.52_PM.png){width=900 height=164}
+
 #### RESTful service definition
 
 | HTTP Verb | CRUD operation | Endpoint | Purpose of Endpoint | User Story Title and Link | Sprint Implemented |
@@ -231,7 +249,7 @@ New implementations:
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- User story - Backend tests - Completed the write up about how to run the backend tests and the coverage achieved. 
 
 **Git Activity:**
 
