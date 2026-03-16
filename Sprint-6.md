@@ -294,7 +294,6 @@ Documentation for:
 
  - Added endpoint `/api/facilities/scatter` and service logic in `FacilityConditionService` to merge condition + accessibility data for scatter chart.
 - Implemented `FacilityScatterData` DTO and tests in `FacilityConditionServiceTest` for scatter data calculations.
-- Updated deployment healthcheck in `compose.deploy.yaml` for MariaDB (`mariadb -u root -pexample -e 'select 1'`) and backend `depends_on` healthy behavior.
 
 - [MR](url) - Description
 
