@@ -2,6 +2,16 @@
 
 ##   User Story (40)
 
+#### RESTful service definition
+
+| HTTP Verb | CRUD operation | Endpoint | Purpose of Endpoint | User Story Title and Link | Sprint Implemented |
+|-----------|----------------|----------|---------------------|---------------------------|--------------------|
+| GET | Read | /api/facilities/condition | GET endpoint to retrieve facility condition data by province | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
+| GET | Read | /api/facilities/stats | GET endpoint to retrieve facility condition statistics with percentages | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
+| GET | Read | /api/facilities/accessibility | GET endpoint to retrieve facility accessibility data by province | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
+| GET | Read | /api/facilities/accessibility/stats | GET endpoint to retrieve facility accessibility statistics with percentages | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
+| GET | Read | /api/facilities/scatter | GET endpoint to retrieve combined accessibility % vs poor condition % per province for scatter plot | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
+
 #### Backend Tests
 
 **How to Run:**
@@ -18,17 +28,12 @@ Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.htm
 - Required minimum test coverage: **40%**
 - Actual coverage achieved: **71%**
 - Since the service is small, high coverage was achieved with minimal tests. !
+
+Jacoco html report:
 ![Screenshot_2026-03-16_at_6.42.52_PM](uploads/b1a5bbcb9855aa8ac1ba87e05966e143/Screenshot_2026-03-16_at_6.42.52_PM.png){width=900 height=164}
 
-#### RESTful service definition
-
-| HTTP Verb | CRUD operation | Endpoint | Purpose of Endpoint | User Story Title and Link | Sprint Implemented |
-|-----------|----------------|----------|---------------------|---------------------------|--------------------|
-| GET | Read | /api/facilities/condition | GET endpoint to retrieve facility condition data by province | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
-| GET | Read | /api/facilities/stats | GET endpoint to retrieve facility condition statistics with percentages | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
-| GET | Read | /api/facilities/accessibility | GET endpoint to retrieve facility accessibility data by province | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
-| GET | Read | /api/facilities/accessibility/stats | GET endpoint to retrieve facility accessibility statistics with percentages | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
-| GET | Read | /api/facilities/scatter | GET endpoint to retrieve combined accessibility % vs poor condition % per province for scatter plot | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
+CI output:
+![Screenshot_2026-03-16_at_6.51.12_PM](uploads/6aa9eba3a8f2547eb1821a31fa944eba/Screenshot_2026-03-16_at_6.51.12_PM.png){width=900 height=460}
 
 ## Technology Use (30)
 
@@ -249,7 +254,7 @@ New implementations:
 
 **Wiki Contributions:**
 
-- User story - Backend tests - Completed the write up about how to run the backend tests and the coverage achieved. 
+- Backend tests - Completed the write up about how to run the backend tests and the coverage achieved. 
 
 **Git Activity:**
 
