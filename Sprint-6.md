@@ -249,7 +249,7 @@ New implementations:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- [MR 12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/12) - Reviewed and accepted merge request for the frontend tests
 
 **Wiki Contributions:**
 
