@@ -1,6 +1,69 @@
 # Information and Links for Sprint 6 requirements
 
-##   User Story (40)
+## User Story (40)
+
+## Scatter Plot User Story
+
+### What we implemented
+
+- Added `facility_accessibility_data` table + `facility_accessibility_stats` view in `database/init/01-init.sql`.
+- Added new DTO (output model) `FacilityScatterData`.
+- Added new API endpoint in `FacilityConditionController`:
+  - `GET /api/facilities/scatter`
+- Added service method in `FacilityConditionService` that joins condition + accessibility by province and calculates:
+  - `accessiblePercent` = accessible / (accessible + not_accessible) \* 100
+  - `poorConditionPercent` = poor / (excellent + good + fair + poor) \* 100
+  - `totalFacilities` (using condition total)
+
+### Backend sample code
+
+`backend/src/main/java/ca/uoguelph/socs/cis3760/icav/controller/FacilityConditionController.java`
+
+```java
+@GetMapping("/scatter")
+public ResponseEntity<List<FacilityScatterData>> getFacilityScatterData() {
+    List<FacilityScatterData> data = facilityConditionService.getFacilityScatterData();
+    return ResponseEntity.ok(data);
+}
+```
+
+`backend/src/main/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionService.java`
+
+```java
+public List<FacilityScatterData> getFacilityScatterData() {
+    List<FacilityConditionData> conditionData = facilityConditionRepository.findAllByOrderByProvinceAsc();
+    List<FacilityAccessibilityData> accessibilityData = facilityAccessibilityRepository.findAllByOrderByProvinceAsc();
+
+    Map<String, FacilityConditionData> conditionMap = conditionData.stream()
+        .collect(Collectors.toMap(FacilityConditionData::getProvince, d -> d));
+    Map<String, FacilityAccessibilityData> accessibilityMap = accessibilityData.stream()
+        .collect(Collectors.toMap(FacilityAccessibilityData::getProvince, d -> d));
+
+    return conditionMap.keySet().stream()
+        .filter(accessibilityMap::containsKey)
+        .map(province -> {
+            FacilityConditionData c = conditionMap.get(province);
+            FacilityAccessibilityData a = accessibilityMap.get(province);
+            int totalCondition = c.getExcellent() + c.getGood() + c.getFair() + c.getPoor();
+            int totalAccessibility = a.getAccessible() + a.getNotAccessible();
+            return new FacilityScatterData(
+                province,
+                Math.round((a.getAccessible() / (double) totalAccessibility) * 10000) / 100.0,
+                Math.round((c.getPoor() / (double) totalCondition) * 10000) / 100.0,
+                totalCondition
+            );
+        })
+        .collect(Collectors.toList());
+}
+```
+
+### Frontend 
+
+`frontend/server.js` (scatter chart route) fetches from:
+
+- `/saffron/api/facilities/scatter` (frontend proxy base path when deployed)
+
+It renders a bubble chart with SVG logic and scales adjusted with padding to keep points in bounds.
 
 #### RESTful service definition
 
@@ -28,11 +91,9 @@ Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.htm
 - Required minimum test coverage: **40%**
 - Actual coverage achieved: **71%**
 
-**Jacoco html report:**
-![Screenshot_2026-03-16_at_6.42.52_PM](uploads/b1a5bbcb9855aa8ac1ba87e05966e143/Screenshot_2026-03-16_at_6.42.52_PM.png){width=900 height=164}
+**Jacoco html report:** ![Screenshot_2026-03-16_at_6.42.52_PM](uploads/b1a5bbcb9855aa8ac1ba87e05966e143/Screenshot_2026-03-16_at_6.42.52_PM.png){width="900" height="164"}
 
-**CI output:**
-![Screenshot_2026-03-16_at_6.51.12_PM](uploads/6aa9eba3a8f2547eb1821a31fa944eba/Screenshot_2026-03-16_at_6.51.12_PM.png){width=900 height=460}
+**CI output:** ![Screenshot_2026-03-16_at_6.51.12_PM](uploads/6aa9eba3a8f2547eb1821a31fa944eba/Screenshot_2026-03-16_at_6.51.12_PM.png){width="900" height="460"}
 
 ## Technology Use (30)
 
@@ -43,25 +104,25 @@ Class diagrams for the backend (Spring Boot) and frontend (Node.js/Express) are 
 ### UML Sequence Diagrams(12)
 
 Sequence diagrams for the most complex methods in the frontend and backend are documented on the [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) wiki page.
-  
+
 ## Scrum process (30)
 
 ### Gitlab tools use (20)
 
-- **Scrum board structure and placement**: 
-- **User story board (sorted by priority)**: 
-- **Product backlog (sorted by priority)**: 
-- **User stories linked to subtasks**: 
+- **Scrum board structure and placement**:
+- **User story board (sorted by priority)**:
+- **Product backlog (sorted by priority)**:
+- **User stories linked to subtasks**:
 - **Issue discussions and developer notes**:
 - **Definition of Done (DoD) for all tasks**:
-- DoD for **coding tasks** must include as a minimum:  
+- DoD for **coding tasks** must include as a minimum:
   - Implementation
   - Testing
   - Review
   - Refactoring
 
 ### Agile Meetings (10)
- 
+
 **ROLES**
 
 Scrum Master - Lucas
@@ -72,39 +133,38 @@ Developers - Chehak, Yingqi, Kieran, Caitlin, Iliyan
 
 **Sprint Stand Up/Planning Meeting Notes - March 12**
 
-Chosen User Story: [Scatter Plot](cis3760w26/saffron/icav#4)
+Chosen User Story: [Scatter Plot](/cis3760w26/saffron/icav/-/issues/4)
 
-![image](uploads/851810e8c119058340a40d03dc91c91e/image.png){width=654 height=399}
+![image](uploads/851810e8c119058340a40d03dc91c91e/image.png){width="654" height="399"}
 
-![image](uploads/13406f809f9dafb96487b15b9f31289f/image.png){width=657 height=410}
+![image](uploads/13406f809f9dafb96487b15b9f31289f/image.png){width="657" height="410"}
 
 Notes:
-- everything due 12pm Monday so deployment can be fixed 
-- Keep commenting within the gitlab 
+
+- everything due 12pm Monday so deployment can be fixed
+- Keep commenting within the gitlab
 
 **Sprint Retrospective - Mar 10**
 
-What went well: 
+What went well:
 
-- everyone was present 
-- distributed work perfectly 
-- everyone helped when needed (good communication) 
-- Documented wiki very well 
-- Everyone did their part on time and by the due date set 
-- user story was vertical slice and relationship was clearly documented in wiki 
- 
+- everyone was present
+- distributed work perfectly
+- everyone helped when needed (good communication)
+- Documented wiki very well
+- Everyone did their part on time and by the due date set
+- user story was vertical slice and relationship was clearly documented in wiki
 
-What could be improved: 
+What could be improved:
 
-- Finishing earlier so we don't have to last minute deploy (technical portion) 
-- Staying on top of merge requests (do them faster) 
- 
+- Finishing earlier so we don't have to last minute deploy (technical portion)
+- Staying on top of merge requests (do them faster)
 
-New implementations: 
+New implementations:
 
-- add stubs to the pipeline so the pipeline won't fail 
-- Make sure to adhere to deadlines, and finish earlier 
-- Everyone participating in the merge requests so they are accepted faster 
+- add stubs to the pipeline so the pipeline won't fail
+- Make sure to adhere to deadlines, and finish earlier
+- Everyone participating in the merge requests so they are accepted faster
 
 **Backlog Refinement - Mar 10**
 
@@ -112,21 +172,21 @@ New implementations:
 - Went through remaining user stories and reviewed the purpose and complexity of the user stories
 - Created acceptance criteria for remaining user stories to ensure smooth transition for next weeks sprint
 
- Documentation for:
--  Sprint Planning
--  Stand up
--  Backlog Refinement
-	-  During backlog refinement you must add new user stories as necessary to ensure that there are two new user stories at the top of your backlog that have story points and acceptance criteria. 
--  Sprint Retrospective from previous sprint
+Documentation for:
 
+- Sprint Planning
+- Stand up
+- Backlog Refinement
+  - During backlog refinement you must add new user stories as necessary to ensure that there are two new user stories at the top of your backlog that have story points and acceptance criteria.
+- Sprint Retrospective from previous sprint
 
 ## Required Links
 
 - [Issue Board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2367)
 - Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
-	- one
-	- two
-	- three
+  - one
+  - two
+  - three
 - Provide a link to the commits page. Include explanation if you wish.
 - Provide a link to the branches page. Include explanation if you wish.
 - Provide a link to the **burndown chart** for this sprint. Include explanation if you wish.
@@ -232,6 +292,10 @@ New implementations:
 
 **Code Contributions:**
 
+ - Added endpoint `/api/facilities/scatter` and service logic in `FacilityConditionService` to merge condition + accessibility data for scatter chart.
+- Implemented `FacilityScatterData` DTO and tests in `FacilityConditionServiceTest` for scatter data calculations.
+- Updated deployment healthcheck in `compose.deploy.yaml` for MariaDB (`mariadb -u root -pexample -e 'select 1'`) and backend `depends_on` healthy behavior.
+
 - [MR](url) - Description
 
 **Wiki Contributions:**
@@ -253,7 +317,7 @@ New implementations:
 
 **Wiki Contributions:**
 
-- Backend tests - Completed the write up about how to run the backend tests and the coverage achieved. 
+- Backend tests - Completed the write up about how to run the backend tests and the coverage achieved.
 
 **Git Activity:**
 
@@ -261,3 +325,4 @@ New implementations:
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
+
