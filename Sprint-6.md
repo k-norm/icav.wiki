@@ -2,6 +2,9 @@
 
 ## User Story (40)
 
+<details>
+<summary>Click to expand</summary>
+
 ![Screen Recording 2026-03-16 at 8.10.42 PM.mp4](uploads/fe844021e9e9f6d0a05db80a5d7c6938/Screen_Recording_2026-03-16_at_8.10.42_PM.mp4)
 
 ## Scatter Plot User Story
@@ -79,6 +82,7 @@ It renders a bubble chart with SVG logic and scales adjusted with padding to kee
 | GET | Read | /api/facilities/accessibility/stats | GET endpoint to retrieve facility accessibility statistics with percentages | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
 | GET | Read | /api/facilities/scatter | GET endpoint to retrieve combined accessibility % vs poor condition % per province for scatter plot | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
 
+
 #### Backend Tests
 
 **How to Run:**
@@ -113,9 +117,12 @@ npm test
 
 **CI output:** ![Screenshot_2026-03-16_at_6.51.12_PM](uploads/6aa9eba3a8f2547eb1821a31fa944eba/Screenshot_2026-03-16_at_6.51.12_PM.png){width="900" height="460"}
 
-![image.png](uploads/1832dbedc6e9b6a4e27e33d24aa5bb59/image.png){width="900" height="572"}
+</details>
 
 ## Technology Use (30)
+
+<details>
+<summary>Click to expand</summary>
 
 ### UML Class Diagrams(18)
 
@@ -125,7 +132,12 @@ npm test
 
 * Sequence diagrams for the most complex methods in the frontend and backend are documented on the [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) wiki page.
 
+</details>
+
 ## Scrum process (30)
+
+<details>
+<summary>Click to expand</summary>
 
 ### Agile Meetings (10)
 
@@ -175,6 +187,8 @@ New implementations:
 - Broke chosen user story into 4 components: RESTful task, deployment, implementation, and unit testing.
 - Went through remaining user stories and reviewed the purpose and complexity of the user stories
 - Created acceptance criteria for remaining user stories to ensure smooth transition for next weeks sprint
+
+</details>
 
 ## Required Links
 
