@@ -97,6 +97,8 @@ Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.htm
 
 **CI output:** ![Screenshot_2026-03-16_at_6.51.12_PM](uploads/6aa9eba3a8f2547eb1821a31fa944eba/Screenshot_2026-03-16_at_6.51.12_PM.png){width="900" height="460"}
 
+![image.png](uploads/1832dbedc6e9b6a4e27e33d24aa5bb59/image.png){width=900 height=572}
+
 ## Technology Use (30)
 
 ### UML Class Diagrams(18)
