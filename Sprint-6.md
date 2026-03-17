@@ -2,6 +2,8 @@
 
 ## User Story (40)
 
+![Screen Recording 2026-03-16 at 8.10.42 PM.mp4](uploads/fe844021e9e9f6d0a05db80a5d7c6938/Screen_Recording_2026-03-16_at_8.10.42_PM.mp4)
+
 ## Scatter Plot User Story
 
 ### What we implemented
@@ -57,7 +59,7 @@ public List<FacilityScatterData> getFacilityScatterData() {
 }
 ```
 
-### Frontend 
+### Frontend
 
 `frontend/server.js` (scatter chart route) fetches from:
 
@@ -292,9 +294,8 @@ Documentation for:
 
 **Code Contributions:**
 
- - Added endpoint `/api/facilities/scatter` and service logic in `FacilityConditionService` to merge condition + accessibility data for scatter chart.
+- Added endpoint `/api/facilities/scatter` and service logic in `FacilityConditionService` to merge condition + accessibility data for scatter chart.
 - Implemented `FacilityScatterData` DTO and tests in `FacilityConditionServiceTest` for scatter data calculations.
-
 - [MR](url) - Description
 
 **Wiki Contributions:**
