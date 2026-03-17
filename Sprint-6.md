@@ -269,7 +269,8 @@ New implementations:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- [Displaying test coverage](icav!9) - Added test coverage and displayed in pipeline
+- Deployed code to server
 
 **Wiki Contributions:**
 
