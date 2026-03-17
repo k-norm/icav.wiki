@@ -234,12 +234,11 @@ New implementations:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
-
+- [Updated RESTful service definition table](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-6/diff?version_id=b3482b9faa96b855c83cdf77d743e48ae0d092ef) -  I Added three new GET endpoints to the RESTful service definition table for the Scatter Plot which is feature in Sprint 6. Updated the table with endpoint paths, purpose of endpoint, title and link, and the sprint implemented.
 **Git Activity:**
 
 - [Commits by Iliyan](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main?author=Iliyan%20Momin)
