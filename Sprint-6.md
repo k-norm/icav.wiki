@@ -95,47 +95,43 @@ Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.htm
 
 **Jacoco html report:** ![Screenshot_2026-03-16_at_6.42.52_PM](uploads/b1a5bbcb9855aa8ac1ba87e05966e143/Screenshot_2026-03-16_at_6.42.52_PM.png){width="900" height="164"}
 
+#### Frontend Tests
+
+**How to Run:**
+
+```bash
+cd frontend
+npm install
+npm test
+```
+
 **CI output:** ![Screenshot_2026-03-16_at_6.51.12_PM](uploads/6aa9eba3a8f2547eb1821a31fa944eba/Screenshot_2026-03-16_at_6.51.12_PM.png){width="900" height="460"}
 
-![image.png](uploads/1832dbedc6e9b6a4e27e33d24aa5bb59/image.png){width=900 height=572}
+![image.png](uploads/1832dbedc6e9b6a4e27e33d24aa5bb59/image.png){width="900" height="572"}
 
 ## Technology Use (30)
 
 ### UML Class Diagrams(18)
 
-Class diagrams for the backend (Spring Boot) and frontend (Node.js/Express) are documented on the [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) wiki page.
+* Class diagrams for the backend (Spring Boot) and frontend (Node.js/Express) are documented on the [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) wiki page.
 
 ### UML Sequence Diagrams(12)
 
-Sequence diagrams for the most complex methods in the frontend and backend are documented on the [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) wiki page.
+* Sequence diagrams for the most complex methods in the frontend and backend are documented on the [Design](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) wiki page.
 
 ## Scrum process (30)
 
-### Gitlab tools use (20)
-
-- **Scrum board structure and placement**:
-- **User story board (sorted by priority)**:
-- **Product backlog (sorted by priority)**:
-- **User stories linked to subtasks**:
-- **Issue discussions and developer notes**:
-- **Definition of Done (DoD) for all tasks**:
-- DoD for **coding tasks** must include as a minimum:
-  - Implementation
-  - Testing
-  - Review
-  - Refactoring
-
 ### Agile Meetings (10)
 
-**ROLES**
+**Roles**
 
-Scrum Master - Lucas
+Scrum Master: Lucas
 
-Product Owner - Sophie
+Product Owner: Sophie
 
-Developers - Chehak, Yingqi, Kieran, Caitlin, Iliyan
+Developers: Chehak, Yingqi, Kieran, Caitlin, Iliyan
 
-**Sprint Stand Up/Planning Meeting Notes - March 12**
+**Stand Up / Meeting Notes - Thurs., Mar. 12 @ 1:00 pm**
 
 Chosen User Story: [Scatter Plot](/cis3760w26/saffron/icav/-/issues/4)
 
@@ -145,19 +141,19 @@ Chosen User Story: [Scatter Plot](/cis3760w26/saffron/icav/-/issues/4)
 
 Notes:
 
-- everything due 12pm Monday so deployment can be fixed
-- Keep commenting within the gitlab
+- Everything due 12 pm Monday so deployment can be fixed
+- Keep commenting within the GitLab
 
-**Sprint Retrospective - Mar 10**
+**Sprint Retrospective - Tues., Mar. 10 @ 9 pm**
 
 What went well:
 
-- everyone was present
-- distributed work perfectly
-- everyone helped when needed (good communication)
+- Everyone was present
+- Distributed work perfectly
+- Everyone helped when needed; good communication
 - Documented wiki very well
 - Everyone did their part on time and by the due date set
-- user story was vertical slice and relationship was clearly documented in wiki
+- User story was vertical slice and relationship was clearly documented in wiki
 
 What could be improved:
 
@@ -166,37 +162,30 @@ What could be improved:
 
 New implementations:
 
-- add stubs to the pipeline so the pipeline won't fail
+- Add stubs to the pipeline so the pipeline won't fail
 - Make sure to adhere to deadlines, and finish earlier
 - Everyone participating in the merge requests so they are accepted faster
 
-**Backlog Refinement - Mar 10**
+**Backlog Refinement - Tues., Mar. 10 @ 9:30 pm**
 
-- Broke chosen user story into 4 components, being the RESTful task, deployment task, implementation task, as well as unit test task.
+- Broke chosen user story into 4 components: RESTful task, deployment, implementation, and unit testing.
 - Went through remaining user stories and reviewed the purpose and complexity of the user stories
 - Created acceptance criteria for remaining user stories to ensure smooth transition for next weeks sprint
 
-Documentation for:
-
-- Sprint Planning
-- Stand up
-- Backlog Refinement
-  - During backlog refinement you must add new user stories as necessary to ensure that there are two new user stories at the top of your backlog that have story points and acceptance criteria.
-- Sprint Retrospective from previous sprint
-
 ## Required Links
 
-- [Issue Board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2367)
+- [Sprint 6 Issues Board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2367)
 - Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
-  - one
-  - two
-  - three
-- Provide a link to the commits page. Include explanation if you wish.
-- Provide a link to the branches page. Include explanation if you wish.
-- Provide a link to the **burndown chart** for this sprint. Include explanation if you wish.
-- Provide a link to the **GitLab analytics dashboard**:
-  - Productivity metrics. Include explanation if you wish.
-  - Contribution metrics. Include explanation if you wish.
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/12
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/11
+  - https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/10
+- [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
+- [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
+- [Burndown chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/cadences/165/iterations/3001)
+- Provide a link to the GitLab [analytics dashboard](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/dashboards):
+  * [Productivity metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/productivity_analytics?group_id=cis3760w26/saffron&merged_after=2026-01-31T00:00:00Z&merged_before=2026-03-02T23:59:59Z)
+  * [Contribution metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics)
+- Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
 
 ---
 
