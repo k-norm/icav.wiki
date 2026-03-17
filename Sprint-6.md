@@ -101,6 +101,8 @@ Find the full Jacoco report at: backend/build/reports/jacoco/test/html/index.htm
 
 **Jacoco html report:** ![Screenshot_2026-03-16_at_6.42.52_PM](uploads/b1a5bbcb9855aa8ac1ba87e05966e143/Screenshot_2026-03-16_at_6.42.52_PM.png){width="900" height="164"}
 
+**CI output:** ![Screenshot_2026-03-16_at_6.51.12_PM](uploads/6aa9eba3a8f2547eb1821a31fa944eba/Screenshot_2026-03-16_at_6.51.12_PM.png){width="900" height="460"}
+
 #### Frontend Tests
 
 **How to Run:**
@@ -114,8 +116,6 @@ npm test
 **Coverage**: \~92.64%
 
 ![image.png](uploads/cd73f63dfe564a171e9c3c54b132d3c5/image.png){width="900" height="380"}
-
-**CI output:** ![Screenshot_2026-03-16_at_6.51.12_PM](uploads/6aa9eba3a8f2547eb1821a31fa944eba/Screenshot_2026-03-16_at_6.51.12_PM.png){width="900" height="460"}
 
 </details>
 
