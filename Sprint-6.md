@@ -286,11 +286,11 @@ New implementations:
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/12 - Wrote frontend tests for the scatter plot, and updated frontend tests for the bar chart for better coverage.
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+-  Added required links and documentation on the frontend tests.
 
 **Git Activity:**
 
