@@ -109,7 +109,7 @@ npm test
 
 **Coverage**: \~92.64%
 
-![image.png](uploads/cd73f63dfe564a171e9c3c54b132d3c5/image.png){width=900 height=380}
+![image.png](uploads/cd73f63dfe564a171e9c3c54b132d3c5/image.png){width="900" height="380"}
 
 **CI output:** ![Screenshot_2026-03-16_at_6.51.12_PM](uploads/6aa9eba3a8f2547eb1821a31fa944eba/Screenshot_2026-03-16_at_6.51.12_PM.png){width="900" height="460"}
 
@@ -131,15 +131,13 @@ npm test
 
 **Roles**
 
-Scrum Master: Lucas
-
-Product Owner: Sophie
-
-Developers: Chehak, Yingqi, Kieran, Caitlin, Iliyan
+* Scrum Master: Lucas
+* Product Owner: Sophie
+* Developers: Chehak, Yingqi, Kieran, Caitlin, Iliyan
 
 **Stand Up / Meeting Notes - Thurs., Mar. 12 @ 1:00 pm**
 
-Chosen User Story: [Scatter Plot](cis3760w26/saffron/icav#4)
+Chosen User Story: [Scatter Plot](/cis3760w26/saffron/icav/-/issues/4)
 
 ![image](uploads/851810e8c119058340a40d03dc91c91e/image.png){width="654" height="399"}
 
