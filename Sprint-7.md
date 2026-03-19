@@ -126,14 +126,15 @@ This is a list of things we are no longer assigning grades for, but for which we
 
 ## Required Links
 
-- Provide a link to the scrum board for this sprint. Include explanation if you wish.
-- Provide links to at least three merge requests as proof of  code reviews. Include explanation if you wish.
-	- one
-	- two
-	- three
-- Provide a link to the commits page. Include explanation if you wish.
-- Provide a link to the branches page. Include explanation if you wish.
-- Provide a link to the **burndown chart** for this sprint. Include explanation if you wish.
-- Provide a link to the **GitLab analytics dashboard**:
-  - Productivity metrics. Include explanation if you wish.
-  - Contribution metrics. Include explanation if you wish.
+- [Sprint 7 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2407)
+* Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
+  * one
+  * two
+  * three
+* [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
+* [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
+* [Burndown chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/cadences/165/iterations/3001)
+* Provide a link to the GitLab [analytics dashboard](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/dashboards):
+  * [Productivity metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/analytics/productivity_analytics?group_id=cis3760w26/saffron&merged_after=2026-01-31T00:00:00Z&merged_before=2026-03-02T23:59:59Z)
+  * [Contribution metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics)
+* Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
