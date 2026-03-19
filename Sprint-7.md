@@ -126,7 +126,7 @@ This is a list of things we are no longer assigning grades for, but for which we
 
 ## Required Links
 
-- [Sprint 7 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2407)
+* [Sprint 7 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2407)
 * Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
   * one
   * two
