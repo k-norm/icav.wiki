@@ -140,4 +140,10 @@ The backend exposes a REST API following CRUD principles. The base URL for all e
 
 ### Implemented
 
+1) Scatter Plot
+
+2) Stacked Bar Chart
+
+3) Canada-wide Heatmap
+
 ### Planned
