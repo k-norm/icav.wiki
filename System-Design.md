@@ -138,6 +138,6 @@ The backend exposes a REST API following CRUD principles. The base URL for all e
 
 ## Visualizations
 
-## Implemented
+### Implemented
 
-## Planned
+### Planned
