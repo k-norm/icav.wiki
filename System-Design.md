@@ -142,6 +142,10 @@ The backend exposes a REST API following CRUD principles. The base URL for all e
 
 1) Scatter Plot
 
+This map is important Kimberly Black (manager of parks and recreation services) because it helps them identify provinces with both low accessibility as well and deteriorating infrastructure.
+
+This visualization helps the viewer answer: "where should funding be allocated in order to provide 
+
 2) Stacked Bar Chart
 
 3) Canada-wide Heatmap
