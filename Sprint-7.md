@@ -87,13 +87,22 @@ _For this template, just provide the links + short notes below:_
 
 ## Scrum process (5)
 
+**Roles**
+
+* Scrum Master: Lucas
+* Product Owner: Sophie
+* Developers: Chehak, Yingqi, Kieran, Caitlin, Iliyan
+
 ### Sprint Meeting Notes
 
-#### Sprint Planning Meeting
+#### Sprint Planning Meeting - Mar 19 @ 1:00pm
+
+Chosen User Story: [Heatmap](/cis3760w26/saffron/icav/-/issues/12)
+
 ![image](uploads/537e1a11b322e9a07c00154675614836/image.png){width=458 height=599}
 ![image](uploads/6676fda17499cfaf674a0be11936209d/image.png){width=468 height=423}
 
-#### Sprint Retrospective Notes
+#### Sprint Retrospective Notes - Mar 17 @ 9:00pm
 
 **What went well**
 
@@ -117,7 +126,7 @@ _For this template, just provide the links + short notes below:_
 
 - Keep due dates latest monday at noon so we have time to deploy
 
-### Sprint Backlog
+### Sprint Backlog - Mar 17 @ 9:00pm
 - Created the [Heatmap issue](cis3760w26/saffron/icav#12)
 - Created the [Pie-Chart issue](cis3760w26/saffron/icav#13) 
 
