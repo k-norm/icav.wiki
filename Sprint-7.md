@@ -6,7 +6,7 @@
 
 15 marks for implementation, 5 marks for updated design documents
 
-_provide direct links to the user story you want graded. You may add commentary if you wish_
+- **Chosen User Story:** [Heatmap issue](cis3760w26/saffron/icav#12)
 
 - link to the updated table describing the RESTful endpoints
 - link to updated design diagrams.
@@ -132,7 +132,8 @@ Chosen User Story: [Heatmap](cis3760w26/saffron/icav#12)
 
 #### User story composition (5)
 
-- repeat the links to the two user stories here. The TA grading this section may not be the same TA who grades implementation.
+- [Pie-Chart issue](cis3760w26/saffron/icav#13) 
+- [Heatmap issue](cis3760w26/saffron/icav#12)
 
 ## Required Links
 
