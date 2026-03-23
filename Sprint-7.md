@@ -14,7 +14,7 @@
 
 - **User story**: Fix data binding and filtering in the Canada facility condition heatmap map so that:
   1. All provinces and territories are included correctly via their SVG map elements.
-  2. Condition color and filtering works for every data category (excellent/very-good/good/fair/poor).
+  2. Condition colour and filtering works for every data category (excellent/very-good/good/fair/poor).
   3. Text labels show on every province.
 
 #### Backend impact
@@ -48,7 +48,7 @@
      - For text: cursor pointer and code label remains static (no fill change) while retaining readability.
    - event listeners for `mouseover`, `mousemove`, `mouseout` populate tooltip with:
      - province, condition category, excellent, poor, total facilities.
-6. `use` element extra sanity handling (still exists but with the same behavior):
+6. `use` element extra sanity handling (still exists but with the same behaviour):
    - Query `document.querySelectorAll('use[data-province]')`
    - Reapply fill and tooltip events to each referenced symbol shape.
 7. Filtering in `applyFilter(filterValue)`:
@@ -275,7 +275,7 @@ _For this template, just provide the links + short notes below:_
 
 #### Sprint Planning Meeting - Mar. 19 @ 1:00pm
 
-Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav#12)
+Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
 
 ![image](uploads/537e1a11b322e9a07c00154675614836/image.png){width="458" height="599"} ![image](uploads/6676fda17499cfaf674a0be11936209d/image.png){width="468" height="423"}
 
@@ -303,7 +303,7 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 - Keep due dates latest Monday at noon so we have time to deploy
 
-### Sprint Backlog - Mar 17 @ 9:00pm
+#### Sprint Backlog - Mar. 17 @ 9:00pm
 
 - Created the [Heatmap issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
 - Created the [Pie-Chart issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/13)
