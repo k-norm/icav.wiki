@@ -12,7 +12,7 @@
   The `getFacilityScatterData()` method retrieves facility condition and accessibility data from two repositories, converts both datasets into maps, filters matching provinces, calculates accessibility and condition percentages, and constructs `FacilityScatterData` objects. All of this logic is handled within a single method using stream operations and inline calculations.
 
 - **Why this is technical debt:**  
-  This issue matches the **“long function”** and **lack of modularization** examples from the Technical Debt document. The method violates the **Single Responsibility Principle (SRP)**, as it performs multiple responsibilities including data retrieval, transformation, calculation, and object construction. Additionally, embedding complex logic within stream lambdas reduces readability and makes the code harder to test and maintain.
+  This issue matches the “long function” and lack of modularization examples from the Technical Debt document. The method violates the Single Responsibility Principle (SRP), as it performs multiple responsibilities including data retrieval, transformation, calculation, and object construction. Additionally, embedding complex logic within stream lambdas reduces readability and makes the code harder to test and maintain.
 
 - **Impact if we leave it as-is:**  
   This increases maintenance difficulty and the likelihood of bugs. Future changes (e.g., modifying calculations or adding new data fields) will require editing a large, complex method, increasing the risk of errors. It also makes testing more difficult since logic cannot be easily isolated, slowing development and making debugging more time-consuming.
