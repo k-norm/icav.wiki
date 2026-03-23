@@ -138,16 +138,49 @@ The backend exposes a REST API following CRUD principles. The base URL for all e
 
 ## Visualizations
 
+This section identifies visualizations in the ICAV application, divided into **Implemented** (currently deployed) and **Planned** (scheduled for future sprints).
+
+---
+
 ### Implemented
 
-1) Scatter Plot
+#### Scatter Plot: Facility Accessibility vs. Poor Condition by Province
 
 This map is important Kimberly Black (manager of parks and recreation services) because it helps them identify provinces with both low accessibility as well and deteriorating infrastructure.
 
 This visualization helps the viewer answer: "where should funding be allocated in order to provide 
 
-2) Stacked Bar Chart
+---
 
-3) Canada-wide Heatmap
+#### Stacked Bar Chart: Facility Condition Breakdown by Province
+
+
+---
+
+#### Canada-wide Heatmap: Facility Condition Intensity by Province
+
+This visualization is important for **Kimberly Black (manager of parks and recreation services)** because it provides an immediate geographic overview of facility condition quality across Canada, letting her spot regional patterns and outliers without reading a data table, and quickly prioritize which provinces need the most attention.
+
+This visualization helps the viewer answer: "Which provinces have the highest concentration of facilities in excellent condition, and which are falling furthest behind?"
+
+- **Data sources:** `FACILITY_CONDITION_DATA` (columns: `province`, `excellent`, `good`, `fair`, `poor`); endpoint: `GET /api/facilities/heatmap`
+- **Derived fields:** `excellent_percent = excellent / (excellent + good + fair + poor) × 100`; `poor_percent = poor / (excellent + good + fair + poor) × 100`; `total_facilities = excellent + good + fair + poor`; provinces categorized into 5 tiers: Excellent (≥42%), Very Good (40–41.9%), Good (38–39.9%), Fair (36–37.9%), Poor (<36%)
+- **Filters:** User-selectable province filter via dropdown; all 13 provinces and territories shown by default; filtered-out provinces are greyed out rather than removed
+- **Display:** SVG choropleth map of Canada; each province shaded on a colour gradient from dark green (highest `excellent_percent`) to orange (lowest); tooltip on hover shows province name, condition tier, `excellent_percent`, `poor_percent`, and `total_facilities`; colour legend included
+
+---
 
 ### Planned
+
+#### Comparison Tool for Regional Data
+
+*Epic: [2. Customization and Comparative Analysis](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/3) — [Issue #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)*
+
+This visualization is important for **Kimberly Black (manager of parks and recreation services)** because it allows her to select two or more provinces and view their key accessibility and condition metrics side by side, enabling direct benchmarking to support evidence-based funding and planning decisions.
+
+This visualization helps the viewer answer: "How do the accessibility rates and facility condition profiles of two or more selected provinces compare to each other?"
+
+- **Data sources:** `FACILITY_CONDITION_DATA` (columns: `province`, `excellent`, `good`, `fair`, `poor`) and `FACILITY_ACCESSIBILITY_DATA` (columns: `province`, `accessible`, `not_accessible`)
+- **Derived fields:** Per selected province — `accessible_percent = accessible / (accessible + not_accessible) × 100`; `poor_percent = poor / total × 100`; `excellent_percent = excellent / total × 100`; `total_facilities = excellent + good + fair + poor`
+- **Filters:** User selects a minimum of 2 provinces to compare; data updates dynamically on selection; provinces with missing data display a clear "no data" indicator rather than breaking the chart
+- **Display:** Side-by-side grouped chart per selected province showing condition breakdown and accessibility metrics; multi-province selection UI with dynamic updates
