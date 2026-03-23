@@ -21,12 +21,31 @@
   Refactor the method into smaller, modular helper functions that each handle a single responsibility. For example, separate data retrieval, map creation, percentage calculations, and object construction into distinct methods. This would improve readability, reusability, and testability. Completion would be indicated by shorter, clearer methods and preserved functionality.  
   - Related tech tasks: **TO-DO**
 
-- **2: Team & Process Debt Category**
+##### Issue 2:  (Team & Process Debt Category)
+
+- **Category:** Team & Process Debt Category 
+
+- **Location in project:**  
+  - Duplicate issues created for tests on issue board: [Unit Tests] issue (https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/5) and the linked children in the issue for the [Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) user story.   
+
+- **Current behaviour / design (what it is now):**  
+  
+
+- **Why this is technical debt:**  
+  
+
+- **Impact if we leave it as-is:**  
+  
+
+- **Proposed high-level remediation:**  
+  
+  - Related tech tasks: **TO-DO**
 
 
 - **3:** 
 
-
+TO-DO
 
 - **4:**
 
+TO-DO
