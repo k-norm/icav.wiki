@@ -152,11 +152,12 @@ _For this template, just provide the links + short notes below:_
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Sprint Meeting Notes - Provided the notes for the sprint meetings we had during this sprint. Detailed our planning sprint, our sprint backlog meeting, and our sprint retrospective.
+- [System Design — Visualizations section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) - Created the entries for the Stacked Bar Chart and the Scatter Plot
 
 **Git Activity:**
 
