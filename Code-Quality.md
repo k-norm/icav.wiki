@@ -21,26 +21,29 @@
   Refactor the method into smaller, modular helper functions that each handle a single responsibility. For example, separate data retrieval, map creation, percentage calculations, and object construction into distinct methods. This would improve readability, reusability, and testability. Completion would be indicated by shorter, clearer methods and preserved functionality.  
   - Related tech tasks: **TO-DO**
 
-##### Issue 2:  (Team & Process Debt Category)
+##### Issue 2: Duplicate issues on issue board (Team & Process Debt Category)
 
-- **Category:** Team & Process Debt Category 
+- **Category:** Team & Process Debt Category: Ambiguous tasks
 
 - **Location in project:**  
-  - Duplicate issues created for tests on issue board: [Unit Tests](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/5) issue and the linked children in the issue for the [Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) user story.   
+  - Process: Duplicate issues created for tests on issue board: [Unit Tests](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/5) issue and the linked children in the issue for the [Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) user story.   
 
-- **Current behaviour / design (what it is now):**  
-  
+- **Current behaviour / design (what it is now):**    
+The current process reflects two conflicting issues on our sprint 5 issue board that essentially references the same thing: unit tests. One issue is dedicated to unit tests, while additional overlapping tasks appear within a user story. This creates redundancy, where the same work is being tracked in more than one place without a clear single source of truth.
 
 - **Why this is technical debt:**  
-  
+This reflects process-related technical debt, specifically poor task organization and lack of clear issue tracking practices. In the technical debt doc, this can fall under ambiguous tasks. This indicates a breakdown in agile project management practices, where issues should be well-scoped, non-duplicative, and clearly linked. Without proper structure, the team loses traceability and clarity in its development process. 
 
 - **Impact if we leave it as-is:**  
-  
+This creates confusion about task ownership and progress tracking. Team members may duplicate work, miss required testing, or update only one of the issues, leading to inconsistent project documentation. Over time, this can slow down development and raise the risk of incomplete or improperly tested features. 
 
 - **Proposed high-level remediation:**  
   
+  - Consolidating duplicate issues into one primary issue with properly linked sub-tasks  
+  - Defining clear guidelines for when to create standalone issues vs. sub-issues  
+  - Regularly reviewing and cleaning up the issue board during sprint meetings  
+ 
   - Related tech tasks: **TO-DO**
-
 
 - **3:** 
 
