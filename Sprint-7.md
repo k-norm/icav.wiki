@@ -6,10 +6,58 @@
 
 15 marks for implementation, 5 marks for updated design documents
 
-- **Chosen User Story:** [Heatmap issue](cis3760w26/saffron/icav#12)
-
+- **Chosen User Story:** [Heatmap issue](/cis3760w26/saffron/icav/-/issues/12)
 - link to the updated table describing the RESTful endpoints
 - link to updated design diagrams.
+
+### Heatmap Fix Implementation Summary
+
+- Updated `frontend/server.js` Heatmap endpoint to fix PEI and Newfoundland/Labrador display issues.
+- Stopped relying only on `path[data-province]`; added support for `use[data-province]` and `text[data-province]` in data binding, hover, and filtering.
+- Added province labels for each `g[data-province]` group with auto position coordinates and `title` tooltip.
+- Updated CSS for `text[data-province]` and heatmap hover to ensure labels are readable and consistent with the map look.
+- Added `applyFilter` support for all three SVG element types and preserve old behavior for "All" and category-specific filter states.
+
+#### Code snippets
+
+- map label style:
+
+```css
+text[data-province] {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: middle;
+  fill: white;
+  stroke: rgba(0,0,0,0.8);
+  stroke-width: 1px;
+  paint-order: stroke;
+  pointer-events: none;
+}
+```
+
+- filter logic target update:
+
+```js
+querySelectorAll('path[data-province], use[data-province], text[data-province]')
+```
+
+- PEI explicit use support:
+
+```js
+group.querySelectorAll('use').forEach(use => use.setAttribute('data-province','PE'));
+```
+
+#### Result
+
+- PEI is now shown with correct condition color and tooltip details.
+- NL St. John portion and all other provinces are properly filtered (good/excellent/fair/poor) without extra provinces staying visible.
+
+#### Verification
+
+- `node -c frontend/server.js` passes syntax check.
+- Manual browser check of heatmap filters and hover tooltips.
 
 #### Visualizations (20)
 
@@ -97,43 +145,43 @@ _For this template, just provide the links + short notes below:_
 
 #### Sprint Planning Meeting - Mar 19 @ 1:00pm
 
-Chosen User Story: [Heatmap](cis3760w26/saffron/icav#12)
+Chosen User Story: [Heatmap](/cis3760w26/saffron/icav/-/issues/12)
 
-![image](uploads/537e1a11b322e9a07c00154675614836/image.png){width=458 height=599}
-![image](uploads/6676fda17499cfaf674a0be11936209d/image.png){width=468 height=423}
+![image](uploads/537e1a11b322e9a07c00154675614836/image.png){width="458" height="599"} ![image](uploads/6676fda17499cfaf674a0be11936209d/image.png){width="468" height="423"}
 
 #### Sprint Retrospective Notes - Mar 17 @ 9:00pm
 
 **What went well**
 
-- everyone communicated 
-- completed work on time 
-- Solid agreement over user story and how to implement 
-- Everyone did diagram tasks too and wiki tasks 
-- Due dates were followed, so we had lots of time to figure out pipeline and deployment 
-- MRs were done in a more timely fashion than last week 
-- Lots of time to help if needed as we were very on top of everything 
-- Broke down task very well and assigned clearly 
-- Tried to merge earlier which helped 
-- Good system going 
+- everyone communicated
+- completed work on time
+- Solid agreement over user story and how to implement
+- Everyone did diagram tasks too and wiki tasks
+- Due dates were followed, so we had lots of time to figure out pipeline and deployment
+- MRs were done in a more timely fashion than last week
+- Lots of time to help if needed as we were very on top of everything
+- Broke down task very well and assigned clearly
+- Tried to merge earlier which helped
+- Good system going
 
 **What could be improved**
 
-- Deployment lowkey was on Tuesday, but that was just because of some weird things on the server (wouldn’t realistically pull; git commands were not working) 
-- Keep file we had for previous sprint, not new one 
+- Deployment lowkey was on Tuesday, but that was just because of some weird things on the server (wouldn’t realistically pull; git commands were not working)
+- Keep file we had for previous sprint, not new one
 
 **What will be implemented**
 
 - Keep due dates latest monday at noon so we have time to deploy
 
 ### Sprint Backlog - Mar 17 @ 9:00pm
-- Created the [Heatmap issue](cis3760w26/saffron/icav#12)
-- Created the [Pie-Chart issue](cis3760w26/saffron/icav#13) 
+
+- Created the [Heatmap issue](/cis3760w26/saffron/icav/-/issues/12)
+- Created the [Pie-Chart issue](/cis3760w26/saffron/icav/-/issues/13)
 
 #### User story composition (5)
 
-- [Pie-Chart issue](cis3760w26/saffron/icav#13) 
-- [Heatmap issue](cis3760w26/saffron/icav#12)
+- [Pie-Chart issue](/cis3760w26/saffron/icav/-/issues/13)
+- [Heatmap issue](/cis3760w26/saffron/icav/-/issues/12)
 
 ## Required Links
 
@@ -201,7 +249,7 @@ Chosen User Story: [Heatmap](cis3760w26/saffron/icav#12)
 **Wiki Contributions:**
 
 - Sprint Meeting Notes - Provided the notes for the sprint meetings we had during this sprint. Detailed our planning sprint, our sprint backlog meeting, and our sprint retrospective.
-- [System Design — Visualizations section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) - Created the entries for the [Stacked Bar Chart](cis3760w26/saffron/icav#4) and the [Scatter Plot](cis3760w26/saffron/icav#3)
+- [System Design — Visualizations section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) - Created the entries for the [Stacked Bar Chart](/cis3760w26/saffron/icav/-/issues/4) and the [Scatter Plot](/cis3760w26/saffron/icav/-/issues/3)
 
 **Git Activity:**
 
@@ -248,7 +296,15 @@ Chosen User Story: [Heatmap](cis3760w26/saffron/icav#12)
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- Fixed Heatmap rendering for PEI `use`-based SVG shapes and NL labels in `frontend/server.js`.
+- Updated filter semantics to include `path`, `use`, and `text` elements under `applyFilter`.
+- Added province labels, tooltips, and hover styling for all provinces.
+- Documented the Heatmap fix in the top section of this wiki (implementation summary and code snippets).
+
+---
+
+- [!14](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/14) - Added Missing PEI Heatmap Coverage
+- [!13](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/13) - Heatmap Feature and Backend Tests
 
 **Wiki Contributions:**
 
@@ -277,3 +333,4 @@ Chosen User Story: [Heatmap](cis3760w26/saffron/icav#12)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
+
