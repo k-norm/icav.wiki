@@ -7,7 +7,7 @@
 ### Location in project:  
 **Code:**  
 [`ca.uoguelph.socs.cis3760.icav.service.FacilityConditionService`](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/4bb4488889f6145df2e9f732ce8c81284f57daae/backend/src/main/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionService.java)  
-- `getFacilityScatterData()`  
+Function of interest: `getFacilityScatterData()`  
 
 ### Current behaviour / design (what it is now):  
 The `getFacilityScatterData()` method retrieves facility condition and accessibility data from two repositories, converts both datasets into maps, filters matching provinces, calculates accessibility and condition percentages, and constructs `FacilityScatterData` objects for each province. All of this logic is implemented within a single method using stream operations and inline calculations.
