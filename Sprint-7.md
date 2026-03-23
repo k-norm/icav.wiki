@@ -191,24 +191,6 @@ function applyFilter(filterValue) {
 
 ---
 
-## Individual Contributions
-
-<details>
-<summary>Click to expand</summary>
-
-### Yingqi Xu
-
-**Code Contributions:**
-- N/A
-
-**Wiki Contributions:**
-- [System Design — Visualizations section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) — Created the section and wrote documentation for Docker, components, chart issues.
-
-#### Verification
-
-- `node -c frontend/server.js` passes syntax check.
-- Manual browser check of heatmap filters and hover tooltips.
-
 #### Visualizations (20)
 
 - Link to [**Visualizations** section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) of **System Design** wiki page
@@ -487,4 +469,3 @@ Chosen User Story: [Heatmap](/cis3760w26/saffron/icav/-/issues/12)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
-
