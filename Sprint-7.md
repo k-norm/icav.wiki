@@ -97,7 +97,7 @@ _For this template, just provide the links + short notes below:_
 
 #### Sprint Planning Meeting - Mar 19 @ 1:00pm
 
-Chosen User Story: [Heatmap](/cis3760w26/saffron/icav/-/issues/12)
+Chosen User Story: [Heatmap](cis3760w26/saffron/icav#12)
 
 ![image](uploads/537e1a11b322e9a07c00154675614836/image.png){width=458 height=599}
 ![image](uploads/6676fda17499cfaf674a0be11936209d/image.png){width=468 height=423}
