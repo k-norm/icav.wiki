@@ -155,13 +155,10 @@ This section identifies visualizations in the ICAV application, divided into **I
 
 **Data & transformations:**
 
-- **Data sources:** facility_condition_data (columns: province, excellent, good, fair, poor) and facility_accessibility_data (columns: province, accessible, not_accessible); endpoint: GET /api/facilities/scatter
-
-- **Derived fields:** poor_percent = poor / (excellent + good + fair + poor) * 100; accessible_percent = accessible / (accessible + not_accessible) * 100; total_facilities = excellent + good + fair + poor (used to determine bubble volume)
-
+- **Data sources:** `facility_condition_data` (columns: `province`, `excellent`, `good`, `fair`, `poor`) and `facility_accessibility_data` (columns: `province`, `accessible`, `not_accessible`); endpoint: `GET /api/facilities/scatter`
+- **Derived fields:** `poor_percent = poor / (excellent + good + fair + poor) * 100`; `accessible_percent = accessible / (accessible + not_accessible) * 100`; `total_facilities = excellent + good + fair + poor` (used to determine bubble volume)
 - **Filters:** Intersection filter applied; strictly includes provinces that possess complete records in both the condition and accessibility tables.
-
-- **Display:** 2D bubble scatter plot; X-axis represents accessible_percent, Y-axis represents poor_percent, and bubble size represents total_facilities; tooltip on hover displays exact province data.
+- **Display:** 2D bubble scatter plot; X-axis represents `accessible_percent`, Y-axis represents `poor_percent`, and bubble size represents `total_facilities`; tooltip on hover displays exact province data.
 
 ---
 
@@ -174,9 +171,9 @@ This section identifies visualizations in the ICAV application, divided into **I
 **Question answered:** This visualization helps the viewer answer: "What is the total volume of public facilities in each province/territory, and how are those totals broken down by condition?"
 
 **Data & transformations:**
-- **Data Sources:**; 
-- **Derived Fields:**
-- **Filters:**
+- **Data sources:** `facility_condition_data` (columns: `province`, `excellent`, `good`, `fair`, `poor`); endpoint: `GET /api/facilities/condition/stats` *(Update endpoint if your controller routing differs)*
+- **Derived fields:** `total_facilities = excellent + good + fair + poor`; proportional percentages calculated for tooltips (`excellent_percent`, `good_percent`, `fair_percent`, `poor_percent`) rounded to two decimal places.
+- **Filters:** None applied; all 13 provinces and territories are included and ordered alphabetically by default.
 - **Display:** Side-by-side stacked bar chart per province and territory showing number of facilities on the y-axis. Each "stack" of the bar chart details one of the facility condition categories (Excellent, Good, Fair, Poor).
  
 
