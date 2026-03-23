@@ -10,18 +10,68 @@
 - link to the updated table describing the RESTful endpoints
 - link to updated design diagrams.
 
-### Heatmap Fix Implementation Summary
+### Heatmap User Story Full Implementation
 
-- Updated `frontend/server.js` Heatmap endpoint to fix PEI and Newfoundland/Labrador display issues.
-- Stopped relying only on `path[data-province]`; added support for `use[data-province]` and `text[data-province]` in data binding, hover, and filtering.
-- Added province labels for each `g[data-province]` group with auto position coordinates and `title` tooltip.
-- Updated CSS for `text[data-province]` and heatmap hover to ensure labels are readable and consistent with the map look.
-- Added `applyFilter` support for all three SVG element types and preserve old behavior for "All" and category-specific filter states.
+- **User story**: Fix data binding and filtering in the Canada facility condition heatmap map so that:
+  1. All provinces and territories are included correctly via their SVG map elements.
+  2. Condition color and filtering works for every data category (excellent/very-good/good/fair/poor).
+  3. Text labels show on every province.
 
-#### Code snippets
+#### Backend impact
+- No backend code changes were required for this user story; heatmap endpoint `/api/facilities/heatmap` already provides:
+  - `province`, `excellent_percent`, `poor_percent`, `total_facilities` data.
 
-- map label style:
+#### Frontend changes in `frontend/server.js` (Heatmap route)
+1. Data source capture and computed map
+   - checkbox: `provincesData = {}` and `dataMap` to map `province` (full name) to records.
 
+2. In SVG load sequence (after fetch `CanadaMap.svg`):
+   - For each `g[id]` (province groups): set `data-province`.
+   - For each `path` inside group: set same `data-province` as group for direct color/hover.
+   - For any `use` elements found inside provinces: set matching `data-province` as well.
+
+3. Province label Injection:
+   - Pre-defined centers object for all provinces and territories.
+   - For each `g[data-province]` with a known center:
+     - Add `<title>` child with full province name.
+     - Add `<text data-province='XX'>` at center with province abbreviation (e.g., `ON`).
+     - Styling uses text fill/stroke for readability.
+
+4. Appearance and hover style updates in `<style>`:
+   - `path[data-province], use[data-province]` stroke and hover + scaling.
+   - New rule `text[data-province]` (font-family, font-size 14, bold, white with dark stroke, `pointer-events: none`).
+   - `.hidden` style covers both `path` and `use`.
+
+5. Color assignment + hover tooltip logic on `path/use/text`:
+   - Single loop:
+     - for each element: `const code = element.getAttribute('data-province')` + `const item = dataMap[codeToName[code]]` fallback.
+     - `provincesData[code] = item`.
+     - For paths and uses: `element.style.fill = excellentToColor(item.excellent_percent)`.
+     - For text: cursor pointer and code label remains static (no fill change) while retaining readability.
+   - event listeners for `mouseover`, `mousemove`, `mouseout` populate tooltip with:
+     - province, condition category, excellent, poor, total facilities.
+
+6. `use` element extra sanity handling (still exists but with the same behavior):
+   - Query `document.querySelectorAll('use[data-province]')`
+   - Reapply fill and tooltip events to each referenced symbol shape.
+
+7. Filtering in `applyFilter(filterValue)`:
+   - Query `document.querySelectorAll('path[data-province], use[data-province], text[data-province]')`.
+   - For each element:
+     - if no data or `filterValue === 'all'` => show and reset opacity.
+     - else category check via `getConditionCategory(data.excellent_percent)`.
+     - matching category => show with normal style.
+     - non-matching => for shape elements add class `.hidden` and set `element.style.display = 'none'`, for text reduce opacity to `0.3`.
+   - Explicit backup for PEI `use[data-province="PE"]` to ensure toggling mirrors the group state.
+
+8. Utility functions added/maintained:
+   - `getConditionCategory(excellentPercent)` maps percent to categories: `excellent`, `very-good`, `good`, `fair`, `poor`.
+   - `excellentToColor(excellentPercent)` maps categories to hex colors.
+
+
+#### Detailed code snippets (exact pieces from final implementation)
+
+- CSS for labels and hover:
 ```css
 text[data-province] {
   font-family: 'Segoe UI', Roboto, Arial, sans-serif;
@@ -35,24 +85,124 @@ text[data-province] {
   paint-order: stroke;
   pointer-events: none;
 }
+
+path[data-province], use[data-province] {
+  stroke: #fff;
+  stroke-width: 1.5;
+  cursor: pointer;
+  filter: drop-shadow(0 1px 2px rgba(0,0,0,0.1));
+}
+
+path[data-province]:hover, use[data-province]:hover {
+  stroke-width: 2.5;
+  stroke: #333;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2)) brightness(1.1);
+  transform: scale(1.02);
+}
 ```
 
-- filter logic target update:
-
+- SVG mapping and `data-province` attachment:
 ```js
-querySelectorAll('path[data-province], use[data-province], text[data-province]')
+const allowedProvinces = ['BC','AB','SK','MB','ON','QC','NB','NS','PE','NL','YT','NT','NU'];
+document.querySelectorAll('g[id]').forEach(group => {
+  const provinceCode = group.id;
+  if (allowedProvinces.includes(provinceCode)) {
+    group.setAttribute('data-province', provinceCode);
+    group.querySelectorAll('path').forEach(path => path.setAttribute('data-province', provinceCode));
+
+    if (provinceCode === 'PE') {
+      group.querySelectorAll('use').forEach(use => use.setAttribute('data-province', 'PE'));
+    }
+  }
+});
 ```
 
-- PEI explicit use support:
-
+- Label placement snippet:
 ```js
-group.querySelectorAll('use').forEach(use => use.setAttribute('data-province','PE'));
+document.querySelectorAll('g[data-province]').forEach(group => {
+  const code = group.getAttribute('data-province');
+  const center = provinceCenters[code];
+  if (center) {
+    const titleEl = document.createElementNS('http://www.w3.org/2000/svg', 'title');
+    titleEl.textContent = codeToName[code] || code;
+    group.appendChild(titleEl);
+
+    const text = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    text.setAttribute('x', center[0]);
+    text.setAttribute('y', center[1]);
+    text.setAttribute('data-province', code);
+    text.textContent = code;
+    group.appendChild(text);
+  }
+});
+```
+
+- Filter code (full check):
+```js
+function applyFilter(filterValue) {
+  document.querySelectorAll('path[data-province], use[data-province], text[data-province]').forEach(element => {
+    const code = element.getAttribute('data-province');
+    const data = provincesData[code];
+    if (!data || filterValue === 'all') {
+      if (element.tagName === 'path' || element.tagName === 'use') {
+        element.classList.remove('hidden');
+        element.style.display = '';
+      } else {
+        element.style.opacity = '1';
+      }
+    } else {
+      const category = getConditionCategory(data.excellent_percent);
+      if (category === filterValue) {
+        if (element.tagName === 'path' || element.tagName === 'use') {
+          element.classList.remove('hidden');
+          element.style.display = '';
+        } else {
+          element.style.opacity = '1';
+        }
+      } else {
+        if (element.tagName === 'path' || element.tagName === 'use') {
+          element.classList.add('hidden');
+          element.style.display = 'none';
+        } else {
+          element.style.opacity = '0.3';
+        }
+      }
+    }
+  });
+
+  document.querySelectorAll('use[data-province="PE"]').forEach(element => {
+    const peiCategory = getConditionCategory(provincesData['PE']?.excellent_percent || 0);
+    element.style.display = (filterValue === 'all' || peiCategory === filterValue) ? '' : 'none';
+  });
+}
 ```
 
 #### Result
 
-- PEI is now shown with correct condition color and tooltip details.
-- NL St. John portion and all other provinces are properly filtered (good/excellent/fair/poor) without extra provinces staying visible.
+- All provinces and territories are now included in heatmap data binding and filter rendering.
+- Condition filtering and tooltips work correctly for each category.
+- Province labels are present on map, visible over all fill colors, with `<title>` and hover semantics.
+- No broken behavior introduced in other charts or endpoints.
+
+#### Verification performed
+
+- `node -c frontend/server.js` (syntax check) passed.
+- Manual browser check for heatmap page: labels, tooltips, filtering by each category.
+
+---
+
+## Individual Contributions
+
+<details>
+<summary>Click to expand</summary>
+
+### Yingqi Xu
+
+**Code Contributions:**
+- N/A
+
+**Wiki Contributions:**
+- [System Design — Visualizations section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) — Created the section and wrote documentation for Docker, components, chart issues.
 
 #### Verification
 
@@ -296,10 +446,14 @@ Chosen User Story: [Heatmap](/cis3760w26/saffron/icav/-/issues/12)
 
 **Code Contributions:**
 
-- Fixed Heatmap rendering for PEI `use`-based SVG shapes and NL labels in `frontend/server.js`.
-- Updated filter semantics to include `path`, `use`, and `text` elements under `applyFilter`.
-- Added province labels, tooltips, and hover styling for all provinces.
-- Documented the Heatmap fix in the top section of this wiki (implementation summary and code snippets).
+- Fully implemented heatmap bug fix in `frontend/server.js`:
+  - `data-province` assignment to `g`, `path`, and `use`.
+  - Universal `<use>` mapping and tooltip support for use-based province shapes.
+  - Generalized hover event and tooltip for `path/use/text`.
+  - Created province label injection with `title` + text for each province.
+  - Added filter support for `path/use/text` and stable `applyFilter` logic.
+  - Added color mapping by excellent percentage through `excellentToColor()` and `getConditionCategory()`.
+  - Updated CSS to include `text[data-province]` styling and `path/use` hover.
 
 ---
 
