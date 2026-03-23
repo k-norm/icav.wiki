@@ -148,11 +148,10 @@ This section identifies visualizations in the ICAV application, divided into **I
 
 *[Epic: 1. Data Visualization](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/2) — [Issue #4](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4)*
 
-> *fill in this entry using the standard template below.*
 
-**Persona & decision:** This map is important Kimberly Black (manager of parks and recreation services) because it helps them identify provinces with both low accessibility as well and deteriorating infrastructure.
+**Persona & decision:** This visualization is important for **Kimberly Black (manager of parks and recreation services)** because it helps them identify provinces with both low accessibility as well as deteriorating infrastructure. She can further use this visualization to easily explain her chosen allocations of funding in order to provide equity amongst the nation.
 
-**Question answered:** This visualization helps the viewer answer: "where should funding be allocated in order to provide 
+**Question answered:** This visualization helps the viewer answer: "where should funding be allocated to provide the highest utility amongst provinces/territories?"
 
 **Data & transformations:**
  
@@ -165,9 +164,9 @@ This section identifies visualizations in the ICAV application, divided into **I
 
 > *fill in this entry using the standard template below.*
 
-**Persona & decision:**
+**Persona & decision:** This visualization is important for **Kimberly Black (manager of parks and recreation services)** because it provides a side-by-side comparison amongst provinces and territories that detail the number of facilities that fall into either the excellent, good, fair, or poor categories
 
-**Question answered:**
+**Question answered:** This visualization helps the viewer answer: "What is the proportional breakdown of public facility conditions within each province, and which regions have the highest share of 'excellent' or 'poor' facilities?"
 
 **Data & transformations:**
  
