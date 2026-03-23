@@ -154,10 +154,14 @@ This section identifies visualizations in the ICAV application, divided into **I
 **Question answered:** This visualization helps the viewer answer: "where should funding be allocated to provide the highest utility amongst provinces/territories?"
 
 **Data & transformations:**
-- **Data Sources:** ;endpoint: `GET /api/facilities/scatter`
-- **Derived Fields:**
-- **Filters:**
-- **Display:**
+
+- **Data sources:** facility_condition_data (columns: province, excellent, good, fair, poor) and facility_accessibility_data (columns: province, accessible, not_accessible); endpoint: GET /api/facilities/scatter
+
+- **Derived fields:** poor_percent = poor / (excellent + good + fair + poor) * 100; accessible_percent = accessible / (accessible + not_accessible) * 100; total_facilities = excellent + good + fair + poor (used to determine bubble volume)
+
+- **Filters:** Intersection filter applied; strictly includes provinces that possess complete records in both the condition and accessibility tables.
+
+- **Display:** 2D bubble scatter plot; X-axis represents accessible_percent, Y-axis represents poor_percent, and bubble size represents total_facilities; tooltip on hover displays exact province data.
 
 ---
 
