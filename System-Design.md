@@ -154,7 +154,10 @@ This section identifies visualizations in the ICAV application, divided into **I
 **Question answered:** This visualization helps the viewer answer: "where should funding be allocated to provide the highest utility amongst provinces/territories?"
 
 **Data & transformations:**
- 
+- **Data Sources:** ;endpoint: `GET /api/facilities/scatter`
+- **Derived Fields:**
+- **Filters:**
+- **Display:**
 
 ---
 
@@ -162,13 +165,15 @@ This section identifies visualizations in the ICAV application, divided into **I
 
 *[Epic: 1. Data Visualization](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/2) — [Issue #3](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3)*
 
-> *fill in this entry using the standard template below.*
-
 **Persona & decision:** This visualization is important for **Kimberly Black (manager of parks and recreation services)** because it provides a side-by-side comparison amongst provinces and territories that detail the number of facilities that fall into either the excellent, good, fair, or poor categories
 
 **Question answered:** This visualization helps the viewer answer: "What is the proportional breakdown of public facility conditions within each province, and which regions have the highest share of 'excellent' or 'poor' facilities?"
 
 **Data & transformations:**
+- **Data Sources:**; endpoint: `GET
+- **Derived Fields:**
+- **Filters:**
+- **Display:** Side-by-side stacked bar chart per province and territory showing number of facilities on the y-axis. Each "stack" of the bar chart details one of the facility condition categories (Excellent, Good, Fair, Poor).
  
 
 ---
