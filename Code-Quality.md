@@ -49,7 +49,7 @@ This creates confusion about task ownership and progress tracking. Team members 
 
 - **Category:** DevOps and CI/CD
 
-- **Location in project:** [icav/.gitlab-ci.yml](.gitlab-ci.yml)
+- **Location in project:** [icav/.gitlab-ci.yml](icav/.gitlab-ci.yml)
      
 
 - **Current behaviour / design (what it is now):**  Currently the pipeline lints and tests code but does not deploy.
@@ -70,7 +70,7 @@ This creates confusion about task ownership and progress tracking. Team members 
 
 - **Category:** Documentation
 
-- **Location in project:** [icav/README.md](README.md)
+- **Location in project:** [icav/README.md](icav/README.md)
      
 
 - **Current behaviour / design (what it is now):** The default gitlab README. This contains no information about the project.
