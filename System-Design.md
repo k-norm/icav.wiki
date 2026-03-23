@@ -146,6 +146,8 @@ This section identifies visualizations in the ICAV application, divided into **I
 
 #### Scatter Plot: Facility Accessibility vs. Poor Condition by Province
 
+*[Epic: 1. Data Visualization](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/2) — [Issue #4](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4)*
+
 > *fill in this entry using the standard template below.*
 
 **Persona & decision:** This map is important Kimberly Black (manager of parks and recreation services) because it helps them identify provinces with both low accessibility as well and deteriorating infrastructure.
@@ -159,6 +161,8 @@ This section identifies visualizations in the ICAV application, divided into **I
 
 #### Stacked Bar Chart: Facility Condition Breakdown by Province
 
+*[Epic: 1. Data Visualization](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/2) — [Issue #3](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3)*
+
 > *fill in this entry using the standard template below.*
 
 **Persona & decision:**
@@ -171,6 +175,8 @@ This section identifies visualizations in the ICAV application, divided into **I
 ---
 
 #### Canada-wide Heatmap: Facility Condition Intensity by Province
+
+*[Epic: 4. Geospatial Mapping](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/5) — [Issue #12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)*
 
 **Persona & decision:** This visualization is important for **Kimberly Black (manager of parks and recreation services)** because it provides an immediate geographic overview of facility condition quality across Canada, letting her spot regional patterns and outliers without reading a data table, and quickly prioritize which provinces need the most attention.
 
@@ -188,7 +194,7 @@ This section identifies visualizations in the ICAV application, divided into **I
 
 #### Comparison Tool for Regional Data
 
-*Epic: [2. Customization and Comparative Analysis](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/3) — [Issue #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)*
+*[Epic: 2. Customization and Comparative Analysis](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/3) — [Issue #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)*
 
 **Persona & decision:** This visualization is important for **Kimberly Black (manager of parks and recreation services)** because it allows her to select two or more provinces and view their key accessibility and condition metrics side by side, enabling direct benchmarking to support evidence-based funding and planning decisions.
 
