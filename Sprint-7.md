@@ -87,6 +87,36 @@ _For this template, just provide the links + short notes below:_
 
 ## Scrum process (5)
 
+### Sprint Meeting Notes
+
+#### Sprint Planning Meeting
+![image](uploads/537e1a11b322e9a07c00154675614836/image.png){width=458 height=599}
+![image](uploads/6676fda17499cfaf674a0be11936209d/image.png){width=468 height=423}
+
+#### Sprint Retrospective Notes
+
+**What went well**
+
+- everyone communicated 
+- completed work on time 
+- Solid agreement over user story and how to implement 
+- Everyone did diagram tasks too and wiki tasks 
+- Due dates were followed, so we had lots of time to figure out pipeline and deployment 
+- MRs were done in a more timely fashion than last week 
+- Lots of time to help if needed as we were very on top of everything 
+- Broke down task very well and assigned clearly 
+- Tried to merge earlier which helped 
+- Good system going 
+
+**What could be improved**
+
+- Deployment lowkey was on Tuesday, but that was just because of some weird things on the server (wouldn’t realistically pull; git commands were not working) 
+- Keep file we had for previous sprint, not new one 
+
+**What will be implemented**
+
+- Keep due dates latest monday at noon so we have time to deploy 
+
 #### User story composition (5)
 
 - repeat the links to the two user stories here. The TA grading this section may not be the same TA who grades implementation.
