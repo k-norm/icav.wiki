@@ -22,7 +22,7 @@
 ### Technical debt analysis (40)
 10 marks for each issue
 
-- link to Code Quality wiki page
+- link to [Code Quality](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Quality wiki page)
 - Brief note confirming that you have documented **four** technical debt issues from **four different categories**.
 
 
