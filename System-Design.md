@@ -167,10 +167,10 @@ This section identifies visualizations in the ICAV application, divided into **I
 
 **Persona & decision:** This visualization is important for **Kimberly Black (manager of parks and recreation services)** because it provides a side-by-side comparison amongst provinces and territories that detail the number of facilities that fall into either the excellent, good, fair, or poor categories
 
-**Question answered:** This visualization helps the viewer answer: "What is the proportional breakdown of public facility conditions within each province, and which regions have the highest share of 'excellent' or 'poor' facilities?"
+**Question answered:** This visualization helps the viewer answer: "What is the total volume of public facilities in each province/territory, and how are those totals broken down by condition?"
 
 **Data & transformations:**
-- **Data Sources:**; endpoint: `GET
+- **Data Sources:**; 
 - **Derived Fields:**
 - **Filters:**
 - **Display:** Side-by-side stacked bar chart per province and territory showing number of facilities on the y-axis. Each "stack" of the bar chart details one of the facility condition categories (Excellent, Good, Fair, Poor).
