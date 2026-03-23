@@ -151,7 +151,7 @@ This section identifies visualizations in the ICAV application, divided into **I
 
 **Persona & decision:** This visualization is important for **Kimberly Black (manager of parks and recreation services)** because it helps them identify provinces with both low accessibility as well as deteriorating infrastructure. She can further use this visualization to easily explain her chosen allocations of funding in order to provide equity amongst the nation.
 
-**Question answered:** This visualization helps the viewer answer: "where should funding be allocated to provide the highest utility amongst provinces/territories?"
+**Question answered:** This visualization helps the viewer answer: "Which provinces/territories have the greatest percentage of facilities that are classified as "poor", and what percentage of facilities are accessible?"
 
 **Data & transformations:**
 
