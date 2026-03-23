@@ -13,7 +13,7 @@ _provide direct links to the user story you want graded. You may add commentary 
 
 #### Visualizations (20)
 
-- link to [Visualization section of **System Design**](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) wiki page
+- Link to [**Visualizations** section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) of **System Design** wiki page
 
 ## Technology Use (55)
 
