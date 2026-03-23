@@ -1,24 +1,24 @@
 ### Technical Dept: 
 
-- ** 1: Code Quality Category
+- **1: Code Quality Category
 
 Issue:
 Reason:
 Fix:
 
-- ** 2: Team & Process Debt Category
+- **2: Team & Process Debt Category
 
 Issue:
 Reason:
 Fix:
 
-- ** 3: 
+- **3: 
 
 Issue:
 Reason:
 Fix:
 
-- ** 4:
+- **4:
 
 Issue:
 Reason:
