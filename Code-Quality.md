@@ -26,7 +26,7 @@
 - **Category:** Team & Process Debt Category 
 
 - **Location in project:**  
-  - Duplicate issues created for tests on issue board: [Unit Tests] issue (https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/5) and the linked children in the issue for the [Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) user story.   
+  - Duplicate issues created for tests on issue board: [Unit Tests](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/5) issue and the linked children in the issue for the [Stacked Bar Chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) user story.   
 
 - **Current behaviour / design (what it is now):**  
   
