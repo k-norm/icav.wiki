@@ -1,9 +1,7 @@
 ### Technical Dept: 
 
-- **1: Code Quality Category**
-
 Issue X: Short title (Category)
-Category: (e.g., Code Quality, Team & Process Debt, Testing, ...)
+Category: Code Quality
 
 Location in project:
 
