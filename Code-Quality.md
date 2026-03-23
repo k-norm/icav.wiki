@@ -45,43 +45,43 @@ This creates confusion about task ownership and progress tracking. Team members 
  
   - Related tech tasks: **TO-DO**
 
-##### Issue 3: 
+##### Issue 3: Manual deployment to server
 
-- **Category:** 
+- **Category:** DevOps and CI/CD
 
-- **Location in project:**  
+- **Location in project:** icav/.gitlab-ci.yml 
      
 
-- **Current behaviour / design (what it is now):**    
+- **Current behaviour / design (what it is now):**  Currently the pipeline lints and tests code but does not deploy.
 
 
-- **Why this is technical debt:**  
+- **Why this is technical debt:**  When first starting the project it seems easier to manually deploy and avoid spending time automating it. As the application complexity increases the deployments may also become more complex or take longer. It can also cause bottlenecks, reducing productivity. Automating this process would save time in the long run.
 
 
-- **Impact if we leave it as-is:**  
+- **Impact if we leave it as-is:**  Not automating deployments can cause bottlenecks as it may cause team members to have to wait to deploy and test code on the server. It also means there is no standardized way to deploy and rollback if there are errors. After every change someone has to manually deploy to the server and test it which takes time. Automating this would save time and make testing easier.
 
 
-- **Proposed high-level remediation:**  
+- **Proposed high-level remediation:** Add automated deployment to the pipeline
  
-  - Related tech tasks: **TO-DO**
+  - Related tech tasks: icav#14
 
 
-##### Issue 4: 
+##### Issue 4: No README
 
-- **Category:** 
+- **Category:** Documentation
 
-- **Location in project:**  
+- **Location in project:** icav/README.md 
      
 
-- **Current behaviour / design (what it is now):**    
+- **Current behaviour / design (what it is now):** The default gitlab README. This contains no information about the project.
 
 
-- **Why this is technical debt:**  
+- **Why this is technical debt:** While it saves time to skip writing a README initially, as the projects grows and becomes more complex not having documentation lowers accessibility and reduces productivity.
 
 
-- **Impact if we leave it as-is:**  
+- **Impact if we leave it as-is:** Without documentation it is unclear how to set up and use our app. The biggest issues with this are that there is no clear standard way to set up the project and that if any new member joins the team someone will have to explain the entire project to get them caught up. This can slow down development significantly.
 
 
-- **Proposed high-level remediation:**  
+- **Proposed high-level remediation:** Write a README
  
-  - Related tech tasks: **TO-DO**
+  - Related tech tasks: icav#15 
