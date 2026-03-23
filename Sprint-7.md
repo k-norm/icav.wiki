@@ -115,7 +115,11 @@ _For this template, just provide the links + short notes below:_
 
 **What will be implemented**
 
-- Keep due dates latest monday at noon so we have time to deploy 
+- Keep due dates latest monday at noon so we have time to deploy
+
+### Sprint Backlog
+- Created the [Heatmap issue](cis3760w26/saffron/icav#12)
+- Created the [Pie-Chart issue](cis3760w26/saffron/icav#13) 
 
 #### User story composition (5)
 
