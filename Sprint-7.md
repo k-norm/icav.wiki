@@ -6,7 +6,7 @@
 
 15 marks for implementation, 5 marks for updated design documents
 
-- **Chosen User Story:** [Heatmap issue](/cis3760w26/saffron/icav/-/issues/12)
+- **Chosen User Story:** [Heatmap issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
 - link to the updated table describing the RESTful endpoints
 - link to updated design diagrams.
 
@@ -18,30 +18,28 @@
   3. Text labels show on every province.
 
 #### Backend impact
+
 - No backend code changes were required for this user story; heatmap endpoint `/api/facilities/heatmap` already provides:
   - `province`, `excellent_percent`, `poor_percent`, `total_facilities` data.
 
 #### Frontend changes in `frontend/server.js` (Heatmap route)
+
 1. Data source capture and computed map
    - checkbox: `provincesData = {}` and `dataMap` to map `province` (full name) to records.
-
 2. In SVG load sequence (after fetch `CanadaMap.svg`):
    - For each `g[id]` (province groups): set `data-province`.
    - For each `path` inside group: set same `data-province` as group for direct color/hover.
    - For any `use` elements found inside provinces: set matching `data-province` as well.
-
 3. Province label Injection:
    - Pre-defined centers object for all provinces and territories.
    - For each `g[data-province]` with a known center:
      - Add `<title>` child with full province name.
      - Add `<text data-province='XX'>` at center with province abbreviation (e.g., `ON`).
      - Styling uses text fill/stroke for readability.
-
 4. Appearance and hover style updates in `<style>`:
    - `path[data-province], use[data-province]` stroke and hover + scaling.
    - New rule `text[data-province]` (font-family, font-size 14, bold, white with dark stroke, `pointer-events: none`).
    - `.hidden` style covers both `path` and `use`.
-
 5. Color assignment + hover tooltip logic on `path/use/text`:
    - Single loop:
      - for each element: `const code = element.getAttribute('data-province')` + `const item = dataMap[codeToName[code]]` fallback.
@@ -50,28 +48,25 @@
      - For text: cursor pointer and code label remains static (no fill change) while retaining readability.
    - event listeners for `mouseover`, `mousemove`, `mouseout` populate tooltip with:
      - province, condition category, excellent, poor, total facilities.
-
 6. `use` element extra sanity handling (still exists but with the same behavior):
    - Query `document.querySelectorAll('use[data-province]')`
    - Reapply fill and tooltip events to each referenced symbol shape.
-
 7. Filtering in `applyFilter(filterValue)`:
    - Query `document.querySelectorAll('path[data-province], use[data-province], text[data-province]')`.
    - For each element:
-     - if no data or `filterValue === 'all'` => show and reset opacity.
+     - if no data or `filterValue === 'all'` =\> show and reset opacity.
      - else category check via `getConditionCategory(data.excellent_percent)`.
-     - matching category => show with normal style.
-     - non-matching => for shape elements add class `.hidden` and set `element.style.display = 'none'`, for text reduce opacity to `0.3`.
+     - matching category =\> show with normal style.
+     - non-matching =\> for shape elements add class `.hidden` and set `element.style.display = 'none'`, for text reduce opacity to `0.3`.
    - Explicit backup for PEI `use[data-province="PE"]` to ensure toggling mirrors the group state.
-
 8. Utility functions added/maintained:
    - `getConditionCategory(excellentPercent)` maps percent to categories: `excellent`, `very-good`, `good`, `fair`, `poor`.
    - `excellentToColor(excellentPercent)` maps categories to hex colors.
 
-
 #### Detailed code snippets (exact pieces from final implementation)
 
 - CSS for labels and hover:
+
 ```css
 text[data-province] {
   font-family: 'Segoe UI', Roboto, Arial, sans-serif;
@@ -102,6 +97,7 @@ path[data-province]:hover, use[data-province]:hover {
 ```
 
 - SVG mapping and `data-province` attachment:
+
 ```js
 const allowedProvinces = ['BC','AB','SK','MB','ON','QC','NB','NS','PE','NL','YT','NT','NU'];
 document.querySelectorAll('g[id]').forEach(group => {
@@ -118,6 +114,7 @@ document.querySelectorAll('g[id]').forEach(group => {
 ```
 
 - Label placement snippet:
+
 ```js
 document.querySelectorAll('g[data-province]').forEach(group => {
   const code = group.getAttribute('data-province');
@@ -138,6 +135,7 @@ document.querySelectorAll('g[data-province]').forEach(group => {
 ```
 
 - Filter code (full check):
+
 ```js
 function applyFilter(filterValue) {
   document.querySelectorAll('path[data-province], use[data-province], text[data-province]').forEach(element => {
@@ -250,15 +248,15 @@ _Same structure._
 
 _Use this section if you want to list more technical debt that you may turn into tech tasks later. These do not have to be fully written up._
 
-### TechTasks 15
+### Tech Tasks (15)
 
 Use the results from your **Code Quality** page to define tech tasks for future sprints.
 
 _For this template, just provide the links + short notes below:_
 
 - Link to your **Technical Debt** board (showing only tech tasks, e.g., filtered by a `tech-debt` label):
-  - [ ] Link: https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2413
-  - [ ] This board shows only technical debt tasks.
+  - [ ] Link: [Technical Debt board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2413)
+  - [x] This board shows only technical debt tasks.
 - Briefly explain how you prioritized the tech tasks on that board:
   - [ ] 1-3 sentences on your priority rationale.
 - Confirm coverage and linkage:
@@ -275,18 +273,18 @@ _For this template, just provide the links + short notes below:_
 
 ### Sprint Meeting Notes
 
-#### Sprint Planning Meeting - Mar 19 @ 1:00pm
+#### Sprint Planning Meeting - Mar. 19 @ 1:00pm
 
-Chosen User Story: [Heatmap](/cis3760w26/saffron/icav/-/issues/12)
+Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav#12)
 
 ![image](uploads/537e1a11b322e9a07c00154675614836/image.png){width="458" height="599"} ![image](uploads/6676fda17499cfaf674a0be11936209d/image.png){width="468" height="423"}
 
-#### Sprint Retrospective Notes - Mar 17 @ 9:00pm
+#### Sprint Retrospective - Mar. 17 @ 9:00pm
 
 **What went well**
 
-- everyone communicated
-- completed work on time
+- Everyone communicated
+- Completed work on time
 - Solid agreement over user story and how to implement
 - Everyone did diagram tasks too and wiki tasks
 - Due dates were followed, so we had lots of time to figure out pipeline and deployment
@@ -294,26 +292,26 @@ Chosen User Story: [Heatmap](/cis3760w26/saffron/icav/-/issues/12)
 - Lots of time to help if needed as we were very on top of everything
 - Broke down task very well and assigned clearly
 - Tried to merge earlier which helped
-- Good system going
+- Good system
 
 **What could be improved**
 
-- Deployment lowkey was on Tuesday, but that was just because of some weird things on the server (wouldn’t realistically pull; git commands were not working)
-- Keep file we had for previous sprint, not new one
+- Deployment was on Tuesday, but that was just because of server issues (wouldn’t pull properly; git commands were not working)
+- Keep file we had for previous sprint, don't create a new one
 
 **What will be implemented**
 
-- Keep due dates latest monday at noon so we have time to deploy
+- Keep due dates latest Monday at noon so we have time to deploy
 
 ### Sprint Backlog - Mar 17 @ 9:00pm
 
-- Created the [Heatmap issue](/cis3760w26/saffron/icav/-/issues/12)
-- Created the [Pie-Chart issue](/cis3760w26/saffron/icav/-/issues/13)
+- Created the [Heatmap issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
+- Created the [Pie-Chart issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/13)
 
 #### User story composition (5)
 
-- [Pie-Chart issue](/cis3760w26/saffron/icav/-/issues/13)
-- [Heatmap issue](/cis3760w26/saffron/icav/-/issues/12)
+- User story 1: [Pie-Chart issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/13)
+- User story 2: [Heatmap issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
 
 ## Required Links
 
@@ -469,3 +467,4 @@ Chosen User Story: [Heatmap](/cis3760w26/saffron/icav/-/issues/12)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
+
