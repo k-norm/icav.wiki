@@ -121,8 +121,8 @@ _For this template, just provide the links + short notes below:_
 
 **Wiki Contributions:**
 
-- [System Design — Visualizations section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) — Created the full Visualizations section: wrote entries for the Canada-wide Heatmap (implemented) and the Comparison Tool for Regional Data (planned), and set up section structure for Lucas's two entries (Scatter Plot + Stacked Bar Chart)
-- [System Design — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design/history) — v11 and v12 (Mar 23, 2026)
+- [System Design — Visualizations section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) — Created the full Visualizations section structure; wrote entries for [Canada-wide Heatmap](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#canada-wide-heatmap-facility-condition-intensity-by-province) ([Epic #5](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/5), [Issue #12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)) and [Comparison Tool for Regional Data](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#comparison-tool-for-regional-data) ([Epic #3](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/3), [Issue #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)); set up section structure for Lucas's two entries
+- [System Design — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design/history) — v11 - v13 (Mar 23, 2026)
 
 **Git Activity:**
 
