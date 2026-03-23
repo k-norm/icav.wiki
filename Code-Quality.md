@@ -45,10 +45,43 @@ This creates confusion about task ownership and progress tracking. Team members 
  
   - Related tech tasks: **TO-DO**
 
-- **3:** 
+##### Issue 3: 
 
-TO-DO
+- **Category:** 
 
-- **4:**
+- **Location in project:**  
+     
 
-TO-DO
+- **Current behaviour / design (what it is now):**    
+
+
+- **Why this is technical debt:**  
+
+
+- **Impact if we leave it as-is:**  
+
+
+- **Proposed high-level remediation:**  
+ 
+  - Related tech tasks: **TO-DO**
+
+
+##### Issue 4: 
+
+- **Category:** 
+
+- **Location in project:**  
+     
+
+- **Current behaviour / design (what it is now):**    
+
+
+- **Why this is technical debt:**  
+
+
+- **Impact if we leave it as-is:**  
+
+
+- **Proposed high-level remediation:**  
+ 
+  - Related tech tasks: **TO-DO**
