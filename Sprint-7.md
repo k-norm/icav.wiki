@@ -7,8 +7,7 @@
 15 marks for implementation, 5 marks for updated design documents
 
 - **Chosen User Story:** [Heatmap issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
-- link to the updated table describing the RESTful endpoints
-- link to updated design diagrams.
+
 
 ### Heatmap User Story Full Implementation
 
