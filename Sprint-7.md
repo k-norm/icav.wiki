@@ -333,11 +333,11 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Updated RESTful service definition table](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-7/diff?version_id=d4064546c1035cc2df4a847fa1cd377a61fbad03) - I Added new GET endpoint to the RESTful service definition table for the Heatmap which is feature in Sprint 7. Updated the table with endpoint paths, purpose of endpoint, title and link, and the sprint implemented.
 
 **Git Activity:**
 
