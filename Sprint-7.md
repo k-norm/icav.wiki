@@ -332,7 +332,7 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 * Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
   * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/13
   * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/14
-  * three
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/15
 * [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
 * [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
 * [Burndown chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/cadences/165/iterations/3001)
@@ -425,11 +425,11 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/15 - Updated province hover logic for the heatmap
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+-  Created the Technical Debt issues board and populated it with a couple tasks based on the issues outlined on the Code Quality page; filled out the Tech Task section; updated Required Links section.
 
 **Git Activity:**
 
