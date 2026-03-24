@@ -8,7 +8,11 @@
 
 - **Chosen User Story:** [Heatmap issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
 
-### Heatmap User Story Full Implementation
+#### UML diagram updated -
+
+[updated design link](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design)
+
+#### Heatmap User Story Full Implementation
 
 - **User story**: Fix data binding and filtering in the Canada facility condition heatmap map so that:
   1. All provinces and territories are included correctly via their SVG map elements.
@@ -199,19 +203,19 @@ function applyFilter(filterValue) {
 #### Testing Evidence
 
 * All tests have been passed
-* To learn more about tests and suite coverage and linters [click here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/261383/builds). 
+* To learn more about tests and suite coverage and linters [click here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/261383/builds).
 
-![image.png](uploads/33953ef419805c6a3d48e93deccbd9d1/image.png){width=583 height=368}
+![image.png](uploads/33953ef419805c6a3d48e93deccbd9d1/image.png){width="583" height="368"}
 
 Total backend coverage 77.82% achieved as in the screenshot below.
 
-![image.png](uploads/0290467b85e1eaa66047c2fa88b71731/image.png){width=535 height=339}
+![image.png](uploads/0290467b85e1eaa66047c2fa88b71731/image.png){width="535" height="339"}
 
-![image.png](uploads/5a72b96a066f020ae65626782839a62d/image.png){width=409 height=108}
+![image.png](uploads/5a72b96a066f020ae65626782839a62d/image.png){width="409" height="108"}
 
-Below is coverage for front end test. 
+Below is coverage for front end test.
 
-![image.png](uploads/8c536e308c5666496b12e2b6d6fe5c9e/image.png){width=900 height=572}
+![image.png](uploads/8c536e308c5666496b12e2b6d6fe5c9e/image.png){width="900" height="572"}
 
 ---
 
