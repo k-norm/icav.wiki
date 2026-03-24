@@ -244,7 +244,6 @@ Below code snippet shows that the project uses mock test doubles through Mockito
 10 marks for each issue.
 
 - Link to https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Quality wiki page
-- Brief note confirming that you have documented **four** technical debt issues from **four different categories**.
 
 #### Structure of the Technical Debt entities in the Code Quality page
 
