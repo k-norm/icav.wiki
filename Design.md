@@ -161,7 +161,7 @@ The frontend is implemented as Node.js/Express modules rather than TypeScript cl
 ```mermaid
 classDiagram
     class IcavServer {
-        <>
+        <<module>>
         +proxyApiRequests(req, res) void
         +renderHome(req, res) void
         +renderConditionTable(req, res) void
@@ -171,7 +171,7 @@ classDiagram
         +renderHeatmap(req, res) void
     }
     class StackedBarChart {
-        <>
+        <<module>>
         +StackedBarChart() ReactElement
         +getTotal(d) number
         +getMaxTotal(data) number
