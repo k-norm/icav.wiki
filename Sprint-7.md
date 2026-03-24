@@ -231,13 +231,15 @@ Use the results from your **Code Quality** page to define tech tasks for future 
 _For this template, just provide the links + short notes below:_
 
 - Link to your **Technical Debt** board (showing only tech tasks, e.g., filtered by a `tech-debt` label):
-  - [ ] Link: [Technical Debt board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2413)
+  - [x] Link: [Technical Debt board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2413)
   - [x] This board shows only technical debt tasks.
 - Briefly explain how you prioritized the tech tasks on that board:
-  - [ ] 1-3 sentences on your priority rationale.
+  - [x] 1-3 sentences on your priority rationale.
+
+    Tech tasks were prioritized based on how easy they were to implement and their immediate impact on team workflow. Writing the README was ranked highest because it is quick to complete and immediately improves project clarity. The method refactor and issue cleanup were next as they improve maintainability and organization, while CI/CD automation was ranked lowest due to its higher setup effort and lower immediate necessity.
 - Confirm coverage and linkage:
-  - [ ] At least **one tech task for each of the four analysed issues** on the Code Quality page.
-  - [ ] Each of those tasks **links back** to its corresponding issue on the Code Quality page (URL or clear reference)
+  - [x] At least **one tech task for each of the four analysed issues** on the Code Quality page.
+  - [x] Each of those tasks **links back** to its corresponding issue on the Code Quality page (URL or clear reference)
 
 ## Scrum process (5)
 
@@ -295,8 +297,6 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 * Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
   * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/13
   * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/14
-
-
   * three
 * [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
 * [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
