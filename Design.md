@@ -21,11 +21,13 @@ classDiagram
         +getFacilityCondition() ResponseEntity
         +getFacilityConditionStats() ResponseEntity
         +getFacilityScatterData() ResponseEntity
+        +getFacilityHeatmapData() ResponseEntity
     }
     class FacilityConditionService {
         +getFacilityConditionByProvince() List
         +getFacilityConditionStats() List
         +getFacilityScatterData() List
+        +getFacilityHeatmapData() List
     }
     class FacilityConditionRepository {
         <<interface>>
@@ -81,6 +83,18 @@ classDiagram
         +getTotalFacilities() int
         +setTotalFacilities(int) void
     }
+    class FacilityHeatmapData {
+        +FacilityHeatmapData()
+        +FacilityHeatmapData(String, double, double, int)
+        +getProvince() String
+        +setProvince(String) void
+        +getExcellentPercent() double
+        +setExcellentPercent(double) void
+        +getPoorPercent() double
+        +setPoorPercent(double) void
+        +getTotalFacilities() int
+        +setTotalFacilities(int) void
+    }
     class FacilityAccessibilityController {
         +getFacilityAccessibility() ResponseEntity
         +getFacilityAccessibilityStats() ResponseEntity
@@ -133,6 +147,7 @@ classDiagram
     FacilityAccessibilityRepository --> FacilityAccessibilityData
     FacilityConditionService ..> FacilityConditionStats
     FacilityConditionService ..> FacilityScatterData
+    FacilityConditionService ..> FacilityHeatmapData
     FacilityAccessibilityService ..> FacilityAccessibilityStats
 ```
 
@@ -142,9 +157,9 @@ classDiagram
 
 The frontend is implemented as Node.js/Express modules rather than TypeScript classes. The diagram represents the module structure, with each module file as a class and its exported functions as methods.
 
-`StackedBarChart` is a React component used for data visualization. The scatter plot route is implemented directly within `IcavServer` alongside the other routes.
-
+`StackedBarChart` is a React component used for data visualization. The scatter plot and heatmap routes are implemented directly within `IcavServer` alongside the other routes.
 ```mermaid
+classDiagram
 classDiagram
     class IcavServer {
         <<module>>
@@ -154,6 +169,7 @@ classDiagram
         +renderConditionChart(req, res) void
         +renderConditionStats(req, res) void
         +renderScatterPlot(req, res) void
+        +renderHeatmap(req, res) void
     }
     class StackedBarChart {
         <<module>>
@@ -170,7 +186,7 @@ classDiagram
 
 ## Sequence Diagrams
 
-### Backend sequence diagram — FacilityConditionService.java
+### Backend sequence diagram — FacilityConditionService.java (scatter plot)
 
 This sequence diagram showcases the getFacilityScatterData() method. It details the interactions within the backend, showing how the service layer fetches, merges, and calculates data from multiple database repositories. Code can be found [here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/backend/src/main/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionService.java#L71)
 
