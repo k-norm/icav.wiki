@@ -469,7 +469,7 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 **Wiki Contributions:**
 
-- [Code Quality](url) - Created and wrote two of the technical debt issues by analyzing the team's overall code quality so far. 
+- [Code Quality](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Quality) - Created and wrote two of the technical debt issues by analyzing the team's overall code quality so far. 
 
 **Git Activity:**
 
