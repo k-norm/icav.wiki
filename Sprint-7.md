@@ -6,8 +6,6 @@
 
 ![Screen Recording 2026-03-23 at 8.56.40 PM 4.mp4](uploads/65509586af144b6537f75dd991dbd071/Screen_Recording_2026-03-23_at_8.56.40_PM_4.mp4)
 
-15 marks for implementation, 5 marks for updated design documents
-
 - **Chosen User Story:** [Heatmap issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
 
 ### Heatmap User Story Full Implementation
