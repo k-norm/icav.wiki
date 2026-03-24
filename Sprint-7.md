@@ -225,7 +225,13 @@ Below is coverage for front end test.
 
 ![image.png](uploads/8c536e308c5666496b12e2b6d6fe5c9e/image.png){width="900" height="572"}
 
----
+Below code snippet shows that the project uses mock test doubles through Mockito in service-layer tests. Repository dependencies are mocked using `@Mock`, allowing isolated unit testing of business logic without relying on actual database interactions. [click here to see test file with mocks](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/backend/src/test/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionServiceTest.java?ref_type=heads) .
+
+`@Mock private FacilityConditionRepository facilityConditionRepository;`
+
+`@Mock private FacilityAccessibilityRepository facilityAccessibilityRepository;`
+
+`@InjectMocks private FacilityConditionService facilityConditionService;`
 
 #### Visualizations (20)
 
@@ -469,7 +475,7 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 **Wiki Contributions:**
 
-- [Code Quality](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Quality) - Created and wrote two of the technical debt issues by analyzing the team's overall code quality so far. 
+- [Code Quality](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Quality) - Created and wrote two of the technical debt issues by analyzing the team's overall code quality so far.
 
 **Git Activity:**
 
