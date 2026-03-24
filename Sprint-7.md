@@ -14,7 +14,7 @@
 
 #### Acceptance criteria
 
-All the acceptance criteria has been implemented and has testable outcomes based on the persona's goal. Please check the link below to view the user story.
+All the acceptance criteria has been implemented and are expressed as testable outcomes based on the persona's goal. Please check the link below to view the user story.
 
 [completed user story](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
 
