@@ -463,11 +463,11 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Code Quality](url) - Created and wrote two of the technical debt issues by analyzing the team's overall code quality so far. 
 
 **Git Activity:**
 
