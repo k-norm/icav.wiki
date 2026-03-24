@@ -211,42 +211,9 @@ This page documents the most important technical debt currently present in our p
 - **Categories covered this sprint:**
   - Code Quality
   - Team & Process Debt
-  - (Category 3)
-  - (Category 4)
-- **Number of issues documented:** 4 (plus any additional issues we chose to note)
-
-#### Issue 1: [Short title](Code%20Quality)
-
-- **Category:** Code Quality
-- **Location in project:**
-  - `frontend/src/...` (component / function / class names)
-- **Current behaviour / design:**\
-  _Brief description in your own words._
-- **Why this is technical debt:**\
-  _Reference one or more examples from the Code Quality category in the Technical Debt document and, where appropriate, SOLID/OO principles or design diagrams._
-- **Impact if we leave it as-is:**\
-  _E.g., harder to add new features, increased risk of bugs, more duplication, confusing code reviews, etc._
-- **Proposed remediation (high-level):**\
-  _Describe the change (refactor, re-design, improved tests, etc.) and when we would consider it “done”._
-- **Related tech tasks:**
-  - `#123` - Refactor X into smaller components
-  - `#124` - Add tests for Y edge cases
-
-#### Issue 2: [Short title](Team%20&%20Process%20Debt)
-
-_Use the same structure as Issue 1, but refer to boards, issues, merge requests, etc._
-
-#### Issue 3: [Short title](Category%203)
-
-_Same structure._
-
-#### Issue 4: [Short title](Category%204)
-
-_Same structure._
-
-#### Additional issues (optional, not graded)
-
-_Use this section if you want to list more technical debt that you may turn into tech tasks later. These do not have to be fully written up._
+  - DevOps and CI/CD
+  - Documentation
+- **Number of issues documented:** 4
 
 ### Tech Tasks (15)
 
