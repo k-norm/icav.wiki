@@ -160,9 +160,8 @@ The frontend is implemented as Node.js/Express modules rather than TypeScript cl
 `StackedBarChart` is a React component used for data visualization. The scatter plot and heatmap routes are implemented directly within `IcavServer` alongside the other routes.
 ```mermaid
 classDiagram
-classDiagram
     class IcavServer {
-        <<module>>
+        <>
         +proxyApiRequests(req, res) void
         +renderHome(req, res) void
         +renderConditionTable(req, res) void
@@ -172,7 +171,7 @@ classDiagram
         +renderHeatmap(req, res) void
     }
     class StackedBarChart {
-        <<module>>
+        <>
         +StackedBarChart() ReactElement
         +getTotal(d) number
         +getMaxTotal(data) number
