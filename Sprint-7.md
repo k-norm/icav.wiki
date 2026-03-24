@@ -392,11 +392,12 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- [Code review](icav!13) - Code review for merge request
+- Deployed code to server
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [Tech Debt issues 3 and 4](Code-Quality) - Found and documented two technical debt issues
 
 **Git Activity:**
 
