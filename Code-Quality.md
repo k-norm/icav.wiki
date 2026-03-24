@@ -14,7 +14,7 @@
   This increases maintenance difficulty and the likelihood of bugs. Future changes (e.g., modifying calculations or adding new data fields) will require editing a large, complex method, increasing the risk of errors. It also makes testing more difficult since logic cannot be easily isolated, slowing development and making debugging more time-consuming.
 - **Proposed high-level remediation:**\
   Refactor the method into smaller, modular helper functions that each handle a single responsibility. For example, separate data retrieval, map creation, percentage calculations, and object construction into distinct methods. This would improve readability, reusability, and testability. Completion would be indicated by shorter, clearer methods and preserved functionality.
-  - Related tech tasks: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/16
+  - Related tech tasks: **TO-DO**
 
 ##### Issue 2: Duplicate issues on issue board (Team & Process Debt Category)
 
@@ -31,7 +31,7 @@
   - Consolidating duplicate issues into one primary issue with properly linked sub-tasks
   - Defining clear guidelines for when to create standalone issues vs. sub-issues
   - Regularly reviewing and cleaning up the issue board during sprint meetings
-  - Related tech tasks: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/17
+  - Related tech tasks: **TO-DO**
 
 ##### Issue 3: Manual deployment to server
 
@@ -52,3 +52,29 @@
 - **Impact if we leave it as-is:** Without documentation it is unclear how to set up and use our app. The biggest issues with this are that there is no clear standard way to set up the project and that if any new member joins the team someone will have to explain the entire project to get them caught up. This can slow down development significantly.
 - **Proposed high-level remediation:** Write a README
   - Related tech tasks: icav#15
+
+##### Issue 5: Large and unstructured server.js 
+
+Category: Code Quality
+
+Location in project:[server.js](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/frontend/server.js?ref_type=heads)
+
+Code: server.js
+
+Current behaviour / design (what it is now):\
+The `server.js` file currently contains multiple responsibilities including route definitions, middleware configuration, API handling, and possibly database connection logic all within a single file. The structure is relatively flat, with limited separation between concerns such as routing, business logic, and configuration.
+
+Why this is technical debt:\
+This issue reflects a lack of modularization and violates the Single Responsibility Principle (SRP), similar to the “long function” issue described earlier . A central server file handling multiple responsibilities becomes difficult to scale and maintain. As the application grows, adding more routes or features will further clutter the file, increasing complexity and reducing readability.
+
+Impact if we leave it as-is:\
+Leaving `server.js` unstructured will make future development slower and more error-prone. We may struggle to locate specific logic, increasing debugging time. It also limits scalability, as adding new features or endpoints will further increase file size and complexity. Testing individual components becomes harder since logic is not isolated.
+
+Proposed high-level remediation:\
+Refactor `server.js` into a modular architecture by separating concerns into different files and folders. For example:
+
+* Move route definitions into separate route files (e.g., `/routes`)
+* Extract business logic into controller or service layers
+* Isolate middleware and configuration into dedicated modules
+
+Completion would be indicated by a cleaner project structure, smaller files with single responsibilities, and improved readability and maintainability.
