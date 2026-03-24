@@ -131,7 +131,7 @@ The backend exposes a REST API following CRUD principles. The base URL for all e
 | GET | Read | /api/facilities/accessibility | GET endpoint to retrieve facility accessibility data by province | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
 | GET | Read | /api/facilities/accessibility/stats | GET endpoint to retrieve facility accessibility statistics with percentages | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
 | GET | Read | /api/facilities/scatter | GET endpoint to retrieve combined accessibility % vs poor condition % per province for scatter plot | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
-
+| GET | Read | /api/facilities/heatmap | GET endpoint to retrieve facility condition percentages by province for heatmap visualization | [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) | Sprint 7 |
 
 
 ---
