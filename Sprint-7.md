@@ -4,10 +4,11 @@
 
 #### User Story implementation (20)
 
+![Screen Recording 2026-03-23 at 8.56.40 PM 4.mp4](uploads/65509586af144b6537f75dd991dbd071/Screen_Recording_2026-03-23_at_8.56.40_PM_4.mp4)
+
 15 marks for implementation, 5 marks for updated design documents
 
 - **Chosen User Story:** [Heatmap issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
-
 
 ### Heatmap User Story Full Implementation
 
@@ -72,7 +73,6 @@
 | GET | Read | /api/facilities/accessibility/stats | GET endpoint to retrieve facility accessibility statistics with percentages | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
 | GET | Read | /api/facilities/scatter | GET endpoint to retrieve combined accessibility % vs poor condition % per province for scatter plot | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
 | GET | Read | /api/facilities/heatmap | GET endpoint to retrieve facility condition percentages by province for heatmap visualization | [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) | Sprint 7 |
-
 
 #### Detailed code snippets (exact pieces from final implementation)
 
@@ -370,7 +370,7 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 **Code Contributions:**
 
-- [Code review](icav!13) - Code review for merge request
+- [Code review](/cis3760w26/saffron/icav/-/merge_requests/13) - Code review for merge request
 - Deployed code to server
 
 **Wiki Contributions:**
