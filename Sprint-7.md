@@ -16,7 +16,7 @@
 
 All the acceptance criteria has been implemented and are expressed as testable outcomes based on the persona's goal. Please check the link below to view the user story.
 
-[completed user story](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
+[Completed user story](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
 
 #### Heatmap User Story Full Implementation
 
@@ -210,22 +210,22 @@ function applyFilter(filterValue) {
 
 #### Testing Evidence
 
-* All tests have been passed
+* All tests passed.
 * To learn more about tests and suite coverage and linters [click here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/261383/builds).
 
 ![image.png](uploads/33953ef419805c6a3d48e93deccbd9d1/image.png){width="583" height="368"}
 
-Total backend coverage 77.82% achieved as in the screenshot below.
+Total backend coverage is 77.82% as in the screenshot below.
 
 ![image.png](uploads/0290467b85e1eaa66047c2fa88b71731/image.png){width="535" height="339"}
 
 ![image.png](uploads/5a72b96a066f020ae65626782839a62d/image.png){width="409" height="108"}
 
-Below is coverage for front end test.
+Below is the coverage for front end tests.
 
 ![image.png](uploads/8c536e308c5666496b12e2b6d6fe5c9e/image.png){width="900" height="572"}
 
-Below code snippet shows that the project uses mock test doubles through Mockito in service layer tests. Repository dependencies are mocked using `@Mock`, allowing isolated unit testing of logic without relying on actual database interactions. [click here to see test file with mocks](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/backend/src/test/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionServiceTest.java?ref_type=heads) .
+Below code snippet shows that the project uses mock test doubles through Mockito in service layer tests. Repository dependencies are mocked using `@Mock`, allowing isolated unit testing of logic without relying on actual database interactions. [Click here to see test file with mocks](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/backend/src/test/java/ca/uoguelph/socs/cis3760/icav/service/FacilityConditionServiceTest.java?ref_type=heads) .
 
 `@Mock private FacilityConditionRepository facilityConditionRepository;`
 
@@ -241,9 +241,9 @@ Below code snippet shows that the project uses mock test doubles through Mockito
 
 ### Technical debt analysis (40)
 
-10 marks for each issue
+10 marks for each issue.
 
-- link to https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Quality wiki page
+- Link to https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Code-Quality wiki page
 - Brief note confirming that you have documented **four** technical debt issues from **four different categories**.
 
 #### Structure of the Technical Debt entities in the Code Quality page
@@ -429,7 +429,7 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 **Wiki Contributions:**
 
--  Created the Technical Debt issues board and populated it with a couple tasks based on the issues outlined on the Code Quality page; filled out the Tech Task section; updated Required Links section.
+- Created the Technical Debt issues board and populated it with a couple tasks based on the issues outlined on the Code Quality page; filled out the Tech Task section; updated Required Links section.
 
 **Git Activity:**
 
