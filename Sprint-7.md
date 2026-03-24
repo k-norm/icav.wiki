@@ -293,8 +293,10 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 
 * [Sprint 7 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2407)
 * Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
-  * one
-  * two
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/13
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/14
+
+
   * three
 * [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
 * [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
