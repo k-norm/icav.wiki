@@ -349,7 +349,9 @@ Chosen User Story: [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/
 **Wiki Contributions:**
 
 - [System Design — Visualizations section](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#visualizations) — Created the full Visualizations section structure; wrote entries for [Canada-wide Heatmap](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#canada-wide-heatmap-facility-condition-intensity-by-province) ([Epic #5](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/5), [Issue #12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)) and [Comparison Tool for Regional Data](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#comparison-tool-for-regional-data) ([Epic #3](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/epics/3), [Issue #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)); set up section structure for Lucas's two entries
-- [System Design — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design/history) — v11 - v13 (Mar 23, 2026)
+- [System Design — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design/history) — v11 - v13, v20 (Mar 23, 2026)
+- [Design — UML class diagrams](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design) — Updated backend and frontend class diagrams to reflect S07 heatmap implementation (added `FacilityHeatmapData` class, new endpoint + service method, `renderHeatmap` frontend route)
+- [Design — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design/history) — v15 - v17 (Mar 23, 2026)
 
 **Git Activity:**
 
