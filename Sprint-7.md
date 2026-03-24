@@ -219,6 +219,8 @@ Below is coverage for front end test.
 
 ---
 
+#### Design - Class Diagrams
+
 - Link to updated design diagrams: [Design wiki — UML class diagrams (updated for heatmap)](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design)
 
 ---
