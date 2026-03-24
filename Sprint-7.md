@@ -8,11 +8,7 @@
 
 - **Chosen User Story:** [Heatmap issue](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12)
 
-#### UML diagram updated -
-
-[updated design link](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design)
-
-#### Heatmap User Story Full Implementation
+### Heatmap User Story Full Implementation
 
 - **User story**: Fix data binding and filtering in the Canada facility condition heatmap map so that:
   1. All provinces and territories are included correctly via their SVG map elements.
@@ -64,17 +60,6 @@
 8. Utility functions added/maintained:
    - `getConditionCategory(excellentPercent)` maps percent to categories: `excellent`, `very-good`, `good`, `fair`, `poor`.
    - `excellentToColor(excellentPercent)` maps categories to hex colors.
-
-#### RESTful service definition
-
-| HTTP Verb | CRUD operation | Endpoint | Purpose of Endpoint | User Story Title and Link | Sprint Implemented |
-|-----------|----------------|----------|---------------------|---------------------------|--------------------|
-| GET | Read | /api/facilities/condition | GET endpoint to retrieve facility condition data by province | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
-| GET | Read | /api/facilities/stats | GET endpoint to retrieve facility condition statistics with percentages | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
-| GET | Read | /api/facilities/accessibility | GET endpoint to retrieve facility accessibility data by province | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
-| GET | Read | /api/facilities/accessibility/stats | GET endpoint to retrieve facility accessibility statistics with percentages | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
-| GET | Read | /api/facilities/scatter | GET endpoint to retrieve combined accessibility % vs poor condition % per province for scatter plot | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
-| GET | Read | /api/facilities/heatmap | GET endpoint to retrieve facility condition percentages by province for heatmap visualization | [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) | Sprint 7 |
 
 #### Detailed code snippets (exact pieces from final implementation)
 
@@ -203,19 +188,38 @@ function applyFilter(filterValue) {
 #### Testing Evidence
 
 * All tests have been passed
-* To learn more about tests and suite coverage and linters [click here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/261383/builds).
+* To learn more about tests and suite coverage and linters [click here](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/pipelines/261383/builds). 
 
-![image.png](uploads/33953ef419805c6a3d48e93deccbd9d1/image.png){width="583" height="368"}
+![image.png](uploads/33953ef419805c6a3d48e93deccbd9d1/image.png){width=583 height=368}
 
 Total backend coverage 77.82% achieved as in the screenshot below.
 
-![image.png](uploads/0290467b85e1eaa66047c2fa88b71731/image.png){width="535" height="339"}
+![image.png](uploads/0290467b85e1eaa66047c2fa88b71731/image.png){width=535 height=339}
 
-![image.png](uploads/5a72b96a066f020ae65626782839a62d/image.png){width="409" height="108"}
+![image.png](uploads/5a72b96a066f020ae65626782839a62d/image.png){width=409 height=108}
 
-Below is coverage for front end test.
+Below is coverage for front end test. 
 
-![image.png](uploads/8c536e308c5666496b12e2b6d6fe5c9e/image.png){width="900" height="572"}
+![image.png](uploads/8c536e308c5666496b12e2b6d6fe5c9e/image.png){width=900 height=572}
+
+---
+
+#### RESTful service definition
+
+- Link to the updated table describing the RESTful endpoints: [System Design — RESTful API (updated for heatmap)](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/System-Design#restful-api)   
+
+| HTTP Verb | CRUD operation | Endpoint | Purpose of Endpoint | User Story Title and Link | Sprint Implemented |
+|-----------|----------------|----------|---------------------|---------------------------|--------------------|
+| GET | Read | /api/facilities/condition | GET endpoint to retrieve facility condition data by province | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
+| GET | Read | /api/facilities/stats | GET endpoint to retrieve facility condition statistics with percentages | [Stacked bar chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) | Sprint 5 |
+| GET | Read | /api/facilities/accessibility | GET endpoint to retrieve facility accessibility data by province | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
+| GET | Read | /api/facilities/accessibility/stats | GET endpoint to retrieve facility accessibility statistics with percentages | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
+| GET | Read | /api/facilities/scatter | GET endpoint to retrieve combined accessibility % vs poor condition % per province for scatter plot | [Scatter Plot](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) | Sprint 6 |
+| GET | Read | /api/facilities/heatmap | GET endpoint to retrieve facility condition percentages by province for heatmap visualization | [Heatmap](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) | Sprint 7 |
+
+---
+
+- Link to updated design diagrams: [Design wiki — UML class diagrams (updated for heatmap)](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Design)
 
 ---
 
