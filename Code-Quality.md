@@ -14,7 +14,7 @@
   This increases maintenance difficulty and the likelihood of bugs. Future changes (e.g., modifying calculations or adding new data fields) will require editing a large, complex method, increasing the risk of errors. It also makes testing more difficult since logic cannot be easily isolated, slowing development and making debugging more time-consuming.
 - **Proposed high-level remediation:**\
   Refactor the method into smaller, modular helper functions that each handle a single responsibility. For example, separate data retrieval, map creation, percentage calculations, and object construction into distinct methods. This would improve readability, reusability, and testability. Completion would be indicated by shorter, clearer methods and preserved functionality.
-  - Related tech tasks: **TO-DO**
+  - Related tech tasks: [icav#16)(https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2345?show=eyJpaWQiOiIxNiIsImZ1bGxfcGF0aCI6ImNpczM3NjB3MjYvc2FmZnJvbi9pY2F2IiwiaWQiOjM0ODEwfQ%3D%3D)
 
 ##### Issue 2: Duplicate issues on issue board (Team & Process Debt Category)
 
