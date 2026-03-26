@@ -11,7 +11,7 @@
 
 
 #### Code Smells and Refactoring (30)
-
+![Screenshot_2026-03-26_at_1.06.52_PM](uploads/2f4c114e15fc12f3bfeeb307eaf5a718/Screenshot_2026-03-26_at_1.06.52_PM.png){width=589 height=600}
 
 
 #### Technical Debt (20)
