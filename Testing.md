@@ -8,7 +8,11 @@ This page documents the testing approach and quality assurance processes for the
 
 ### SAT Plan
 
-**Application:** ICAV – Infrastructure Condition & Accessibility Visualization **URL:** https://saffron-site.socs.uoguelph.ca/ **Scope:** All user stories implemented and deployed through Sprint 7. The Comparison Scatterplot (Sprint 8) test cases will be added after that feature is deployed.
+**Application:** ICAV – Infrastructure Condition & Accessibility Visualization 
+
+**URL:** https://saffron-site.socs.uoguelph.ca/ 
+
+**Scope:** All user stories implemented and deployed through Sprint 7. The Comparison Scatterplot (Sprint 8) test cases will be added after that feature is deployed.
 
 ---
 
