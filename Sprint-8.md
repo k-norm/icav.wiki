@@ -17,7 +17,8 @@ Provide evidence and analysis explaining how the overall technical debt has been
 
 ### System Acceptance Testing (20)
 
-- links to SAT test plan and to the run through it
+- [SAT Plan](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#sat-plan) — Testing wiki page, System Acceptance Testing section (plan covers S05–S07 user stories; S08 Comparison Scatterplot test cases to be added after deployment)
+- SAT run documentation: *(to be added after March 28 deployment)*
 
 ## Required Links
 
