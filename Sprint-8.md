@@ -58,15 +58,13 @@ This is a list of things we are no longer assigning grades for, but for which we
 ### Yingqi Xu
 
 **Code Contributions:**
-
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
-
-- [WikiPage](url) - Description
+- [Testing — System Acceptance Testing](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#system-acceptance-testing) — Created the Testing wiki page; wrote the full SAT plan covering 5 test suites and 18 test cases for [User Story #3](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) (S05), [User Story #4](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) (S06), [User Story #12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) (S07), and placeholder for [User Story #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1) (S08)
+- [Testing — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing/history) — v1 and v2 (Mar 27, 2026)
 
 **Git Activity:**
-
 - [Commits by Yingqi](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main?author=Yingqi%20Xu)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40
 
