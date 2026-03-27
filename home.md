@@ -35,7 +35,9 @@ See the [Product Info](/Product-Info) wiki page for the full project description
 - [Docker Setup Instructions](/Docker-Setup-Instructions)
 - [Code Review Checklist](/Code-Review)
 - [System Design](/System-Design)
-- [Design](/Design)
+- [Object-Oriented Design](/Design)
+- [Technical Debt Analysis](/Code-Quality)
+
 
 ---
 
@@ -54,4 +56,3 @@ See the [Product Info](/Product-Info) wiki page for the full project description
 - [Sprint 6](Sprint-6)
 - [Sprint 7](Sprint-7)
 - [Sprint 8](Sprint-8)
-- [Sprint 9](Sprint-9)
