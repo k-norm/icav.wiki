@@ -13,6 +13,12 @@ _Provide direct links to the user story you want graded. You may add commentary 
 2. Backend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/19 <br>
 *Summaries are already addressed within the issues themselves
 
+**Refactoring:**
+
+* Provide a link to the merge request for the refactor that clearly shows the diff
+* The refactor must be part of your deployed code base
+* Identify the technical debt that the refactor removes (if any)
+
 #### Technical Debt (20)
 
 Provide evidence and analysis explaining how the overall technical debt has been reduced. Address at least two Sprint-7 tech-debt tasks.
