@@ -9,8 +9,8 @@ _Provide direct links to the user story you want graded. You may add commentary 
 
 #### Code Smells and Refactoring (30)
 
-1. Code smell (frontend): https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/20 
-2. Code smell (backend): https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/19
+1. Frontend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/20 
+2. Backend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/19
 
 
 #### Technical Debt (20)
@@ -165,7 +165,7 @@ This is a list of things we are no longer assigning grades for, but for which we
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Code smells - Identified and created the respective issues for the frontend (https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/20) and backend code (https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/19) smells, including writing the required location and acceptance criteria for refactoring.
 
 **Git Activity:**
 
