@@ -9,8 +9,8 @@ _Provide direct links to the user story you want graded. You may add commentary 
 
 #### Code Smells and Refactoring (30)
 
-Code smell - frontend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/20
-Code smell - backend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/19
+1. Code smell (frontend): https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/20 
+2. Code smell (backend): https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/19
 
 
 #### Technical Debt (20)
