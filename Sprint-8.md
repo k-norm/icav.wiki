@@ -150,7 +150,7 @@ This is a list of things we are no longer assigning grades for, but for which we
 
 **Code Contributions:**
 
-- N/A
+- [MR](url) - Description
 
 **Wiki Contributions:**
 
@@ -167,7 +167,7 @@ This is a list of things we are no longer assigning grades for, but for which we
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
