@@ -43,6 +43,21 @@ Provide evidence and analysis explaining how the overall technical debt has been
   * [Contribution metrics](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/contribution_analytics)
 * Link for the deployed server: https://saffron-site.socs.uoguelph.ca/
 
+## Sprint Meeting Notes
+
+#### Sprint Planning - Mar 24, 9:00pm
+
+![image](uploads/aa1a36518084e942ec374dfe5613a2da/image.png){width=489 height=600}
+
+![image](uploads/32028877beabda7b76cc4f0ccc51f9b4/image.png){width=505 height=246}
+
+#### Sprint Backlog - Mar 26, 1:00pm
+- refined the code smell and tech debt tasks ([sprint 8 board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2435))
+
+#### Sprint Retrospective - Mar 24, 9:00pm
+
+![image](uploads/ab5c67ed791c5c0796a18cb24d7de67c/image.png){width=490 height=307}
+
 ## Possible Deductions
 
 This is a list of things we are no longer assigning grades for, but for which we will deduct grades if missing.
