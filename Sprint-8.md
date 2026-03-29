@@ -114,11 +114,11 @@ This is a list of things we are no longer assigning grades for, but for which we
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Added the sprint planning notes to this current sprint
 
 **Git Activity:**
 
