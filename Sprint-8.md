@@ -4,8 +4,143 @@
 
 _Provide direct links to the user story you want graded. You may add commentary if you wish_
 
-- link to the updated table describing the RESTful endpoints
-- link to updated design diagrams.
+- User Story link: [User Story #1 - Comparison Visualization](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)
+
+##### What Was Added
+
+This sprint added a new Comparison Graph feature that answers:
+
+"If a province has a higher percentage of facilities in good condition, does it also have higher accessibility?"
+
+The chart is available at:
+
+- `/chart/comparison`
+
+The visualization uses:
+
+- X-axis: `good_condition_percent`
+- Y-axis: `accessible_percent`
+- Connected province points (ordered left to right by good-condition percent)
+- A dashed linear trend line to show dependence
+- Summary metrics: correlation, slope, and smallest condition-accessibility gap
+
+##### Why This Design
+
+The previous scatter chart showed accessibility versus poor condition, which is useful for broad distribution patterns. The new comparison graph was added to support a more direct positive-comparison interpretation by plotting:
+
+- condition quality (`good_percent`)
+- accessibility outcome (`accessible_percent`)
+
+This makes it easier to discuss whether improvements in condition align with improvements in accessibility.
+
+##### REST Endpoints Used (No New Backend Endpoint Required)
+
+The feature joins two existing backend stats endpoints client-side:
+
+- `GET /api/facilities/stats`
+  - provides condition percentages including `good_percent`, plus `province` and `total_facilities`
+- `GET /api/facilities/accessibility/stats`
+  - provides `accessible_percent`, `province`, and facility totals
+
+The join key is `province`.
+
+##### Frontend Implementation Summary
+
+The comparison route fetches both endpoint payloads in parallel, joins by province, computes metrics, and renders a custom SVG chart.
+
+```javascript
+Promise.all([
+  fetch('/api/facilities/stats'),
+  fetch('/api/facilities/accessibility/stats')
+])
+  .then(responses => Promise.all(responses.map(r => r.json())))
+  .then(([conditionStats, accessibilityStats]) => {
+    const comparisonData = buildComparisonData(conditionStats, accessibilityStats);
+    renderComparison(comparisonData);
+  });
+```
+
+The comparison data builder aligns records by province and sorts by condition quality:
+
+```javascript
+function buildComparisonData(conditionStats, accessibilityStats) {
+  const accessibilityByProvince = new Map(
+    accessibilityStats.map(item => [item.province, item])
+  );
+
+  return conditionStats
+    .filter(item => accessibilityByProvince.has(item.province))
+    .map(item => {
+      const accessibility = accessibilityByProvince.get(item.province);
+      return {
+        province: item.province,
+        good_percent: item.good_percent,
+        accessible_percent: accessibility.accessible_percent,
+        total_facilities: item.total_facilities || accessibility.total_facilities || 0,
+        gap: Math.abs(accessibility.accessible_percent - item.good_percent)
+      };
+    })
+    .sort((a, b) => a.good_percent - b.good_percent);
+}
+```
+
+Linear dependence metrics are computed using least squares:
+
+```javascript
+const slope = ((n * sumXY) - (sumX * sumY)) / ((n * sumX2) - (sumX * sumX));
+const intercept = (sumY - (slope * sumX)) / n;
+const r = ((n * sumXY) - (sumX * sumY)) /
+  Math.sqrt(((n * sumX2) - (sumX * sumX)) * ((n * sumY2) - (sumY * sumY)));
+```
+
+Interpretation:
+
+- positive `slope` means accessibility tends to increase as good-condition share increases
+- correlation `r` close to `1` indicates strong positive dependence
+- correlation `r` close to `0` indicates weak/no linear dependence
+
+##### Testing Added For This User Story
+
+Frontend coverage:
+
+- route tests for `/chart/comparison`
+  - route responds `200`
+  - page title/content rendered
+  - both required API endpoints referenced
+  - axis labels present
+- unit tests for comparison helper logic
+  - join correctness
+  - sort correctness
+  - metric calculations
+  - correlation description behavior
+
+Backend coverage:
+
+- API contract test verifies payload fields required by the comparison chart:
+  - `/api/facilities/stats` returns `province`, `good_percent`, `total_facilities`
+  - `/api/facilities/accessibility/stats` returns `province`, `accessible_percent`, `total_facilities`
+
+Example backend contract assertion:
+
+```java
+mockMvc.perform(get("/api/facilities/stats").accept(MediaType.APPLICATION_JSON))
+    .andExpect(status().isOk())
+    .andExpect(jsonPath("$[0].province").value("Ontario"))
+    .andExpect(jsonPath("$[0].good_percent").value(35.0))
+    .andExpect(jsonPath("$[0].total_facilities").value(200));
+```
+
+##### Updated Design Documents / Diagrams
+
+- REST endpoint table update: add comparison data flow notes showing dual-endpoint join (`/stats` + `/accessibility/stats`) for one visualization.
+- Visualization/data-flow diagram update:
+  - Frontend route `/chart/comparison`
+  - Parallel fetch of 2 stats endpoints
+  - Client-side province join
+  - Metric computation (correlation + trend)
+  - SVG render pipeline (axes, points, line, trend)
+
+This implementation intentionally avoids backend schema/API changes by reusing existing stats contracts and performing composition in the frontend, reducing release risk and preserving backward compatibility.
 
 #### Code Smells and Refactoring (30)
 
@@ -165,11 +300,19 @@ This is a list of things we are no longer assigning grades for, but for which we
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- Added the new Comparison Graph route (`/chart/comparison`) to compare Good Condition (%) vs Accessibility (%).
+- Implemented client-side join logic using `/api/facilities/stats` + `/api/facilities/accessibility/stats` (joined by province).
+- Added dependence metrics in the chart view: trend slope, correlation, and closest gap summary.
+- Added frontend tests for comparison feature behavior:
+  - route tests for `/chart/comparison`
+  - unit tests for join/metrics helper logic
+- Added backend API contract tests to verify response fields used by the comparison chart.
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Expanded the User Story section with comparison feature details, architecture rationale, and implementation notes.
+- Added documentation snippets for data join flow and dependence calculation.
+- Documented test coverage added for both frontend and backend for this user story.
 
 **Git Activity:**
 
