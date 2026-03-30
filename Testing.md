@@ -213,12 +213,60 @@ _Note: Yukon, Northwest Territories, and Nunavut do not have data in the Statist
 
 ---
 
-### Test Suite: Comparison Scatterplot _(Sprint 8 — Placeholder)_
+### Test Suite: Comparison Chart
 
-*[User Story #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1) (Sprint 8) — Comparison tool with scatterplot visualization.*
+*[User Story #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1) (Sprint 8) — As a Parks and Recreation Manager, I want a comparison chart showing whether provinces with a higher share of facilities in good condition also tend to have higher accessibility, so that I can identify whether condition improvements align with accessibility outcomes.*
 
-_Test cases for this feature will be added after the Comparison Scatterplot is deployed to the team server (target: March 28, 2026)._
+#### Test Case 1: Chart Loads with All 10 Provinces Connected
 
-|Step|Action|Expected Outcome|
-|---|---|---|
-|—|_(to be completed)_|_(to be completed)_|
+**Description:** Verify the comparison chart loads and displays all 10 province data points connected by a line, ordered left to right by good-condition percentage.
+**Preconditions:** User is on the ICAV home page.
+
+| Step | Action | Expected Outcome |
+|------|--------|------------------|
+| 1 | Navigate to `/chart/comparison` using the navigation bar or URL. | Good Condition vs Accessibility Comparison page loads. |
+| 2 | Observe the chart area. | 10 province data points are visible, connected by a solid line from left to right. |
+| 3 | Verify the ordering of points along the x-axis. | Points are ordered from lowest to highest good-condition percentage, left to right. |
+| 4 | Verify province labels. | Each data point is labeled with its province name. |
+
+#### Test Case 2: Axes Are Correctly Labeled
+
+**Description:** Verify both axes have correct labels and percentage-formatted tick values.
+**Preconditions:** User is on the Comparison Chart page.
+
+| Step | Action | Expected Outcome |
+|------|--------|------------------|
+| 1 | Observe the x-axis label and tick values. | X-axis is labeled "Good Condition (%)" and tick values are formatted as percentages (e.g., "31.5%"). |
+| 2 | Observe the y-axis label and tick values. | Y-axis is labeled "Accessibility (%)" and tick values are formatted as percentages. |
+
+#### Test Case 3: Dashed Trend Line Is Present
+
+**Description:** Verify a dashed linear trend line is drawn across the chart to summarize the overall dependence between condition and accessibility.
+**Preconditions:** User is on the Comparison Chart page.
+
+| Step | Action | Expected Outcome |
+|------|--------|------------------|
+| 1 | Observe the chart area. | A dashed line spans the chart from left to right, visually distinct from the solid province connection line. |
+| 2 | Verify the trend line is visually distinguishable from the province data line. | The trend line is dashed and in a different colour (orange) from the solid teal province connection line. |
+
+#### Test Case 4: Summary Metric Cards Display Computed Values
+
+**Description:** Verify the three summary metric cards (Correlation, Trend Slope, Closest Match) are present and display computed values, not placeholder text.
+**Preconditions:** User is on the Comparison Chart page and data has loaded.
+
+| Step | Action | Expected Outcome |
+|------|--------|------------------|
+| 1 | Locate the Correlation metric card. | The card displays a numeric correlation value (e.g., "0.73") and a description of the dependence strength (e.g., "Strong positive dependence between good condition and accessibility."). |
+| 2 | Locate the Trend Slope metric card. | The card displays a numeric slope value and an interpretation note explaining what a +1% change in good condition implies for accessibility. |
+| 3 | Locate the Closest Match metric card. | The card displays a province name and a description of the gap between good condition and accessibility for that province. |
+
+#### Test Case 5: Hover Tooltip Shows Province Data
+
+**Description:** Verify hovering over a data point displays a tooltip with the province's good condition %, accessibility %, and gap.
+**Preconditions:** User is on the Comparison Chart page.
+
+| Step | Action | Expected Outcome |
+|------|--------|------------------|
+| 1 | Move the mouse cursor over any province data point on the chart. | A tooltip appears displaying: Province name, Good Condition percentage, Accessibility percentage, and Gap (difference between the two values). |
+| 2 | Move the cursor away from the point. | The tooltip disappears. |
+
