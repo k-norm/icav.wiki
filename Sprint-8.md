@@ -1,10 +1,6 @@
 #### User Story (30)
 
-20 marks for implementation, 10 marks for updated design documents
-
-_Provide direct links to the user story you want graded. You may add commentary if you wish_
-
-- User Story link: [User Story #1 - Comparison Visualization](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)
+- User story link: [User Story #1 - Comparison Visualization](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)
 
 ##### What Was Added
 
@@ -148,9 +144,9 @@ UML updates were not needed for this user story because no new backend classes o
 
 #### Code Smells and Refactoring (30)
 
-1. Frontend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/20 
-2. Backend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/19 <br>
-*Summaries are already addressed within the issues themselves
+1. Frontend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/20
+2. Backend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/19 \
+   \*Summaries are already addressed within the issues themselves
 
 **Refactoring:**
 
@@ -165,15 +161,15 @@ Provide evidence and analysis explaining how the overall technical debt has been
 ### System Acceptance Testing (20)
 
 - [SAT Plan](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#sat-plan) — Testing wiki page, System Acceptance Testing section (plan covers S05–S07 user stories; S08 Comparison Scatterplot test cases to be added after deployment)
-- SAT run documentation: *(to be added after March 28 deployment)*
+- SAT run documentation: _(to be added after March 28 deployment)_
 
 ## Required Links
 
 * [Sprint 8 Scrum board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2435)
 * Provide links to at least three merge requests as proof of code reviews. Include explanation if you wish.
-  * one
-  * two
-  * three
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/16
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/17
+  * https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/18
 * [Commits page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main)
 * [Branches page](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/branches)
 * [Burndown chart](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/cadences/165/iterations/3001)
@@ -184,31 +180,19 @@ Provide evidence and analysis explaining how the overall technical debt has been
 
 ## Sprint Meeting Notes
 
-#### Sprint Planning - Mar 24, 9:00pm
+#### Sprint Planning - Mar. 24, 9:00 pm
 
-![image](uploads/aa1a36518084e942ec374dfe5613a2da/image.png){width=489 height=600}
+![image](uploads/aa1a36518084e942ec374dfe5613a2da/image.png){width="489" height="600"}
 
-![image](uploads/32028877beabda7b76cc4f0ccc51f9b4/image.png){width=505 height=246}
+![image](uploads/32028877beabda7b76cc4f0ccc51f9b4/image.png){width="505" height="246"}
 
-#### Sprint Backlog - Mar 26, 1:00pm
-- refined the code smell and tech debt tasks ([sprint 8 board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2435))
+#### Sprint Backlog - Mar. 26, 1:00 pm
 
-#### Sprint Retrospective - Mar 24, 9:00pm
+- Refined the code smell and technical debt tasks ([Sprint 8 Board](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/boards/2435))
 
-![image](uploads/ab5c67ed791c5c0796a18cb24d7de67c/image.png){width=490 height=307}
+#### Sprint Retrospective - Mar. 24, 9:00 pm
 
-## Possible Deductions
-
-This is a list of things we are no longer assigning grades for, but for which we will deduct grades if missing.
-
-- Documentation for sprint meetings (up to 5 point deduction)
-  - Sprint Planning
-  - Stand up
-  - Backlog Refinement
-  - Sprint Retrospective from previous sprint
-- Things not being linked on the sprint page and requiring searching around (3 point deduction per thing)
-- Poorly formed User Stories or Tech tasks (up to 5 points per task)
-  - see previous sprint instructions if you need info about requirements
+![image](uploads/ab5c67ed791c5c0796a18cb24d7de67c/image.png){width="490" height="307"}
 
 ---
 
@@ -220,13 +204,16 @@ This is a list of things we are no longer assigning grades for, but for which we
 ### Yingqi Xu
 
 **Code Contributions:**
+
 - N/A
 
 **Wiki Contributions:**
+
 - [Testing — System Acceptance Testing](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#system-acceptance-testing) — Created the Testing wiki page; wrote the full SAT plan covering 5 test suites and 18 test cases for [User Story #3](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) (S05), [User Story #4](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) (S06), [User Story #12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) (S07), and placeholder for [User Story #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1) (S08)
 - [Testing — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing/history) — v1 and v2 (Mar 27, 2026)
 
 **Git Activity:**
+
 - [Commits by Yingqi](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/commits/main?author=Yingqi%20Xu)
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/yxu40/activity) for @yxu40
 
@@ -342,3 +329,4 @@ This is a list of things we are no longer assigning grades for, but for which we
 - [User Activity](https://gitlab.socs.uoguelph.ca/users/cchris08/activity) for @cchris08
 
 </details>
+
