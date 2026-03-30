@@ -163,7 +163,7 @@ During Sprint 7, duplicate child tasks related to frontend and backend unit test
 
 Screenshot of duplicate tasks:
 
-![Screenshot 2026-03-28 at 5.45.18 PM.png](uploads/ed29ae583fced6ebea7fc2a136f065c5/Screenshot_2026-03-28_at_5.45.18_PM.png){width=600 height=435}
+![Screenshot 2026-03-28 at 5.45.18 PM.png](uploads/ed29ae583fced6ebea7fc2a136f065c5/Screenshot_2026-03-28_at_5.45.18_PM.png){width="600" height="435"}
 
 Updated user story: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3+
 
@@ -301,11 +301,11 @@ This reduced documentation deb**t** by providing a clear entry point for new dev
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- N/A
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- Updated required links; reviewed and linked merge requests; updated technical debt section.
 
 **Git Activity:**
 
