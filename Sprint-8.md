@@ -142,6 +142,10 @@ mockMvc.perform(get("/api/facilities/stats").accept(MediaType.APPLICATION_JSON))
 
 This implementation intentionally avoids backend schema/API changes by reusing existing stats contracts and performing composition in the frontend, reducing release risk and preserving backward compatibility.
 
+**UML update:**
+
+UML updates were not needed for this user story because no new backend classes or relationships were added. The comparison feature makes use of existing endpoints and processes data on the frontend with helper functions. Since the backend design and data flow remain unchanged, the original UML diagram still accurately represents the system.
+
 #### Code Smells and Refactoring (30)
 
 1. Frontend: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/20 
