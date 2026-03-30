@@ -1,6 +1,6 @@
 #### User Story (30)
 
-- User story link: [User Story #1 - Comparison Visualization](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/21)
+- User story link: [User Story #1 - Comparison Visualization](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)
 
 ##### What Was Added
 
@@ -141,6 +141,20 @@ This implementation intentionally avoids backend schema/API changes by reusing e
 **UML update:**
 
 UML updates were not needed for this user story because no new backend classes or relationships were added. The comparison feature makes use of existing endpoints and processes data on the frontend with helper functions. Since the backend design and data flow remain unchanged, the original UML diagram still accurately represents the system.
+
+**Testing Evidence**
+
+Pipeline passed -
+
+![image.png](uploads/0a0a9da8f62e934e76ba3f9c82924c64/image.png){width="553" height="457"}
+
+Backend Coverage achieved
+
+![image.png](uploads/49506c9ff768ec375a080057fa388bad/image.png){width="461" height="82"}
+
+Frontend Coverage
+
+![image.png](uploads/21ff2aa8b0a7678d9a5e08eaee75c1cb/image.png){width="777" height="278"}
 
 #### Code Smells and Refactoring (30)
 
