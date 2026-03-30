@@ -240,7 +240,8 @@ This is a list of things we are no longer assigning grades for, but for which we
 
 **Wiki Contributions:**
 
-- [WikiPage](url) - Description
+- [UML class diagram update](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Sprint-8/diff?version_id=fc91b42b3c7fdc42cb2315a16da26303ae2cdb37) - I reviewed comparison feature design and confirmed no new backend classes or relationships we used, so no UML updates were required.
+- I also Verified that no new endpoints were added and that the comparison feature correctly reuses existing endpoints (/stats and /accessibility/stats). No update required to endpoints.
 
 **Git Activity:**
 
