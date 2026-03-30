@@ -156,11 +156,37 @@ UML updates were not needed for this user story because no new backend classes o
 
 #### Technical Debt (20)
 
-Provide evidence and analysis explaining how the overall technical debt has been reduced. Address at least two Sprint-7 tech-debt tasks.
+##### Issue 1: [Consolidate duplicate issues](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/17)
+
+**Evidence of Completion:**\
+During Sprint 7, duplicate child tasks related to frontend and backend unit testing (tasks #6 and #7) were identified and removed. A standalone issue with clearer requirements was converted into a child task and linked to its corresponding user story from Sprint 5.
+
+Screenshot of duplicate tasks:
+
+![Screenshot 2026-03-28 at 5.45.18 PM.png](uploads/ed29ae583fced6ebea7fc2a136f065c5/Screenshot_2026-03-28_at_5.45.18_PM.png){width=600 height=435}
+
+Updated user story: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3+
+
+Consolidated child task: https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/work_items/5+
+
+**Analysis:**\
+This reduced process-related technical debt by eliminating overlapping tasks and establishing a single source of truth. Previously, duplicate issues caused confusion and risk of redundant work. After consolidation, tasks are clearer and non-redundant which should improve team coordination.
+
+---
+
+##### Issue 2: [Write README](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/15)
+
+**Evidence of Completion:**<span dir="">\
+</span>The `README.md`<span dir=""> file was previously just a template with placeholder information; it has been updated with a brief project overview, our tech stack, the system architecture, setup instructions, and links to further wiki documentation.</span>
+
+[Link to README.md](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/blob/main/README.md?ref_type=heads)
+
+**Analysis:**\
+This reduced documentation deb**t** by providing a clear entry point for new developers. Previously, setup information was split across multiple wiki pages. The README centralizes information which should make onboarding easier.
 
 ### System Acceptance Testing (20)
 
-- [SAT Plan](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#sat-plan) — Testing wiki page, System Acceptance Testing section (plan covers S05–S07 user stories; S08 Comparison Scatterplot test cases to be added after deployment)
+- [SAT Plan](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#sat-plan) — Testing wiki page, System Acceptance Testing section (plan covers S5–S7 user stories; S8 Comparison Scatterplot test cases to be added after deployment)
 - SAT run documentation: _(to be added after March 28 deployment)_
 
 ## Required Links
