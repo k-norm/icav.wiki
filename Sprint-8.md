@@ -200,8 +200,8 @@ This reduced documentation deb**t** by providing a clear entry point for new dev
 
 ### System Acceptance Testing (20)
 
-- [SAT Plan](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#sat-plan) — Testing wiki page, System Acceptance Testing section (plan covers S5–S7 user stories; S8 Comparison Scatterplot test cases to be added after deployment)
-- SAT run documentation: _(to be added after March 28 deployment)_
+- [SAT Plan](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#sat-plan) — Testing wiki page, System Acceptance Testing section
+- [SAT Run — March 30, 2026](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing/SAT-Run-March-30-2026) — 23 test cases executed; 20 passed, 2 passed with observations, 1 failed
 
 ## Required Links
 
