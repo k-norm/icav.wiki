@@ -297,7 +297,8 @@ This reduced documentation deb**t** by providing a clear entry point for new dev
 
 **Code Contributions:**
 
-- [MR](url) - Description
+- [Frontend refactor](icav!17) - Refactored frontend to move inline css to separate file.
+- [Backend refactor](icav!18) - Refactored backend to add helper functions and reduce repeated code.
 
 **Wiki Contributions:**
 
