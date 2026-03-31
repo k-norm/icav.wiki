@@ -164,9 +164,8 @@ Frontend Coverage
 
 **Refactoring:**
 
-* Provide a link to the merge request for the refactor that clearly shows the diff
-* The refactor must be part of your deployed code base
-* Identify the technical debt that the refactor removes (if any)
+* [Frontend css refactor](icav!17) - This reduces excessive file length and improves separation, increasing maintainability.
+* [Backend calculation refactor](icav!18)
 
 #### Technical Debt (20)
 
