@@ -1,6 +1,7 @@
 #### User Story (30)
 
 - User story link: [User Story #1 - Comparison Visualization](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)
+- ![D16630B6-DA47-49D0-89AC-157BA5AE6EEA.mov](uploads/6ed1b150e2b5cc38b8d0b45972f779c2/D16630B6-DA47-49D0-89AC-157BA5AE6EEA.mov)
 
 ##### What Was Added
 
@@ -164,8 +165,8 @@ Frontend Coverage
 
 **Refactoring:**
 
-* [Frontend css refactor](icav!17) - This reduces excessive file length and improves separation, increasing maintainability.
-* [Backend calculation refactor](icav!18)
+* [Frontend css refactor](/cis3760w26/saffron/icav/-/merge_requests/17) - This reduces excessive file length and improves separation, increasing maintainability.
+* [Backend calculation refactor](/cis3760w26/saffron/icav/-/merge_requests/18)
 
 #### Technical Debt (20)
 
@@ -248,7 +249,7 @@ This reduced documentation deb**t** by providing a clear entry point for new dev
 
 **Wiki Contributions:**
 
-- [Testing — System Acceptance Testing](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#system-acceptance-testing) — Created the Testing wiki page; wrote the full SAT plan covering 5 test suites and 18 test cases for [User Story #3](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) (S05), [User Story #4](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) (S06), [User Story #12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) (S07), and placeholder for [User Story #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1) (S08)
+- [Testing — System Acceptance Testing](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#system-acceptance-testing) — Created the Testing wiki page; wrote the full SAT plan covering 5 test suites and 18 test cases for [User Story #3](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) (S05), [User Story #4](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) (S06), [User Story #12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) (S07), and placeholder for [User Story ](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)#1 (S08)
 - [Testing — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing/history) — v1 and v2 (Mar 27, 2026)
 
 **Git Activity:**
@@ -297,8 +298,8 @@ This reduced documentation deb**t** by providing a clear entry point for new dev
 
 **Code Contributions:**
 
-- [Frontend refactor](icav!17) - Refactored frontend to move inline css to separate file.
-- [Backend refactor](icav!18) - Refactored backend to add helper functions and reduce repeated code.
+- [Frontend refactor](/cis3760w26/saffron/icav/-/merge_requests/17) - Refactored frontend to move inline css to separate file.
+- [Backend refactor](/cis3760w26/saffron/icav/-/merge_requests/18) - Refactored backend to add helper functions and reduce repeated code.
 
 **Wiki Contributions:**
 
