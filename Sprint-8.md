@@ -248,9 +248,10 @@ This reduced documentation deb**t** by providing a clear entry point for new dev
 - N/A
 
 **Wiki Contributions:**
-
-- [Testing — System Acceptance Testing](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#system-acceptance-testing) — Created the Testing wiki page; wrote the full SAT plan covering 5 test suites and 18 test cases for [User Story #3](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) (S05), [User Story #4](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) (S06), [User Story #12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) (S07), and placeholder for [User Story ](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)#1 (S08)
-- [Testing — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing/history) — v1 and v2 (Mar 27, 2026)
+- [Testing — System Acceptance Testing](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing#system-acceptance-testing) — Created the Testing wiki page; wrote the full SAT plan covering 5 test suites and 23 test cases for [User Story #3](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/3) (S05), [User Story #4](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/4) (S06), [User Story #12](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/12) (S07), and [User Story #1](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1) (S08)
+- [Testing — SAT Run March 30, 2026](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing/SAT-Run-March-30-2026) — Ran the full SAT manually on the deployed app; documented 23 test cases across 5 test suites; identified 1 failure and 2 observations
+- [Testing — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing/history) — v1–v5 (Mar 27, Mar 30, 2026)
+- [Testing/SAT-Run-March-30-2026 — edit history](https://gitlab.socs.uoguelph.ca/groups/cis3760w26/saffron/-/wikis/Testing/SAT-Run-March-30-2026/history) — v1, v2 (Mar 30, 2026)
 
 **Git Activity:**
 
