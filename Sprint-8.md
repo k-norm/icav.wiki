@@ -1,7 +1,7 @@
 #### User Story (30)
 
 - User story link: [User Story #1 - Comparison Visualization](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/issues/1)
-- ![D16630B6-DA47-49D0-89AC-157BA5AE6EEA.mov](uploads/6ed1b150e2b5cc38b8d0b45972f779c2/D16630B6-DA47-49D0-89AC-157BA5AE6EEA.mov)
+- ![Screen Recording 2026-03-30 at 8.23.00 PM-2.mov](uploads/b0f448f4c1da4eaa69faa10d4537be5e/Screen_Recording_2026-03-30_at_8.23.00_PM-2.mov)
 
 ##### What Was Added
 
