@@ -165,8 +165,8 @@ Frontend Coverage
 
 **Refactoring:**
 
-* [Frontend css refactor](/cis3760w26/saffron/icav/-/merge_requests/17) - This reduces excessive file length and improves separation, increasing maintainability.
-* [Backend calculation refactor](/cis3760w26/saffron/icav/-/merge_requests/18)
+* [Frontend css refactor](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/17/diffs) - This reduces excessive file length and improves separation, increasing maintainability.
+* [Backend calculation refactor](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/18/diffs)
 
 #### Technical Debt (20)
 
@@ -299,8 +299,8 @@ This reduced documentation deb**t** by providing a clear entry point for new dev
 
 **Code Contributions:**
 
-- [Frontend refactor](/cis3760w26/saffron/icav/-/merge_requests/17) - Refactored frontend to move inline css to separate file.
-- [Backend refactor](/cis3760w26/saffron/icav/-/merge_requests/18) - Refactored backend to add helper functions and reduce repeated code.
+- [Frontend refactor](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/17/diffs) - Refactored frontend to move inline css to separate file.
+- [Backend refactor](https://gitlab.socs.uoguelph.ca/cis3760w26/saffron/icav/-/merge_requests/18/diffs) - Refactored backend to add helper functions and reduce repeated code.
 
 **Wiki Contributions:**
 
